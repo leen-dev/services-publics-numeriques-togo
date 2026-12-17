@@ -1,0 +1,21 @@
+﻿table;probleme;regle;lignes_touchees
+transactions;doublons sur transaction_id;garder la ligne avec le moins de valeurs manquantes;18
+transactions;statut écrit « Terminee »;remplacé par « Terminée »;5
+transactions;délai de traitement négatif;mis à vide (NaN);4
+transactions;tentatives égales à 0;mises à vide (NaN);3
+transactions;canal écrit « web »;remplacé par « Web »;8
+transactions;montant payé > 0 sur une transaction non terminée;drapeau paiement_incoherent, lignes conservées;255
+transactions;transaction avant la date de lancement du service;drapeau avant_lancement, lignes conservées;14
+tickets;catégorie « Connexion » et « Problème de connexion »;regroupées sous « Problème de connexion »;10
+tickets;priorité « Urgente » absente des 4 niveaux habituels;rapprochée de « Critique » (hypothèse);5
+tickets;commune_id = COMMUNE_INCONNUE;mise à vide (NaN), aucune commune inventée;5
+tickets;délai de résolution négatif;mis à vide (NaN);5
+tickets;ticket avant la date de lancement du service;drapeau avant_lancement, lignes conservées;8
+enquête;facilité d'utilisation hors de l'échelle 1 à 5;mise à vide (NaN);5
+enquête;satisfaction globale hors de l'échelle 1 à 5;mise à vide (NaN);7
+enquête;réponse « Incertain »;regroupée avec « Ne sait pas »;6
+enquête;réponse avant la date de lancement du service;drapeau avant_lancement, lignes conservées;8
+campagnes;personnes touchées négatives (-100);mises à vide (NaN);3
+campagnes;budget manquant;conservé vide, exclu du coût par inscription;3
+structures;plus de postes numériques que d'effectif total;drapeau postes_sup_effectif, lignes conservées;10
+couverture;une seule année de mesure par commune (2024, 2025 ou 2026);aucune correction, comparaison entre communes avec réserve;0

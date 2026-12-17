@@ -1,0 +1,1451 @@
+﻿ticket_id;date_ouverture;date_cloture;commune_id;service_id;categorie_ticket;priorite;statut_ticket;delai_resolution_heures;canal_reception;note_resolution;mois;date_lancement;avant_lancement
+TKT00001;2026-03-03;2026-03-15;COM016;SVC08;Erreur de paiement;Faible;Résolu;12.4;Formulaire web;4.0;2026-03;2021-10-14;False
+TKT00002;2026-11-01;2026-12-05;COM011;SVC01;Autre;Haute;Résolu;34.7;Formulaire web;3.0;2026-11;2021-06-26;False
+TKT00003;2025-02-01;2025-03-05;COM035;SVC08;Problème de connexion;Haute;Résolu;32.4;Email;3.0;2025-02;2021-10-14;False
+TKT00004;2026-07-31;2026-08-17;COM069;SVC06;Document non généré;Critique;Escaladé;17.5;Guichet;;2026-07;2022-06-18;False
+TKT00005;2026-03-28;;COM042;SVC02;Dossier bloqué;Critique;En attente;;Email;;2026-03;2024-07-05;False
+TKT00006;2025-09-23;2025-10-27;COM073;SVC06;Dossier bloqué;Faible;Résolu;34.9;Formulaire web;2.0;2025-09;2022-06-18;False
+TKT00007;2026-09-21;2026-10-26;COM035;SVC12;Difficulté de navigation;Faible;Résolu;35.5;Formulaire web;5.0;2026-09;2021-08-13;False
+TKT00008;2025-03-22;2025-04-30;COM032;SVC03;Erreur de paiement;Faible;Résolu;39.3;Guichet;4.0;2025-03;2021-08-01;False
+TKT00009;2025-03-26;2025-04-06;COM085;SVC08;Compte usager;Faible;Résolu;11.2;Email;5.0;2025-03;2021-10-14;False
+TKT00010;2026-09-21;2026-10-15;COM074;SVC01;Document non généré;Faible;Résolu;24.6;Email;3.0;2026-09;2021-06-26;False
+TKT00011;2026-07-22;2026-08-14;COM033;SVC06;Erreur de paiement;Faible;Résolu;23.0;Guichet;3.0;2026-07;2022-06-18;False
+TKT00012;2025-01-04;2025-02-16;COM094;SVC01;Erreur de paiement;Critique;Résolu;43.2;Guichet;1.0;2025-01;2021-06-26;False
+TKT00013;2025-03-06;2025-04-01;COM091;SVC08;Autre;Haute;Résolu;26.2;Email;3.0;2025-03;2021-10-14;False
+TKT00014;2026-05-23;2026-06-02;COM003;SVC03;Autre;Faible;Résolu;10.3;Guichet;4.0;2026-05;2021-08-01;False
+TKT00015;2025-09-19;2025-09-25;COM086;SVC03;Autre;Critique;Fermé sans résolution;6.2;Formulaire web;4.0;2025-09;2021-08-01;False
+TKT00016;2025-07-11;2025-09-26;COM092;SVC12;Document non généré;Haute;Résolu;77.7;Email;3.0;2025-07;2021-08-13;False
+TKT00017;2025-03-07;2025-03-27;COM007;SVC02;Autre;Faible;Escaladé;20.3;Formulaire web;;2025-03;2024-07-05;False
+TKT00018;2025-01-23;2025-03-08;COM026;SVC04;Erreur de paiement;Moyenne;Résolu;44.4;Email;3.0;2025-01;2022-05-23;False
+TKT00019;2026-03-18;;COM082;SVC01;Dossier bloqué;Faible;En attente;;Téléphone;;2026-03;2021-06-26;False
+TKT00020;2026-04-30;2026-05-14;COM028;SVC05;Document non généré;Critique;Résolu;14.2;Email;5.0;2026-04;2023-04-20;False
+TKT00021;2025-03-16;;COM083;SVC03;Problème de connexion;Moyenne;En attente;;Guichet;;2025-03;2021-08-01;False
+TKT00022;2026-05-17;2026-06-06;COM074;SVC09;Problème de connexion;Faible;Résolu;20.8;Guichet;5.0;2026-05;2021-01-16;False
+TKT00023;2025-12-12;2026-01-04;COM077;SVC08;Problème de connexion;Faible;Résolu;23.7;Téléphone;3.0;2025-12;2021-10-14;False
+TKT00024;2026-02-04;2026-02-23;COM086;SVC08;Document non généré;Faible;Résolu;19.7;Guichet;2.0;2026-02;2021-10-14;False
+TKT00025;2025-10-11;2025-10-17;COM094;SVC06;Autre;Critique;Résolu;6.5;Email;1.0;2025-10;2022-06-18;False
+TKT00026;2025-10-19;2025-11-09;COM007;SVC04;Document non généré;Moyenne;Escaladé;21.6;Formulaire web;;2025-10;2022-05-23;False
+TKT00027;2026-04-20;2026-05-08;COM033;SVC06;Problème de connexion;Moyenne;Résolu;18.7;Email;1.0;2026-04;2022-06-18;False
+TKT00028;2025-05-21;2025-06-03;COM001;SVC10;Dossier bloqué;Critique;Résolu;13.4;Formulaire web;4.0;2025-05;2023-01-26;False
+TKT00029;2025-12-29;2026-01-17;COM080;SVC05;Erreur de paiement;Haute;Résolu;19.3;Email;4.0;2025-12;2023-04-20;False
+TKT00030;2025-11-27;2026-01-21;COM046;SVC11;Compte usager;Moyenne;Résolu;55.0;Téléphone;5.0;2025-11;2021-03-03;False
+TKT00031;2025-09-19;2025-10-11;COM100;SVC06;Compte usager;Haute;Résolu;22.6;Guichet;2.0;2025-09;2022-06-18;False
+TKT00032;2025-07-11;2025-08-12;COM091;SVC02;Document non généré;Moyenne;Résolu;32.2;Guichet;4.0;2025-07;2024-07-05;False
+TKT00033;2026-05-31;;COM030;SVC07;Document non généré;Faible;En attente;;Email;;2026-05;2025-02-05;False
+TKT00034;2026-04-12;2026-04-17;COM092;SVC11;Problème de connexion;Moyenne;Résolu;5.1;Formulaire web;4.0;2026-04;2021-03-03;False
+TKT00035;2025-11-18;2026-01-02;COM049;SVC07;Erreur de paiement;Moyenne;Résolu;45.7;Email;1.0;2025-11;2025-02-05;False
+TKT00036;2025-04-07;2025-04-17;COM087;SVC08;Autre;Moyenne;Résolu;10.1;Formulaire web;5.0;2025-04;2021-10-14;False
+TKT00037;2026-03-04;2026-04-29;COM023;SVC08;Compte usager;Moyenne;Résolu;56.8;Email;4.0;2026-03;2021-10-14;False
+TKT00038;2025-01-18;2025-01-27;COM061;SVC12;Compte usager;Critique;Résolu;9.4;Email;3.0;2025-01;2021-08-13;False
+TKT00039;2026-11-09;;COM100;SVC10;Autre;Critique;En attente;;Guichet;;2026-11;2023-01-26;False
+TKT00040;2026-10-13;2026-10-21;COM055;SVC01;Erreur de paiement;Moyenne;Fermé sans résolution;8.0;Téléphone;5.0;2026-10;2021-06-26;False
+TKT00041;2025-04-02;2025-04-08;COM012;SVC05;Dossier bloqué;Haute;Résolu;6.7;Formulaire web;1.0;2025-04;2023-04-20;False
+TKT00042;2026-11-21;2027-01-07;COM073;SVC02;Dossier bloqué;Haute;Fermé sans résolution;47.3;Email;3.0;2026-11;2024-07-05;False
+TKT00043;2026-08-25;;COM091;SVC09;Problème de connexion;Critique;En attente;;Téléphone;;2026-08;2021-01-16;False
+TKT00044;2025-09-11;;COM059;SVC10;Document non généré;Moyenne;En attente;;Formulaire web;;2025-09;2023-01-26;False
+TKT00045;2026-09-22;2026-10-06;COM095;SVC03;Problème de connexion;Moyenne;Escaladé;14.4;Téléphone;;2026-09;2021-08-01;False
+TKT00046;2025-07-17;2025-08-06;COM054;SVC10;Difficulté de navigation;Moyenne;Escaladé;20.2;Formulaire web;;2025-07;2023-01-26;False
+TKT00047;2025-10-13;2025-11-14;COM059;SVC06;Compte usager;Haute;Résolu;32.0;Email;3.0;2025-10;2022-06-18;False
+TKT00048;2025-04-30;2025-05-14;COM077;SVC10;Dossier bloqué;Critique;Résolu;14.2;Téléphone;5.0;2025-04;2023-01-26;False
+TKT00049;2025-02-24;2025-03-31;COM048;SVC05;Document non généré;Haute;Escaladé;35.1;Téléphone;;2025-02;2023-04-20;False
+TKT00050;2025-02-08;2025-03-30;COM032;SVC08;Autre;Faible;Résolu;50.9;Téléphone;4.0;2025-02;2021-10-14;False
+TKT00051;2026-09-03;2026-10-13;COM055;SVC06;Compte usager;Moyenne;Résolu;40.9;Guichet;5.0;2026-09;2022-06-18;False
+TKT00052;2025-10-19;2025-11-21;COM073;SVC02;Erreur de paiement;Faible;Résolu;33.8;Formulaire web;2.0;2025-10;2024-07-05;False
+TKT00053;2026-08-11;2026-09-22;COM097;SVC02;Document non généré;Critique;Résolu;42.8;Email;3.0;2026-08;2024-07-05;False
+TKT00054;2025-09-08;2025-10-10;COM071;SVC03;Problème de connexion;Moyenne;Résolu;32.7;Téléphone;1.0;2025-09;2021-08-01;False
+TKT00055;2025-01-03;2025-01-16;COM092;SVC06;Dossier bloqué;Critique;Résolu;13.5;Email;3.0;2025-01;2022-06-18;False
+TKT00056;2026-08-12;2026-09-21;COM041;SVC12;Autre;Haute;Résolu;40.2;Téléphone;4.0;2026-08;2021-08-13;False
+TKT00057;2025-05-12;2025-05-30;COM001;SVC03;Autre;Faible;Résolu;18.8;Formulaire web;4.0;2025-05;2021-08-01;False
+TKT00058;2026-01-13;2026-01-29;COM054;SVC07;Problème de connexion;Critique;Résolu;16.0;Formulaire web;3.0;2026-01;2025-02-05;False
+TKT00059;2026-04-29;2026-05-28;COM015;SVC05;Problème de connexion;Moyenne;Résolu;29.3;Téléphone;1.0;2026-04;2023-04-20;False
+TKT00060;2026-05-12;2026-06-10;COM091;SVC10;Document non généré;Moyenne;Résolu;29.4;Guichet;4.0;2026-05;2023-01-26;False
+TKT00061;2026-08-14;2026-08-27;COM044;SVC01;Document non généré;Critique;Escaladé;13.9;Téléphone;;2026-08;2021-06-26;False
+TKT00062;2025-10-31;2025-12-15;COM004;SVC11;Problème de connexion;Haute;Résolu;45.8;Téléphone;4.0;2025-10;2021-03-03;False
+TKT00063;2025-03-06;2025-04-03;COM095;SVC07;Document non généré;Critique;Résolu;28.1;Formulaire web;5.0;2025-03;2025-02-05;False
+TKT00064;2025-02-16;2025-03-05;COM045;SVC05;Erreur de paiement;Critique;Résolu;17.2;Téléphone;1.0;2025-02;2023-04-20;False
+TKT00065;2026-04-16;2026-05-06;COM014;SVC05;Autre;Faible;Résolu;20.2;Téléphone;4.0;2026-04;2023-04-20;False
+TKT00066;2025-03-07;2025-03-13;COM078;SVC12;Autre;Critique;Résolu;6.4;Téléphone;3.0;2025-03;2021-08-13;False
+TKT00067;2026-07-20;;COM053;SVC12;Autre;Critique;En attente;;Email;;2026-07;2021-08-13;False
+TKT00068;2026-11-28;2026-12-16;COM020;SVC09;Erreur de paiement;Moyenne;Résolu;18.6;Téléphone;3.0;2026-11;2021-01-16;False
+TKT00069;2026-08-15;;COM089;SVC01;Erreur de paiement;Critique;En attente;;Guichet;;2026-08;2021-06-26;False
+TKT00070;2025-07-24;2025-08-08;COM040;SVC08;Document non généré;Critique;Résolu;15.0;Téléphone;3.0;2025-07;2021-10-14;False
+TKT00071;2025-05-24;2025-07-09;COM069;SVC07;Document non généré;Critique;Résolu;46.7;Guichet;5.0;2025-05;2025-02-05;False
+TKT00072;2026-01-25;2026-02-09;COM046;SVC08;Compte usager;Critique;Escaladé;15.5;Guichet;;2026-01;2021-10-14;False
+TKT00073;2026-05-08;2026-05-25;COM094;SVC11;Erreur de paiement;Critique;Résolu;17.0;Formulaire web;4.0;2026-05;2021-03-03;False
+TKT00074;2025-03-15;2025-03-27;COM068;SVC04;Compte usager;Faible;Résolu;12.6;Téléphone;5.0;2025-03;2022-05-23;False
+TKT00075;2025-06-16;2025-06-29;COM069;SVC04;Autre;Faible;Résolu;13.7;Email;5.0;2025-06;2022-05-23;False
+TKT00076;2026-09-01;2026-09-11;COM047;SVC11;Erreur de paiement;Faible;Résolu;10.9;Guichet;5.0;2026-09;2021-03-03;False
+TKT00077;2026-07-21;;COM072;SVC10;Compte usager;Faible;En attente;;Guichet;;2026-07;2023-01-26;False
+TKT00078;2025-02-28;2025-05-01;COM012;SVC05;Problème de connexion;Faible;Résolu;62.8;Formulaire web;3.0;2025-02;2023-04-20;False
+TKT00079;2026-05-26;2026-05-31;COM020;SVC04;Problème de connexion;Critique;Résolu;5.1;Téléphone;5.0;2026-05;2022-05-23;False
+TKT00080;2025-08-22;2025-08-30;COM014;SVC06;Autre;Faible;Résolu;8.2;Téléphone;1.0;2025-08;2022-06-18;False
+TKT00081;2025-06-18;;COM079;SVC08;Dossier bloqué;Critique;En attente;;Guichet;;2025-06;2021-10-14;False
+TKT00082;2025-05-17;2025-06-17;COM004;SVC09;Problème de connexion;Haute;Résolu;31.0;Téléphone;3.0;2025-05;2021-01-16;False
+TKT00083;2025-06-20;2025-07-09;COM032;SVC06;Compte usager;Critique;Résolu;19.1;Téléphone;1.0;2025-06;2022-06-18;False
+TKT00084;2025-03-24;2025-04-05;COM004;SVC10;Autre;Critique;Résolu;12.2;Téléphone;3.0;2025-03;2023-01-26;False
+TKT00085;2025-08-22;2025-09-18;COM054;SVC05;Problème de connexion;Moyenne;Résolu;27.3;Email;2.0;2025-08;2023-04-20;False
+TKT00086;2026-03-22;2026-04-12;COM019;SVC05;Problème de connexion;Haute;Escaladé;21.8;Email;;2026-03;2023-04-20;False
+TKT00087;2026-05-18;2026-06-02;COM098;SVC06;Problème de connexion;Haute;Résolu;15.6;Téléphone;1.0;2026-05;2022-06-18;False
+TKT00088;2026-03-24;2026-03-28;COM013;SVC12;Problème de connexion;Faible;Résolu;;Formulaire web;3.0;2026-03;2021-08-13;False
+TKT00089;2026-10-25;;COM080;SVC03;Autre;Haute;En attente;;Guichet;;2026-10;2021-08-01;False
+TKT00090;2025-04-10;2025-04-29;COM067;SVC02;Dossier bloqué;Moyenne;Escaladé;19.7;Téléphone;;2025-04;2024-07-05;False
+TKT00091;2025-05-20;2025-06-05;COM093;SVC10;Autre;Faible;Résolu;16.7;Email;2.0;2025-05;2023-01-26;False
+TKT00092;2026-09-15;2026-10-26;COM083;SVC10;Erreur de paiement;Haute;Résolu;41.6;Email;1.0;2026-09;2023-01-26;False
+TKT00093;2025-09-21;2025-10-28;COM063;SVC04;Dossier bloqué;Moyenne;Résolu;37.3;Guichet;4.0;2025-09;2022-05-23;False
+TKT00094;2025-12-31;;COM094;SVC07;Erreur de paiement;Critique;En attente;;Téléphone;;2025-12;2025-02-05;False
+TKT00095;2026-07-02;;COM045;SVC05;Document non généré;Moyenne;En attente;;Email;;2026-07;2023-04-20;False
+TKT00096;2026-03-07;2026-03-19;COM035;SVC09;Compte usager;Critique;Résolu;12.4;Téléphone;1.0;2026-03;2021-01-16;False
+TKT00097;2026-05-16;2026-07-03;COM082;SVC08;Compte usager;Faible;Résolu;48.5;Téléphone;3.0;2026-05;2021-10-14;False
+TKT00098;2025-11-03;2025-11-30;COM074;SVC12;Difficulté de navigation;Moyenne;Escaladé;27.8;Formulaire web;;2025-11;2021-08-13;False
+TKT00099;2025-05-02;2025-05-08;COM044;SVC10;Dossier bloqué;Critique;Résolu;6.3;Téléphone;4.0;2025-05;2023-01-26;False
+TKT00100;2025-05-31;2025-08-03;COM071;SVC01;Compte usager;Moyenne;Résolu;64.0;Formulaire web;3.0;2025-05;2021-06-26;False
+TKT00101;2025-11-16;;COM080;SVC10;Erreur de paiement;Haute;En attente;;Email;;2025-11;2023-01-26;False
+TKT00102;2026-10-26;2026-11-14;COM089;SVC10;Dossier bloqué;Moyenne;Résolu;19.3;Formulaire web;3.0;2026-10;2023-01-26;False
+TKT00103;2025-12-06;2025-12-11;COM078;SVC01;Compte usager;Critique;Résolu;5.9;Téléphone;3.0;2025-12;2021-06-26;False
+TKT00104;2026-02-07;2026-03-02;COM046;SVC05;Problème de connexion;Faible;Résolu;23.1;Téléphone;3.0;2026-02;2023-04-20;False
+TKT00105;2025-05-30;2025-06-18;COM078;SVC05;Document non généré;Faible;Fermé sans résolution;19.7;Guichet;2.0;2025-05;2023-04-20;False
+TKT00106;2026-05-22;2026-06-09;COM068;SVC06;Dossier bloqué;Faible;Escaladé;18.9;Formulaire web;;2026-05;2022-06-18;False
+TKT00107;2025-05-27;;COM040;SVC06;Difficulté de navigation;Faible;En attente;;Formulaire web;;2025-05;2022-06-18;False
+TKT00108;2025-06-21;2025-07-14;COM054;SVC11;Document non généré;Haute;Résolu;23.3;Email;4.0;2025-06;2021-03-03;False
+TKT00109;2026-05-24;2026-07-06;COM072;SVC01;Difficulté de navigation;Moyenne;Résolu;43.2;Téléphone;5.0;2026-05;2021-06-26;False
+TKT00110;2025-07-13;2025-07-24;COM035;SVC12;Erreur de paiement;Haute;Résolu;11.1;Guichet;4.0;2025-07;2021-08-13;False
+TKT00111;2025-11-09;2025-11-27;COM091;SVC08;Erreur de paiement;Haute;Fermé sans résolution;18.0;Formulaire web;4.0;2025-11;2021-10-14;False
+TKT00112;2025-11-06;2025-11-29;COM050;SVC09;Problème de connexion;Faible;Résolu;23.3;Email;1.0;2025-11;2021-01-16;False
+TKT00113;2026-02-21;2026-03-02;COM075;SVC02;Erreur de paiement;Faible;Résolu;9.7;Email;2.0;2026-02;2024-07-05;False
+TKT00114;2026-02-16;2026-03-13;COM053;SVC02;Autre;Moyenne;Escaladé;25.8;Email;;2026-02;2024-07-05;False
+TKT00115;2025-04-08;2025-05-26;COM075;SVC11;Difficulté de navigation;Haute;Résolu;48.3;Email;1.0;2025-04;2021-03-03;False
+TKT00116;2026-05-11;2026-05-16;COM076;SVC08;Problème de connexion;Critique;Résolu;5.6;Email;1.0;2026-05;2021-10-14;False
+TKT00117;2025-05-05;2025-05-14;COM048;SVC11;Erreur de paiement;Critique;Résolu;9.8;Guichet;1.0;2025-05;2021-03-03;False
+TKT00118;2026-04-30;;COM024;SVC06;Compte usager;Critique;En attente;;Téléphone;;2026-04;2022-06-18;False
+TKT00119;2026-02-04;;COM096;SVC02;Document non généré;Faible;En attente;;Téléphone;;2026-02;2024-07-05;False
+TKT00120;2025-05-07;2025-05-28;COM094;SVC12;Dossier bloqué;Haute;Fermé sans résolution;21.9;Email;2.0;2025-05;2021-08-13;False
+TKT00121;2025-01-06;2025-02-13;COM096;SVC09;Compte usager;Critique;Résolu;38.1;Téléphone;3.0;2025-01;2021-01-16;False
+TKT00122;2025-01-02;;COM045;SVC06;Problème de connexion;Moyenne;En attente;;Guichet;;2025-01;2022-06-18;False
+TKT00123;2025-06-13;2025-06-18;COM084;SVC03;Autre;Critique;Résolu;5.8;Téléphone;2.0;2025-06;2021-08-01;False
+TKT00124;2026-06-27;2026-07-30;COM015;SVC08;Autre;Faible;Résolu;33.1;Guichet;5.0;2026-06;2021-10-14;False
+TKT00125;2025-11-02;2025-11-28;COM009;SVC07;Problème de connexion;Critique;Escaladé;26.6;Formulaire web;;2025-11;2025-02-05;False
+TKT00126;2025-08-12;2025-09-03;COM090;SVC05;Erreur de paiement;Haute;Résolu;22.6;Téléphone;2.0;2025-08;2023-04-20;False
+TKT00127;2026-10-03;2026-10-15;COM092;SVC05;Compte usager;Critique;Fermé sans résolution;12.0;Formulaire web;3.0;2026-10;2023-04-20;False
+TKT00128;2025-10-14;2025-10-20;COM059;SVC01;Autre;Faible;Résolu;6.5;Téléphone;5.0;2025-10;2021-06-26;False
+TKT00129;2025-10-15;2025-10-25;COM020;SVC11;Autre;Faible;Fermé sans résolution;10.3;Formulaire web;2.0;2025-10;2021-03-03;False
+TKT00130;2026-10-20;2026-11-14;COM098;SVC04;Compte usager;Critique;Résolu;25.3;Guichet;1.0;2026-10;2022-05-23;False
+TKT00131;2026-03-08;2026-04-05;COM091;SVC11;Autre;Moyenne;Résolu;28.4;Téléphone;3.0;2026-03;2021-03-03;False
+TKT00132;2025-02-20;2025-03-05;COM054;SVC01;Difficulté de navigation;Faible;Résolu;13.7;Formulaire web;2.0;2025-02;2021-06-26;False
+TKT00133;2025-06-17;2025-07-03;COM053;SVC02;Dossier bloqué;Faible;Résolu;16.1;Guichet;4.0;2025-06;2024-07-05;False
+TKT00134;2026-08-05;2026-09-02;COM092;SVC07;Problème de connexion;Critique;Escaladé;28.5;Formulaire web;;2026-08;2025-02-05;False
+TKT00135;2026-05-29;2026-06-25;COM031;SVC08;Document non généré;Faible;Résolu;27.5;Téléphone;1.0;2026-05;2021-10-14;False
+TKT00136;2025-08-24;2025-09-19;COM032;SVC12;Problème de connexion;Haute;Résolu;26.5;Email;1.0;2025-08;2021-08-13;False
+TKT00137;2026-03-10;2026-04-02;COM097;SVC01;Erreur de paiement;Haute;Résolu;23.6;Formulaire web;2.0;2026-03;2021-06-26;False
+TKT00138;2025-05-13;2025-06-07;COM037;SVC01;Compte usager;Moyenne;Résolu;25.2;Email;3.0;2025-05;2021-06-26;False
+TKT00139;2026-11-23;2027-01-21;COM030;SVC06;Dossier bloqué;Faible;Résolu;59.3;Formulaire web;2.0;2026-11;2022-06-18;False
+TKT00140;2026-01-27;2026-02-15;COM066;SVC11;Difficulté de navigation;Haute;Résolu;19.2;Formulaire web;3.0;2026-01;2021-03-03;False
+TKT00141;2025-06-27;2025-09-05;COM043;SVC03;Document non généré;Haute;Résolu;70.4;Téléphone;4.0;2025-06;2021-08-01;False
+TKT00142;2025-06-17;2025-06-21;COM075;SVC10;Erreur de paiement;Critique;Résolu;4.9;Téléphone;5.0;2025-06;2023-01-26;False
+TKT00143;2025-04-25;2025-05-02;COM037;SVC08;Difficulté de navigation;Critique;Fermé sans résolution;7.8;Guichet;2.0;2025-04;2021-10-14;False
+TKT00144;2025-02-06;2025-03-05;COM073;SVC06;Document non généré;Haute;Résolu;27.2;Formulaire web;4.0;2025-02;2022-06-18;False
+TKT00145;2026-07-20;2026-08-09;COM090;SVC11;Problème de connexion;Moyenne;Résolu;20.0;Email;2.0;2026-07;2021-03-03;False
+TKT00146;2026-09-20;;COM084;SVC03;Problème de connexion;Moyenne;En attente;;Guichet;;2026-09;2021-08-01;False
+TKT00147;2025-09-27;2025-12-02;COM074;SVC05;Erreur de paiement;Haute;Résolu;66.1;Téléphone;4.0;2025-09;2023-04-20;False
+TKT00148;2025-05-05;2025-07-17;COM041;SVC11;Erreur de paiement;Haute;Résolu;73.7;Email;2.0;2025-05;2021-03-03;False
+TKT00149;2025-02-11;2025-03-15;COM004;SVC05;Difficulté de navigation;Critique;Résolu;32.6;Formulaire web;4.0;2025-02;2023-04-20;False
+TKT00150;2026-01-27;2026-02-21;COM090;SVC11;Dossier bloqué;Moyenne;Résolu;25.5;Email;1.0;2026-01;2021-03-03;False
+TKT00151;2025-10-07;2025-10-10;COM038;SVC11;Compte usager;Critique;Résolu;3.1;Formulaire web;2.0;2025-10;2021-03-03;False
+TKT00152;2025-07-06;2025-08-17;COM047;SVC10;Problème de connexion;Faible;Résolu;42.1;Email;2.0;2025-07;2023-01-26;False
+TKT00153;2026-02-18;;COM064;SVC07;Autre;Faible;En attente;;Formulaire web;;2026-02;2025-02-05;False
+TKT00154;2025-12-02;2026-01-10;COM055;SVC07;Problème de connexion;Critique;Résolu;39.1;Email;4.0;2025-12;2025-02-05;False
+TKT00155;2025-11-14;2025-12-04;COM003;SVC02;Compte usager;Critique;Résolu;20.5;Formulaire web;3.0;2025-11;2024-07-05;False
+TKT00156;2026-08-09;;COM072;SVC10;Difficulté de navigation;Faible;En attente;;Email;;2026-08;2023-01-26;False
+TKT00157;2026-05-01;2026-05-27;COM088;SVC01;Autre;Critique;Résolu;26.6;Téléphone;1.0;2026-05;2021-06-26;False
+TKT00158;2025-01-14;2025-01-21;COM035;SVC02;Dossier bloqué;Faible;Résolu;7.3;Formulaire web;4.0;2025-01;2024-07-05;False
+TKT00159;2026-05-10;2026-06-22;COM059;SVC07;Autre;Critique;Fermé sans résolution;43.6;Formulaire web;2.0;2026-05;2025-02-05;False
+TKT00160;2026-11-10;2026-11-27;COM041;SVC07;Erreur de paiement;Critique;Fermé sans résolution;17.1;Téléphone;1.0;2026-11;2025-02-05;False
+TKT00161;2026-05-31;2026-06-01;COM079;SVC05;Dossier bloqué;Critique;Résolu;1.7;Formulaire web;5.0;2026-05;2023-04-20;False
+TKT00162;2026-04-09;2026-05-23;COM098;SVC04;Difficulté de navigation;Haute;Résolu;44.8;Formulaire web;5.0;2026-04;2022-05-23;False
+TKT00163;2025-12-14;2026-01-05;COM017;SVC10;Dossier bloqué;Haute;Résolu;22.2;Téléphone;3.0;2025-12;2023-01-26;False
+TKT00164;2026-04-29;2026-05-13;COM064;SVC02;Autre;Moyenne;Résolu;14.8;Email;2.0;2026-04;2024-07-05;False
+TKT00165;2026-11-02;2026-12-26;COM045;SVC05;Document non généré;Moyenne;Résolu;54.4;Formulaire web;5.0;2026-11;2023-04-20;False
+TKT00166;2026-01-24;2026-02-04;COM014;SVC06;Document non généré;Moyenne;Escaladé;11.9;Formulaire web;;2026-01;2022-06-18;False
+TKT00167;2026-11-08;2026-11-15;COM017;SVC08;Autre;Moyenne;Résolu;7.1;Formulaire web;2.0;2026-11;2021-10-14;False
+TKT00168;2025-04-07;2025-04-12;COM082;SVC07;Compte usager;Faible;Résolu;5.8;Email;1.0;2025-04;2025-02-05;False
+TKT00169;2026-06-19;2026-06-23;COM084;SVC06;Difficulté de navigation;Faible;Fermé sans résolution;4.0;Formulaire web;2.0;2026-06;2022-06-18;False
+TKT00170;2025-01-19;2025-03-30;COM067;SVC08;Problème de connexion;Haute;Résolu;70.0;Téléphone;5.0;2025-01;2021-10-14;False
+TKT00171;2025-01-22;2025-02-04;COM034;SVC01;Problème de connexion;Haute;Résolu;13.2;Téléphone;5.0;2025-01;2021-06-26;False
+TKT00172;2025-09-14;2025-10-06;COM071;SVC03;Compte usager;Faible;Résolu;22.9;Formulaire web;2.0;2025-09;2021-08-01;False
+TKT00173;2025-03-18;2025-04-05;COM099;SVC07;Document non généré;Haute;Fermé sans résolution;18.9;Téléphone;5.0;2025-03;2025-02-05;False
+TKT00174;2026-07-15;2026-07-25;COM082;SVC09;Difficulté de navigation;Faible;Résolu;10.9;Guichet;5.0;2026-07;2021-01-16;False
+TKT00175;2025-07-07;2025-07-26;COM021;SVC08;Autre;Critique;Escaladé;19.0;Email;;2025-07;2021-10-14;False
+TKT00176;2026-10-19;2026-10-24;COM061;SVC04;Compte usager;Critique;Escaladé;5.9;Téléphone;;2026-10;2022-05-23;False
+TKT00177;2026-07-24;2026-08-17;COM038;SVC05;Document non généré;Critique;Résolu;24.4;Téléphone;4.0;2026-07;2023-04-20;False
+TKT00178;2026-04-05;2026-04-29;COM032;SVC02;Autre;Moyenne;Fermé sans résolution;24.8;Guichet;2.0;2026-04;2024-07-05;False
+TKT00179;2025-05-13;2025-06-27;COM092;SVC03;Erreur de paiement;Haute;Escaladé;45.7;Téléphone;;2025-05;2021-08-01;False
+TKT00180;2025-07-02;2025-07-19;COM044;SVC03;Problème de connexion;Haute;Escaladé;17.9;Guichet;;2025-07;2021-08-01;False
+TKT00181;2026-05-05;2026-06-02;COM001;SVC09;Difficulté de navigation;Haute;Escaladé;28.9;Formulaire web;;2026-05;2021-01-16;False
+TKT00182;2026-10-14;2026-11-25;COM004;SVC07;Dossier bloqué;Moyenne;Résolu;42.2;Téléphone;5.0;2026-10;2025-02-05;False
+TKT00183;2026-05-10;2026-05-20;COM021;SVC11;Compte usager;Faible;Résolu;10.4;Guichet;2.0;2026-05;2021-03-03;False
+TKT00184;2025-01-24;2025-03-12;COM058;SVC07;Dossier bloqué;Faible;Résolu;47.7;Téléphone;2.0;2025-01;2025-02-05;True
+TKT00185;2025-06-03;2025-07-08;COM058;SVC08;Difficulté de navigation;Moyenne;Résolu;35.7;Email;4.0;2025-06;2021-10-14;False
+TKT00186;2025-08-19;2025-09-26;COM087;SVC12;Dossier bloqué;Haute;Résolu;38.6;Guichet;2.0;2025-08;2021-08-13;False
+TKT00187;2025-09-26;2025-10-20;COM049;SVC09;Dossier bloqué;Faible;Résolu;24.2;Formulaire web;3.0;2025-09;2021-01-16;False
+TKT00188;2026-08-22;2026-09-08;COM001;SVC02;Dossier bloqué;Moyenne;Résolu;17.4;Formulaire web;5.0;2026-08;2024-07-05;False
+TKT00189;2025-10-31;;COM041;SVC04;Document non généré;Faible;En attente;;Email;;2025-10;2022-05-23;False
+TKT00190;2025-12-29;2026-01-11;COM060;SVC09;Document non généré;Moyenne;Résolu;13.0;Guichet;2.0;2025-12;2021-01-16;False
+TKT00191;2026-02-13;2026-03-12;COM056;SVC04;Problème de connexion;Critique;Résolu;27.1;Téléphone;1.0;2026-02;2022-05-23;False
+TKT00192;2026-08-06;2026-08-25;COM034;SVC07;Dossier bloqué;Haute;Résolu;19.9;Guichet;4.0;2026-08;2025-02-05;False
+TKT00193;2025-03-15;2025-03-20;COM082;SVC02;Dossier bloqué;Faible;Résolu;5.8;Guichet;3.0;2025-03;2024-07-05;False
+TKT00194;2026-05-20;2026-06-08;COM071;SVC11;Compte usager;Haute;Résolu;19.2;Formulaire web;1.0;2026-05;2021-03-03;False
+TKT00195;2026-08-31;2026-09-24;COM024;SVC01;Difficulté de navigation;Critique;Résolu;24.0;Guichet;4.0;2026-08;2021-06-26;False
+TKT00196;2026-07-23;;COM047;SVC11;Compte usager;Critique;En attente;;Formulaire web;;2026-07;2021-03-03;False
+TKT00197;2025-04-21;2025-05-24;COM070;SVC12;Problème de connexion;Critique;Fermé sans résolution;33.0;Guichet;5.0;2025-04;2021-08-13;False
+TKT00198;2025-09-26;2025-10-17;COM076;SVC06;Erreur de paiement;Haute;Résolu;21.2;Email;3.0;2025-09;2022-06-18;False
+TKT00199;2025-09-28;2025-10-14;COM071;SVC12;Compte usager;Faible;Résolu;16.2;Formulaire web;3.0;2025-09;2021-08-13;False
+TKT00200;2025-09-07;2025-10-07;COM064;SVC01;Autre;Haute;Résolu;30.5;Email;5.0;2025-09;2021-06-26;False
+TKT00201;2025-07-15;;COM036;SVC08;Erreur de paiement;Critique;En attente;;Guichet;;2025-07;2021-10-14;False
+TKT00202;2025-11-19;2025-12-28;COM057;SVC03;Dossier bloqué;Critique;Escaladé;39.7;Email;;2025-11;2021-08-01;False
+TKT00203;2025-09-02;2025-10-17;COM030;SVC02;Difficulté de navigation;Moyenne;Fermé sans résolution;45.0;Guichet;1.0;2025-09;2024-07-05;False
+TKT00204;2025-08-27;;COM048;SVC10;Dossier bloqué;Haute;En attente;;Téléphone;;2025-08;2023-01-26;False
+TKT00205;2026-05-19;2026-05-28;COM053;SVC09;Erreur de paiement;Faible;Escaladé;9.3;Email;;2026-05;2021-01-16;False
+TKT00206;2025-03-25;2025-04-19;COM003;SVC12;Autre;Faible;Résolu;25.3;Téléphone;4.0;2025-03;2021-08-13;False
+TKT00207;2026-08-03;2026-08-16;COM019;SVC01;Dossier bloqué;Moyenne;Résolu;13.0;Téléphone;2.0;2026-08;2021-06-26;False
+TKT00208;2026-11-09;2026-11-26;COM094;SVC12;Document non généré;Haute;Résolu;17.0;Guichet;4.0;2026-11;2021-08-13;False
+TKT00209;2026-10-15;2026-11-07;COM042;SVC10;Compte usager;Haute;Résolu;23.8;Email;3.0;2026-10;2023-01-26;False
+TKT00210;2025-04-28;;COM042;SVC09;Erreur de paiement;Haute;En attente;;Email;;2025-04;2021-01-16;False
+TKT00211;2026-08-03;2026-09-20;COM015;SVC11;Document non généré;Haute;Résolu;48.0;Formulaire web;3.0;2026-08;2021-03-03;False
+TKT00212;2025-04-04;2025-04-19;COM047;SVC12;Document non généré;Moyenne;Escaladé;15.0;Email;;2025-04;2021-08-13;False
+TKT00213;2025-08-09;2025-08-21;COM086;SVC11;Difficulté de navigation;Critique;Escaladé;12.3;Téléphone;;2025-08;2021-03-03;False
+TKT00214;2025-11-19;2025-12-29;COM033;SVC06;Autre;Moyenne;Résolu;40.0;Email;5.0;2025-11;2022-06-18;False
+TKT00215;2025-06-10;2025-07-09;COM077;SVC08;Problème de connexion;Haute;Escaladé;29.0;Téléphone;;2025-06;2021-10-14;False
+TKT00216;2025-07-25;2025-08-15;COM084;SVC08;Compte usager;Faible;Résolu;21.8;Guichet;1.0;2025-07;2021-10-14;False
+TKT00217;2026-03-27;2026-04-16;COM039;SVC07;Difficulté de navigation;Faible;Résolu;20.6;Formulaire web;3.0;2026-03;2025-02-05;False
+TKT00218;2026-11-02;;COM080;SVC06;Document non généré;Haute;En attente;;Guichet;;2026-11;2022-06-18;False
+TKT00219;2026-02-25;2026-05-08;COM029;SVC08;Document non généré;Haute;Résolu;72.8;Email;3.0;2026-02;2021-10-14;False
+TKT00220;2025-06-10;2025-06-23;COM079;SVC02;Difficulté de navigation;Critique;Escaladé;13.3;Formulaire web;;2025-06;2024-07-05;False
+TKT00221;2025-07-12;2025-08-08;COM053;SVC01;Document non généré;Faible;Résolu;27.3;Formulaire web;4.0;2025-07;2021-06-26;False
+TKT00222;2025-10-13;2025-12-02;COM093;SVC01;Problème de connexion;Haute;Résolu;50.1;Téléphone;3.0;2025-10;2021-06-26;False
+TKT00223;2025-03-12;2025-03-22;;SVC12;Compte usager;Critique;Résolu;10.4;Guichet;4.0;2025-03;2021-08-13;False
+TKT00224;2025-04-26;2025-05-14;COM034;SVC08;Compte usager;Faible;Escaladé;18.1;Téléphone;;2025-04;2021-10-14;False
+TKT00225;2025-10-05;2025-10-17;COM006;SVC06;Problème de connexion;Critique;Résolu;12.3;Guichet;4.0;2025-10;2022-06-18;False
+TKT00226;2026-11-19;2026-11-23;COM062;SVC05;Compte usager;Faible;Résolu;4.8;Email;3.0;2026-11;2023-04-20;False
+TKT00227;2025-01-27;2025-02-27;COM029;SVC06;Autre;Critique;Résolu;31.4;Formulaire web;5.0;2025-01;2022-06-18;False
+TKT00228;2026-04-16;2026-05-17;COM027;SVC12;Difficulté de navigation;Faible;Résolu;31.6;Guichet;1.0;2026-04;2021-08-13;False
+TKT00229;2025-09-10;2025-10-16;COM005;SVC10;Document non généré;Critique;Résolu;36.3;Formulaire web;2.0;2025-09;2023-01-26;False
+TKT00230;2026-05-13;2026-05-19;COM062;SVC09;Autre;Haute;Résolu;6.9;Formulaire web;2.0;2026-05;2021-01-16;False
+TKT00231;2026-10-15;2026-11-08;COM038;SVC04;Compte usager;Haute;Résolu;24.4;Guichet;3.0;2026-10;2022-05-23;False
+TKT00232;2026-04-20;2026-04-27;COM036;SVC07;Dossier bloqué;Faible;Escaladé;7.4;Email;;2026-04;2025-02-05;False
+TKT00233;2026-03-02;;COM010;SVC07;Compte usager;Haute;En attente;;Guichet;;2026-03;2025-02-05;False
+TKT00234;2025-01-26;2025-02-07;COM034;SVC06;Problème de connexion;Moyenne;Résolu;12.5;Téléphone;1.0;2025-01;2022-06-18;False
+TKT00235;2025-12-21;2026-01-03;COM082;SVC09;Autre;Moyenne;Fermé sans résolution;13.6;Téléphone;5.0;2025-12;2021-01-16;False
+TKT00236;2025-10-05;2025-10-25;COM087;SVC02;Autre;Critique;Résolu;20.5;Email;4.0;2025-10;2024-07-05;False
+TKT00237;2026-01-24;2026-01-31;COM008;SVC09;Document non généré;Moyenne;Résolu;7.1;Guichet;4.0;2026-01;2021-01-16;False
+TKT00238;2026-01-13;2026-01-27;COM047;SVC11;Problème de connexion;Critique;Résolu;14.8;Formulaire web;5.0;2026-01;2021-03-03;False
+TKT00239;2026-10-28;;COM040;SVC03;Problème de connexion;Haute;En attente;;Guichet;;2026-10;2021-08-01;False
+TKT00240;2026-08-25;;COM057;SVC02;Autre;Critique;En attente;;Guichet;;2026-08;2024-07-05;False
+TKT00241;2025-09-24;2025-10-22;COM060;SVC11;Compte usager;Moyenne;Résolu;28.5;Formulaire web;5.0;2025-09;2021-03-03;False
+TKT00242;2026-09-16;2026-10-21;COM006;SVC05;Document non généré;Haute;Résolu;;Téléphone;5.0;2026-09;2023-04-20;False
+TKT00243;2026-09-22;2026-11-03;COM029;SVC05;Problème de connexion;Faible;Résolu;42.5;Téléphone;1.0;2026-09;2023-04-20;False
+TKT00244;2026-08-14;2026-08-21;COM068;SVC07;Document non généré;Moyenne;Résolu;7.7;Téléphone;2.0;2026-08;2025-02-05;False
+TKT00245;2025-12-04;2025-12-09;COM040;SVC08;Dossier bloqué;Moyenne;Fermé sans résolution;5.2;Guichet;2.0;2025-12;2021-10-14;False
+TKT00246;2026-01-27;2026-02-07;COM002;SVC07;Problème de connexion;Moyenne;Escaladé;11.4;Email;;2026-01;2025-02-05;False
+TKT00247;2026-11-28;2026-12-19;COM026;SVC01;Erreur de paiement;Haute;Résolu;21.6;Guichet;5.0;2026-11;2021-06-26;False
+TKT00248;2026-01-30;;COM045;SVC10;Erreur de paiement;Critique;En attente;;Téléphone;;2026-01;2023-01-26;False
+TKT00249;2026-07-26;2026-08-14;COM051;SVC05;Erreur de paiement;Moyenne;Résolu;19.1;Formulaire web;3.0;2026-07;2023-04-20;False
+TKT00250;2026-08-11;;COM081;SVC12;Erreur de paiement;Critique;En attente;;Formulaire web;;2026-08;2021-08-13;False
+TKT00251;2026-06-14;2026-07-18;COM098;SVC02;Document non généré;Moyenne;Résolu;34.9;Email;1.0;2026-06;2024-07-05;False
+TKT00252;2025-06-07;2025-06-25;COM069;SVC01;Difficulté de navigation;Haute;Résolu;18.8;Email;3.0;2025-06;2021-06-26;False
+TKT00253;2026-09-30;;COM010;SVC05;Problème de connexion;Moyenne;En attente;;Guichet;;2026-09;2023-04-20;False
+TKT00254;2025-04-20;2025-04-25;COM004;SVC10;Compte usager;Faible;Résolu;5.3;Téléphone;4.0;2025-04;2023-01-26;False
+TKT00255;2026-10-10;2026-10-28;COM033;SVC02;Autre;Haute;Résolu;18.8;Formulaire web;2.0;2026-10;2024-07-05;False
+TKT00256;2025-11-17;2025-12-29;COM083;SVC12;Dossier bloqué;Haute;Résolu;42.4;Guichet;5.0;2025-11;2021-08-13;False
+TKT00257;2026-01-11;2026-03-15;COM035;SVC10;Autre;Haute;Résolu;63.9;Guichet;2.0;2026-01;2023-01-26;False
+TKT00258;2025-02-10;2025-04-23;COM057;SVC08;Difficulté de navigation;Critique;Escaladé;72.1;Téléphone;;2025-02;2021-10-14;False
+TKT00259;2026-11-17;2026-12-17;COM078;SVC03;Dossier bloqué;Critique;Escaladé;30.8;Email;;2026-11;2021-08-01;False
+TKT00260;2026-04-13;2026-04-30;COM027;SVC05;Erreur de paiement;Critique;Résolu;17.4;Email;5.0;2026-04;2023-04-20;False
+TKT00261;2025-02-28;2025-04-02;COM064;SVC06;Erreur de paiement;Critique;Résolu;33.1;Guichet;3.0;2025-02;2022-06-18;False
+TKT00262;2025-08-12;2025-08-22;COM035;SVC02;Difficulté de navigation;Haute;Résolu;10.9;Email;5.0;2025-08;2024-07-05;False
+TKT00263;2026-01-08;2026-01-25;COM073;SVC11;Dossier bloqué;Faible;Escaladé;17.3;Email;;2026-01;2021-03-03;False
+TKT00264;2025-01-31;2025-02-15;COM040;SVC06;Dossier bloqué;Critique;Résolu;15.8;Téléphone;4.0;2025-01;2022-06-18;False
+TKT00265;2025-05-10;2025-06-15;COM065;SVC01;Autre;Moyenne;Escaladé;36.1;Téléphone;;2025-05;2021-06-26;False
+TKT00266;2026-01-17;;;SVC12;Erreur de paiement;Critique;En attente;;Email;;2026-01;2021-08-13;False
+TKT00267;2025-07-20;2025-08-10;COM051;SVC01;Dossier bloqué;Critique;Résolu;21.5;Email;1.0;2025-07;2021-06-26;False
+TKT00268;2026-05-19;2026-07-04;COM057;SVC12;Autre;Haute;Résolu;46.3;Email;5.0;2026-05;2021-08-13;False
+TKT00269;2025-10-25;2025-12-25;COM068;SVC12;Problème de connexion;Critique;Résolu;61.4;Téléphone;4.0;2025-10;2021-08-13;False
+TKT00270;2025-09-20;2025-10-10;COM046;SVC02;Autre;Moyenne;Escaladé;20.7;Email;;2025-09;2024-07-05;False
+TKT00271;2025-09-29;;COM027;SVC05;Problème de connexion;Moyenne;En attente;;Téléphone;;2025-09;2023-04-20;False
+TKT00272;2025-06-26;2025-07-28;COM037;SVC10;Compte usager;Faible;Résolu;32.5;Formulaire web;2.0;2025-06;2023-01-26;False
+TKT00273;2026-08-13;2026-08-21;COM071;SVC09;Document non généré;Critique;Résolu;8.4;Email;3.0;2026-08;2021-01-16;False
+TKT00274;2025-06-10;2025-06-30;COM082;SVC12;Compte usager;Moyenne;Fermé sans résolution;20.3;Email;1.0;2025-06;2021-08-13;False
+TKT00275;2026-03-04;2026-03-31;COM052;SVC08;Erreur de paiement;Haute;Résolu;27.4;Téléphone;5.0;2026-03;2021-10-14;False
+TKT00276;2025-06-12;;COM072;SVC08;Erreur de paiement;Haute;En attente;;Email;;2025-06;2021-10-14;False
+TKT00277;2026-07-30;2026-08-19;COM073;SVC12;Dossier bloqué;Critique;Résolu;20.1;Formulaire web;5.0;2026-07;2021-08-13;False
+TKT00278;2026-05-29;2026-06-21;COM092;SVC10;Erreur de paiement;Critique;Résolu;23.7;Formulaire web;4.0;2026-05;2023-01-26;False
+TKT00279;2026-09-03;2026-10-22;COM044;SVC05;Document non généré;Haute;Résolu;49.8;Guichet;3.0;2026-09;2023-04-20;False
+TKT00280;2026-08-08;2026-09-05;COM067;SVC02;Erreur de paiement;Critique;Résolu;28.4;Téléphone;3.0;2026-08;2024-07-05;False
+TKT00281;2026-06-20;2026-07-05;COM025;SVC06;Document non généré;Haute;Résolu;15.3;Guichet;4.0;2026-06;2022-06-18;False
+TKT00282;2025-08-01;2025-08-21;COM049;SVC01;Dossier bloqué;Haute;Résolu;20.7;Guichet;1.0;2025-08;2021-06-26;False
+TKT00283;2026-09-02;2026-11-11;COM006;SVC08;Document non généré;Faible;Résolu;70.9;Formulaire web;3.0;2026-09;2021-10-14;False
+TKT00284;2025-06-25;2025-07-24;COM054;SVC01;Difficulté de navigation;Haute;Résolu;29.4;Téléphone;5.0;2025-06;2021-06-26;False
+TKT00285;2026-07-29;2026-08-18;COM016;SVC01;Compte usager;Haute;Résolu;20.8;Formulaire web;4.0;2026-07;2021-06-26;False
+TKT00286;2026-04-25;;COM034;SVC08;Compte usager;Critique;En attente;;Guichet;;2026-04;2021-10-14;False
+TKT00287;2025-01-28;2025-02-18;COM032;SVC10;Document non généré;Haute;Résolu;21.7;Formulaire web;3.0;2025-01;2023-01-26;False
+TKT00288;2026-02-22;2026-03-20;COM050;SVC12;Erreur de paiement;Haute;Fermé sans résolution;26.5;Email;1.0;2026-02;2021-08-13;False
+TKT00289;2026-07-29;;COM002;SVC07;Document non généré;Moyenne;En attente;;Email;;2026-07;2025-02-05;False
+TKT00290;2025-07-18;2025-07-26;COM034;SVC04;Erreur de paiement;Haute;Résolu;8.4;Téléphone;2.0;2025-07;2022-05-23;False
+TKT00291;2025-03-20;2025-04-11;COM061;SVC05;Difficulté de navigation;Faible;Résolu;22.3;Formulaire web;3.0;2025-03;2023-04-20;False
+TKT00292;2025-07-24;2025-08-07;COM095;SVC11;Difficulté de navigation;Critique;Escaladé;14.2;Téléphone;;2025-07;2021-03-03;False
+TKT00293;2026-10-11;2026-10-29;COM005;SVC10;Autre;Critique;Résolu;18.7;Téléphone;2.0;2026-10;2023-01-26;False
+TKT00294;2025-03-09;2025-04-22;COM080;SVC12;Autre;Moyenne;Résolu;44.8;Guichet;2.0;2025-03;2021-08-13;False
+TKT00295;2026-10-06;2026-10-10;COM091;SVC11;Erreur de paiement;Faible;Résolu;4.0;Formulaire web;5.0;2026-10;2021-03-03;False
+TKT00296;2025-12-27;2026-01-20;COM088;SVC08;Autre;Faible;Fermé sans résolution;24.3;Guichet;1.0;2025-12;2021-10-14;False
+TKT00297;2025-05-22;2025-06-15;COM054;SVC06;Erreur de paiement;Critique;Fermé sans résolution;24.2;Formulaire web;1.0;2025-05;2022-06-18;False
+TKT00298;2025-04-01;;COM060;SVC03;Document non généré;Moyenne;En attente;;Téléphone;;2025-04;2021-08-01;False
+TKT00299;2025-02-25;2025-03-14;COM009;SVC08;Document non généré;Moyenne;Escaladé;17.9;Email;;2025-02;2021-10-14;False
+TKT00300;2026-07-14;2026-07-26;COM029;SVC11;Dossier bloqué;Faible;Fermé sans résolution;12.2;Email;2.0;2026-07;2021-03-03;False
+TKT00301;2026-07-19;;COM029;SVC11;Compte usager;Critique;En attente;;Guichet;;2026-07;2021-03-03;False
+TKT00302;2025-09-29;;COM005;SVC09;Compte usager;Haute;En attente;;Formulaire web;;2025-09;2021-01-16;False
+TKT00303;2025-04-18;2025-05-11;COM081;SVC04;Erreur de paiement;Faible;Résolu;23.7;Téléphone;4.0;2025-04;2022-05-23;False
+TKT00304;2026-04-03;2026-04-16;COM025;SVC08;Dossier bloqué;Critique;Résolu;13.1;Téléphone;4.0;2026-04;2021-10-14;False
+TKT00305;2025-03-17;2025-03-27;COM068;SVC02;Autre;Critique;Résolu;10.5;Téléphone;4.0;2025-03;2024-07-05;False
+TKT00306;2026-03-04;;COM053;SVC05;Dossier bloqué;Critique;En attente;;Téléphone;;2026-03;2023-04-20;False
+TKT00307;2026-10-08;2026-10-20;COM030;SVC10;Erreur de paiement;Haute;Résolu;12.2;Email;3.0;2026-10;2023-01-26;False
+TKT00308;2025-02-11;;COM012;SVC11;Erreur de paiement;Critique;En attente;;Formulaire web;;2025-02;2021-03-03;False
+TKT00309;2026-07-27;2026-09-03;COM056;SVC02;Document non généré;Faible;Résolu;38.6;Formulaire web;5.0;2026-07;2024-07-05;False
+TKT00310;2026-03-29;2026-04-26;COM015;SVC12;Document non généré;Faible;Résolu;28.5;Guichet;2.0;2026-03;2021-08-13;False
+TKT00311;2025-04-05;2025-04-21;COM017;SVC07;Compte usager;Faible;Résolu;16.5;Formulaire web;5.0;2025-04;2025-02-05;False
+TKT00312;2026-11-18;2026-12-08;COM031;SVC04;Compte usager;Faible;Résolu;20.3;Téléphone;2.0;2026-11;2022-05-23;False
+TKT00313;2025-11-05;2025-12-09;COM054;SVC04;Autre;Faible;Escaladé;34.9;Formulaire web;;2025-11;2022-05-23;False
+TKT00314;2026-08-09;;COM095;SVC11;Dossier bloqué;Moyenne;En attente;;Email;;2026-08;2021-03-03;False
+TKT00315;2026-01-25;2026-02-02;COM033;SVC10;Compte usager;Moyenne;Résolu;8.2;Email;1.0;2026-01;2023-01-26;False
+TKT00316;2025-06-19;;COM100;SVC03;Dossier bloqué;Haute;En attente;;Téléphone;;2025-06;2021-08-01;False
+TKT00317;2025-01-04;2025-01-21;COM058;SVC05;Erreur de paiement;Haute;Résolu;17.5;Email;2.0;2025-01;2023-04-20;False
+TKT00318;2025-02-17;2025-05-03;COM028;SVC08;Difficulté de navigation;Haute;Résolu;75.2;Formulaire web;1.0;2025-02;2021-10-14;False
+TKT00319;2025-01-13;;COM080;SVC09;Document non généré;Critique;En attente;;Formulaire web;;2025-01;2021-01-16;False
+TKT00320;2025-10-25;2025-11-26;COM070;SVC07;Difficulté de navigation;Faible;Résolu;32.0;Formulaire web;3.0;2025-10;2025-02-05;False
+TKT00321;2026-11-16;2026-12-02;COM099;SVC05;Dossier bloqué;Moyenne;Fermé sans résolution;16.0;Formulaire web;3.0;2026-11;2023-04-20;False
+TKT00322;2026-07-15;2026-07-18;COM076;SVC02;Difficulté de navigation;Critique;Résolu;3.3;Formulaire web;4.0;2026-07;2024-07-05;False
+TKT00323;2025-07-01;2025-07-23;COM031;SVC11;Document non généré;Moyenne;Résolu;22.2;Formulaire web;1.0;2025-07;2021-03-03;False
+TKT00324;2025-01-24;2025-02-16;COM067;SVC10;Problème de connexion;Moyenne;Escaladé;23.3;Téléphone;;2025-01;2023-01-26;False
+TKT00325;2026-02-03;2026-02-20;COM077;SVC12;Difficulté de navigation;Critique;Résolu;17.1;Guichet;5.0;2026-02;2021-08-13;False
+TKT00326;2025-04-16;2025-05-05;COM079;SVC11;Problème de connexion;Critique;Résolu;19.8;Téléphone;1.0;2025-04;2021-03-03;False
+TKT00327;2025-12-20;2026-01-31;COM001;SVC08;Problème de connexion;Moyenne;Fermé sans résolution;42.0;Email;1.0;2025-12;2021-10-14;False
+TKT00328;2025-03-09;2025-04-16;COM046;SVC09;Dossier bloqué;Moyenne;Résolu;38.3;Email;4.0;2025-03;2021-01-16;False
+TKT00329;2025-12-17;2026-01-14;COM100;SVC10;Difficulté de navigation;Haute;Résolu;28.2;Formulaire web;3.0;2025-12;2023-01-26;False
+TKT00330;2026-06-18;;COM090;SVC08;Problème de connexion;Critique;En attente;;Guichet;;2026-06;2021-10-14;False
+TKT00331;2026-06-17;2026-07-07;COM036;SVC07;Difficulté de navigation;Critique;Résolu;20.2;Guichet;5.0;2026-06;2025-02-05;False
+TKT00332;2026-11-09;2026-12-23;COM034;SVC07;Document non généré;Haute;Résolu;44.4;Formulaire web;1.0;2026-11;2025-02-05;False
+TKT00333;2026-10-09;2026-10-15;COM069;SVC12;Problème de connexion;Moyenne;Résolu;6.0;Email;1.0;2026-10;2021-08-13;False
+TKT00334;2025-12-31;2026-01-17;COM009;SVC07;Compte usager;Faible;Fermé sans résolution;17.3;Email;5.0;2025-12;2025-02-05;False
+TKT00335;2025-08-26;2025-10-25;COM012;SVC07;Erreur de paiement;Moyenne;Résolu;60.5;Guichet;3.0;2025-08;2025-02-05;False
+TKT00336;2025-11-14;2026-01-12;COM029;SVC04;Autre;Critique;Escaladé;59.5;Formulaire web;;2025-11;2022-05-23;False
+TKT00337;2026-04-06;2026-05-02;COM047;SVC10;Erreur de paiement;Critique;Résolu;26.3;Téléphone;3.0;2026-04;2023-01-26;False
+TKT00338;2025-05-08;2025-06-25;COM096;SVC03;Compte usager;Faible;Fermé sans résolution;48.6;Guichet;3.0;2025-05;2021-08-01;False
+TKT00339;2025-12-28;2026-01-17;COM020;SVC07;Difficulté de navigation;Moyenne;Escaladé;20.2;Formulaire web;;2025-12;2025-02-05;False
+TKT00340;2025-09-02;2025-09-06;COM081;SVC12;Dossier bloqué;Faible;Résolu;4.6;Email;3.0;2025-09;2021-08-13;False
+TKT00341;2025-05-20;2025-05-28;COM017;SVC06;Document non généré;Haute;Fermé sans résolution;8.7;Email;4.0;2025-05;2022-06-18;False
+TKT00342;2025-12-17;2025-12-29;COM039;SVC12;Difficulté de navigation;Critique;Résolu;12.0;Téléphone;2.0;2025-12;2021-08-13;False
+TKT00343;2026-04-26;2026-05-18;COM069;SVC02;Document non généré;Faible;Résolu;22.2;Téléphone;2.0;2026-04;2024-07-05;False
+TKT00344;2025-06-13;2025-07-15;COM019;SVC06;Dossier bloqué;Moyenne;Résolu;32.2;Guichet;4.0;2025-06;2022-06-18;False
+TKT00345;2025-03-22;2025-04-01;COM015;SVC10;Problème de connexion;Critique;Résolu;10.0;Guichet;2.0;2025-03;2023-01-26;False
+TKT00346;2025-10-13;2025-11-29;COM002;SVC01;Problème de connexion;Moyenne;Résolu;47.3;Téléphone;1.0;2025-10;2021-06-26;False
+TKT00347;2026-11-12;;COM091;SVC09;Compte usager;Moyenne;En attente;;Email;;2026-11;2021-01-16;False
+TKT00348;2025-02-09;2025-02-19;COM079;SVC05;Erreur de paiement;Haute;Escaladé;10.3;Téléphone;;2025-02;2023-04-20;False
+TKT00349;2026-07-24;2026-09-12;COM067;SVC12;Erreur de paiement;Haute;Résolu;50.6;Guichet;1.0;2026-07;2021-08-13;False
+TKT00350;2025-06-08;2025-07-23;COM050;SVC12;Erreur de paiement;Moyenne;Résolu;45.8;Téléphone;5.0;2025-06;2021-08-13;False
+TKT00351;2026-01-04;2026-02-18;COM067;SVC02;Compte usager;Moyenne;Escaladé;45.4;Email;;2026-01;2024-07-05;False
+TKT00352;2026-07-04;2026-08-22;COM038;SVC05;Difficulté de navigation;Moyenne;Résolu;49.2;Formulaire web;2.0;2026-07;2023-04-20;False
+TKT00353;2026-04-29;2026-05-19;COM032;SVC06;Autre;Critique;Escaladé;20.5;Téléphone;;2026-04;2022-06-18;False
+TKT00354;2025-01-30;2025-02-13;COM064;SVC07;Difficulté de navigation;Haute;Fermé sans résolution;14.5;Formulaire web;2.0;2025-01;2025-02-05;True
+TKT00355;2025-07-14;2025-07-28;COM048;SVC02;Problème de connexion;Critique;Escaladé;14.0;Email;;2025-07;2024-07-05;False
+TKT00356;2026-04-25;2026-05-23;COM026;SVC06;Compte usager;Moyenne;Escaladé;28.5;Téléphone;;2026-04;2022-06-18;False
+TKT00357;2026-10-06;2026-11-17;COM058;SVC10;Problème de connexion;Moyenne;Escaladé;42.5;Téléphone;;2026-10;2023-01-26;False
+TKT00358;2025-11-24;2025-12-03;COM068;SVC05;Difficulté de navigation;Critique;Résolu;9.3;Guichet;4.0;2025-11;2023-04-20;False
+TKT00359;2026-10-09;2026-10-15;COM002;SVC03;Erreur de paiement;Faible;Résolu;6.3;Formulaire web;4.0;2026-10;2021-08-01;False
+TKT00360;2026-11-11;2026-11-24;COM072;SVC12;Problème de connexion;Faible;Escaladé;13.2;Email;;2026-11;2021-08-13;False
+TKT00361;2026-01-26;2026-02-10;COM085;SVC02;Difficulté de navigation;Faible;Résolu;15.2;Email;2.0;2026-01;2024-07-05;False
+TKT00362;2025-05-18;2025-05-29;COM099;SVC05;Difficulté de navigation;Moyenne;Résolu;11.6;Formulaire web;3.0;2025-05;2023-04-20;False
+TKT00363;2025-04-07;;COM084;SVC10;Document non généré;Moyenne;En attente;;Téléphone;;2025-04;2023-01-26;False
+TKT00364;2025-02-04;2025-03-09;COM034;SVC03;Autre;Moyenne;Résolu;33.6;Email;1.0;2025-02;2021-08-01;False
+TKT00365;2025-07-12;2025-07-22;COM062;SVC06;Dossier bloqué;Faible;Résolu;10.7;Guichet;2.0;2025-07;2022-06-18;False
+TKT00366;2025-10-31;2025-11-22;COM018;SVC06;Erreur de paiement;Critique;Résolu;22.8;Formulaire web;2.0;2025-10;2022-06-18;False
+TKT00367;2025-03-05;2025-03-20;COM074;SVC08;Compte usager;Critique;Résolu;15.4;Email;3.0;2025-03;2021-10-14;False
+TKT00368;2026-10-14;2026-10-31;COM039;SVC03;Document non généré;Haute;Résolu;17.9;Email;4.0;2026-10;2021-08-01;False
+TKT00369;2025-01-24;2025-02-18;COM022;SVC07;Document non généré;Haute;Résolu;25.1;Email;1.0;2025-01;2025-02-05;True
+TKT00370;2025-08-29;;COM047;SVC03;Autre;Haute;En attente;;Téléphone;;2025-08;2021-08-01;False
+TKT00371;2025-01-09;2025-01-25;COM093;SVC06;Erreur de paiement;Critique;Résolu;16.5;Formulaire web;1.0;2025-01;2022-06-18;False
+TKT00372;2025-01-25;2025-02-09;COM017;SVC08;Autre;Haute;Résolu;15.4;Téléphone;5.0;2025-01;2021-10-14;False
+TKT00373;2025-04-17;2025-04-29;COM091;SVC11;Erreur de paiement;Moyenne;Résolu;12.4;Guichet;4.0;2025-04;2021-03-03;False
+TKT00374;2026-06-17;2026-07-09;COM025;SVC07;Difficulté de navigation;Critique;Résolu;22.4;Téléphone;3.0;2026-06;2025-02-05;False
+TKT00375;2025-09-04;2025-09-17;COM090;SVC03;Autre;Faible;Escaladé;13.2;Téléphone;;2025-09;2021-08-01;False
+TKT00376;2026-03-28;2026-05-04;COM025;SVC08;Erreur de paiement;Haute;Résolu;37.2;Guichet;4.0;2026-03;2021-10-14;False
+TKT00377;2025-05-16;2025-06-12;COM026;SVC06;Dossier bloqué;Faible;Escaladé;27.8;Téléphone;;2025-05;2022-06-18;False
+TKT00378;2025-09-27;2025-10-15;COM026;SVC06;Document non généré;Haute;Résolu;18.9;Formulaire web;4.0;2025-09;2022-06-18;False
+TKT00379;2025-06-21;;COM031;SVC06;Erreur de paiement;Critique;En attente;;Guichet;;2025-06;2022-06-18;False
+TKT00380;2026-10-19;2026-11-01;COM052;SVC11;Autre;Haute;Fermé sans résolution;13.8;Formulaire web;1.0;2026-10;2021-03-03;False
+TKT00381;2025-04-04;2025-05-02;COM023;SVC11;Erreur de paiement;Moyenne;Résolu;28.1;Téléphone;4.0;2025-04;2021-03-03;False
+TKT00382;2025-07-26;2025-08-18;COM087;SVC04;Difficulté de navigation;Critique;Résolu;23.1;Téléphone;1.0;2025-07;2022-05-23;False
+TKT00383;2025-05-04;2025-06-12;COM009;SVC04;Dossier bloqué;Moyenne;Résolu;39.2;Téléphone;5.0;2025-05;2022-05-23;False
+TKT00384;2025-02-12;2025-05-06;COM013;SVC12;Dossier bloqué;Faible;Résolu;83.0;Guichet;4.0;2025-02;2021-08-13;False
+TKT00385;2025-02-11;2025-03-20;COM082;SVC08;Dossier bloqué;Haute;Fermé sans résolution;37.4;Téléphone;2.0;2025-02;2021-10-14;False
+TKT00386;2026-04-20;2026-06-04;COM073;SVC12;Erreur de paiement;Critique;Résolu;45.1;Guichet;1.0;2026-04;2021-08-13;False
+TKT00387;2026-11-16;2026-12-26;;SVC02;Compte usager;Moyenne;Escaladé;40.6;Email;;2026-11;2024-07-05;False
+TKT00388;2026-11-29;2027-01-01;COM054;SVC12;Erreur de paiement;Critique;Résolu;33.9;Téléphone;2.0;2026-11;2021-08-13;False
+TKT00389;2025-06-21;2025-07-10;COM017;SVC12;Compte usager;Haute;Fermé sans résolution;19.5;Téléphone;2.0;2025-06;2021-08-13;False
+TKT00390;2026-04-16;2026-04-30;COM076;SVC06;Problème de connexion;Moyenne;Résolu;14.1;Guichet;3.0;2026-04;2022-06-18;False
+TKT00391;2025-03-01;2025-04-24;COM091;SVC05;Document non généré;Faible;Escaladé;54.7;Téléphone;;2025-03;2023-04-20;False
+TKT00392;2026-01-31;2026-02-04;COM083;SVC07;Dossier bloqué;Haute;Résolu;4.4;Formulaire web;1.0;2026-01;2025-02-05;False
+TKT00393;2026-09-05;2026-09-28;COM054;SVC03;Autre;Moyenne;Escaladé;23.7;Formulaire web;;2026-09;2021-08-01;False
+TKT00394;2025-12-13;2026-01-09;COM094;SVC12;Dossier bloqué;Haute;Résolu;27.4;Téléphone;4.0;2025-12;2021-08-13;False
+TKT00395;2026-06-28;2026-07-16;COM095;SVC08;Erreur de paiement;Faible;Escaladé;18.8;Téléphone;;2026-06;2021-10-14;False
+TKT00396;2026-06-14;2026-07-11;COM036;SVC04;Dossier bloqué;Haute;Résolu;27.5;Email;4.0;2026-06;2022-05-23;False
+TKT00397;2026-11-21;2026-12-22;COM093;SVC05;Compte usager;Moyenne;Résolu;31.7;Formulaire web;2.0;2026-11;2023-04-20;False
+TKT00398;2025-08-11;2025-09-03;COM044;SVC11;Difficulté de navigation;Critique;Résolu;23.2;Guichet;3.0;2025-08;2021-03-03;False
+TKT00399;2025-10-31;2025-11-12;COM039;SVC07;Autre;Haute;Résolu;12.0;Email;4.0;2025-10;2025-02-05;False
+TKT00400;2026-01-08;2026-02-06;COM091;SVC08;Autre;Critique;Résolu;29.2;Formulaire web;1.0;2026-01;2021-10-14;False
+TKT00401;2025-03-06;2025-04-08;COM024;SVC10;Compte usager;Haute;Résolu;33.0;Téléphone;4.0;2025-03;2023-01-26;False
+TKT00402;2026-04-11;2026-06-14;COM075;SVC09;Erreur de paiement;Faible;Résolu;64.3;Téléphone;1.0;2026-04;2021-01-16;False
+TKT00403;2026-04-06;2026-04-23;COM033;SVC08;Difficulté de navigation;Haute;Résolu;17.4;Téléphone;2.0;2026-04;2021-10-14;False
+TKT00404;2025-02-08;;COM001;SVC07;Erreur de paiement;Moyenne;En attente;;Formulaire web;;2025-02;2025-02-05;False
+TKT00405;2026-08-06;2026-08-10;COM033;SVC03;Autre;Faible;Résolu;4.0;Guichet;5.0;2026-08;2021-08-01;False
+TKT00406;2025-03-05;;COM056;SVC03;Compte usager;Haute;En attente;;Formulaire web;;2025-03;2021-08-01;False
+TKT00407;2025-10-10;;COM011;SVC02;Document non généré;Haute;En attente;;Téléphone;;2025-10;2024-07-05;False
+TKT00408;2025-01-06;2025-02-18;COM076;SVC02;Problème de connexion;Moyenne;Résolu;43.1;Guichet;3.0;2025-01;2024-07-05;False
+TKT00409;2026-01-14;2026-01-27;COM034;SVC03;Erreur de paiement;Faible;Résolu;13.3;Formulaire web;5.0;2026-01;2021-08-01;False
+TKT00410;2025-07-25;;COM076;SVC10;Autre;Critique;En attente;;Téléphone;;2025-07;2023-01-26;False
+TKT00411;2025-04-04;2025-04-16;COM012;SVC10;Document non généré;Critique;Résolu;12.3;Téléphone;3.0;2025-04;2023-01-26;False
+TKT00412;2026-10-14;2026-11-08;COM045;SVC09;Problème de connexion;Critique;Résolu;25.4;Formulaire web;1.0;2026-10;2021-01-16;False
+TKT00413;2025-06-25;2025-07-17;COM055;SVC03;Document non généré;Faible;Fermé sans résolution;22.9;Email;2.0;2025-06;2021-08-01;False
+TKT00414;2026-10-22;2026-10-31;COM062;SVC10;Autre;Moyenne;Résolu;9.1;Email;4.0;2026-10;2023-01-26;False
+TKT00415;2025-06-25;2025-06-30;COM031;SVC02;Document non généré;Critique;Résolu;5.1;Formulaire web;2.0;2025-06;2024-07-05;False
+TKT00416;2026-01-28;2026-02-01;COM017;SVC10;Difficulté de navigation;Critique;Escaladé;4.6;Guichet;;2026-01;2023-01-26;False
+TKT00417;2025-06-16;;COM080;SVC10;Autre;Critique;En attente;;Formulaire web;;2025-06;2023-01-26;False
+TKT00418;2026-11-05;2026-12-21;COM003;SVC08;Difficulté de navigation;Moyenne;Résolu;46.4;Formulaire web;2.0;2026-11;2021-10-14;False
+TKT00419;2025-02-18;2025-03-09;COM053;SVC05;Compte usager;Faible;Résolu;19.9;Email;3.0;2025-02;2023-04-20;False
+TKT00420;2026-02-28;2026-04-13;COM007;SVC01;Problème de connexion;Haute;Résolu;44.2;Email;1.0;2026-02;2021-06-26;False
+TKT00421;2026-10-20;2026-11-09;COM090;SVC03;Dossier bloqué;Critique;Résolu;20.2;Formulaire web;4.0;2026-10;2021-08-01;False
+TKT00422;2026-06-04;;COM037;SVC05;Problème de connexion;Haute;En attente;;Guichet;;2026-06;2023-04-20;False
+TKT00423;2025-12-12;2026-01-14;COM077;SVC02;Problème de connexion;Faible;Résolu;33.5;Guichet;3.0;2025-12;2024-07-05;False
+TKT00424;2025-08-09;;COM061;SVC06;Autre;Critique;En attente;;Email;;2025-08;2022-06-18;False
+TKT00425;2025-01-26;2025-01-29;COM067;SVC01;Autre;Faible;Résolu;3.6;Formulaire web;2.0;2025-01;2021-06-26;False
+TKT00426;2026-02-06;2026-03-22;COM019;SVC05;Autre;Moyenne;Résolu;44.9;Email;4.0;2026-02;2023-04-20;False
+TKT00427;2025-05-15;2025-05-31;COM044;SVC08;Dossier bloqué;Moyenne;Résolu;16.8;Formulaire web;3.0;2025-05;2021-10-14;False
+TKT00428;2025-12-19;2025-12-20;COM090;SVC11;Document non généré;Faible;Fermé sans résolution;1.1;Formulaire web;4.0;2025-12;2021-03-03;False
+TKT00429;2026-05-15;2026-06-03;COM038;SVC06;Difficulté de navigation;Critique;Résolu;19.1;Email;4.0;2026-05;2022-06-18;False
+TKT00430;2026-05-07;2026-05-29;COM068;SVC10;Dossier bloqué;Moyenne;Résolu;22.3;Téléphone;2.0;2026-05;2023-01-26;False
+TKT00431;2026-10-10;2026-10-18;COM031;SVC08;Compte usager;Faible;Fermé sans résolution;8.6;Guichet;5.0;2026-10;2021-10-14;False
+TKT00432;2025-10-20;2025-11-04;COM072;SVC06;Compte usager;Faible;Résolu;15.0;Formulaire web;3.0;2025-10;2022-06-18;False
+TKT00433;2026-03-16;2026-04-14;COM091;SVC11;Autre;Haute;Résolu;29.8;Email;2.0;2026-03;2021-03-03;False
+TKT00434;2025-07-19;2025-08-01;COM062;SVC09;Autre;Moyenne;Résolu;13.2;Formulaire web;2.0;2025-07;2021-01-16;False
+TKT00435;2025-11-29;2025-12-07;COM095;SVC10;Problème de connexion;Haute;Résolu;8.9;Formulaire web;3.0;2025-11;2023-01-26;False
+TKT00436;2026-09-08;2026-09-24;COM023;SVC08;Compte usager;Faible;Résolu;16.0;Guichet;3.0;2026-09;2021-10-14;False
+TKT00437;2025-06-18;2025-07-17;COM074;SVC05;Document non généré;Faible;Résolu;29.1;Email;2.0;2025-06;2023-04-20;False
+TKT00438;2025-05-25;2025-06-19;COM098;SVC06;Document non généré;Critique;Résolu;25.0;Téléphone;2.0;2025-05;2022-06-18;False
+TKT00439;2025-12-31;2026-01-26;COM061;SVC02;Document non généré;Faible;Résolu;26.6;Email;5.0;2025-12;2024-07-05;False
+TKT00440;2026-09-02;2026-09-25;COM015;SVC11;Erreur de paiement;Faible;Résolu;23.5;Email;5.0;2026-09;2021-03-03;False
+TKT00441;2026-03-21;2026-04-04;COM032;SVC11;Difficulté de navigation;Moyenne;Fermé sans résolution;14.6;Téléphone;1.0;2026-03;2021-03-03;False
+TKT00442;2026-01-13;;COM078;SVC06;Problème de connexion;Critique;En attente;;Formulaire web;;2026-01;2022-06-18;False
+TKT00443;2026-11-10;;COM035;SVC11;Problème de connexion;Moyenne;En attente;;Téléphone;;2026-11;2021-03-03;False
+TKT00444;2025-07-06;2025-07-17;COM066;SVC04;Erreur de paiement;Critique;Escaladé;11.0;Formulaire web;;2025-07;2022-05-23;False
+TKT00445;2025-10-19;2025-11-17;COM058;SVC06;Erreur de paiement;Haute;Résolu;29.6;Guichet;2.0;2025-10;2022-06-18;False
+TKT00446;2026-03-31;2026-05-19;COM012;SVC02;Difficulté de navigation;Critique;Escaladé;49.3;Formulaire web;;2026-03;2024-07-05;False
+TKT00447;2026-02-11;2026-02-24;COM089;SVC01;Autre;Moyenne;Résolu;13.7;Téléphone;2.0;2026-02;2021-06-26;False
+TKT00448;2026-04-18;2026-05-08;COM058;SVC10;Erreur de paiement;Faible;Résolu;20.8;Formulaire web;4.0;2026-04;2023-01-26;False
+TKT00449;2025-09-28;2025-10-14;COM012;SVC02;Problème de connexion;Faible;Résolu;16.2;Téléphone;2.0;2025-09;2024-07-05;False
+TKT00450;2025-11-21;2025-12-05;COM084;SVC02;Dossier bloqué;Moyenne;Escaladé;14.7;Guichet;;2025-11;2024-07-05;False
+TKT00451;2025-02-15;2025-03-26;COM052;SVC02;Erreur de paiement;Moyenne;Escaladé;39.8;Email;;2025-02;2024-07-05;False
+TKT00452;2025-11-14;2026-01-16;COM081;SVC10;Compte usager;Critique;Escaladé;63.2;Téléphone;;2025-11;2023-01-26;False
+TKT00453;2026-06-25;2026-07-10;COM001;SVC09;Problème de connexion;Critique;Résolu;15.1;Formulaire web;3.0;2026-06;2021-01-16;False
+TKT00454;2025-03-22;2025-04-17;COM062;SVC08;Dossier bloqué;Faible;Résolu;26.9;Guichet;5.0;2025-03;2021-10-14;False
+TKT00455;2026-08-05;2026-08-25;COM095;SVC02;Difficulté de navigation;Critique;Résolu;20.9;Email;1.0;2026-08;2024-07-05;False
+TKT00456;2025-11-02;2025-12-04;COM057;SVC01;Erreur de paiement;Critique;Résolu;32.1;Formulaire web;3.0;2025-11;2021-06-26;False
+TKT00457;2025-07-27;2025-08-19;COM016;SVC12;Document non généré;Moyenne;Résolu;23.0;Téléphone;4.0;2025-07;2021-08-13;False
+TKT00458;2025-03-22;2025-03-24;COM036;SVC04;Autre;Haute;Résolu;2.5;Formulaire web;5.0;2025-03;2022-05-23;False
+TKT00459;2025-10-02;2025-12-01;COM015;SVC11;Document non généré;Haute;Résolu;60.9;Téléphone;2.0;2025-10;2021-03-03;False
+TKT00460;2026-06-26;2026-08-13;COM051;SVC01;Difficulté de navigation;Haute;Résolu;48.0;Téléphone;2.0;2026-06;2021-06-26;False
+TKT00461;2026-07-23;2026-08-10;COM054;SVC07;Dossier bloqué;Critique;Résolu;18.8;Téléphone;2.0;2026-07;2025-02-05;False
+TKT00462;2025-04-28;2025-06-10;COM024;SVC08;Dossier bloqué;Moyenne;Fermé sans résolution;43.8;Téléphone;1.0;2025-04;2021-10-14;False
+TKT00463;2026-05-04;;COM090;SVC02;Problème de connexion;Critique;En attente;;Guichet;;2026-05;2024-07-05;False
+TKT00464;2025-10-22;2025-11-09;COM044;SVC11;Autre;Moyenne;Résolu;18.3;Email;5.0;2025-10;2021-03-03;False
+TKT00465;2026-04-27;2026-05-12;COM045;SVC06;Document non généré;Faible;Résolu;15.6;Guichet;1.0;2026-04;2022-06-18;False
+TKT00466;2026-11-13;2026-12-08;COM014;SVC12;Difficulté de navigation;Haute;Escaladé;25.4;Email;;2026-11;2021-08-13;False
+TKT00467;2025-06-29;2025-07-10;COM024;SVC12;Difficulté de navigation;Haute;Escaladé;11.9;Email;;2025-06;2021-08-13;False
+TKT00468;2026-06-19;2026-07-28;COM050;SVC11;Dossier bloqué;Faible;Résolu;39.8;Téléphone;2.0;2026-06;2021-03-03;False
+TKT00469;2025-11-28;2025-12-19;COM059;SVC02;Compte usager;Moyenne;Escaladé;21.8;Email;;2025-11;2024-07-05;False
+TKT00470;2025-01-20;2025-02-20;COM086;SVC11;Autre;Haute;Escaladé;31.0;Guichet;;2025-01;2021-03-03;False
+TKT00471;2026-03-01;;COM058;SVC03;Dossier bloqué;Haute;En attente;;Formulaire web;;2026-03;2021-08-01;False
+TKT00472;2026-07-29;2026-08-20;COM051;SVC03;Autre;Faible;Escaladé;22.6;Email;;2026-07;2021-08-01;False
+TKT00473;2026-06-04;;COM081;SVC02;Dossier bloqué;Critique;En attente;;Email;;2026-06;2024-07-05;False
+TKT00474;2026-01-19;2026-02-22;COM007;SVC02;Problème de connexion;Moyenne;Résolu;34.0;Téléphone;3.0;2026-01;2024-07-05;False
+TKT00475;2025-02-27;2025-03-02;COM047;SVC06;Problème de connexion;Faible;Escaladé;3.2;Formulaire web;;2025-02;2022-06-18;False
+TKT00476;2025-04-22;2025-06-13;COM029;SVC06;Dossier bloqué;Haute;Résolu;52.1;Téléphone;2.0;2025-04;2022-06-18;False
+TKT00477;2026-06-17;2026-07-04;COM032;SVC01;Difficulté de navigation;Haute;Résolu;17.6;Formulaire web;1.0;2026-06;2021-06-26;False
+TKT00478;2026-06-04;2026-06-25;COM090;SVC03;Autre;Critique;Résolu;21.7;Guichet;2.0;2026-06;2021-08-01;False
+TKT00479;2025-05-15;2025-06-15;COM061;SVC11;Compte usager;Faible;Escaladé;31.1;Formulaire web;;2025-05;2021-03-03;False
+TKT00480;2026-07-03;2026-07-05;COM022;SVC09;Dossier bloqué;Critique;Résolu;2.8;Formulaire web;4.0;2026-07;2021-01-16;False
+TKT00481;2026-05-03;;COM083;SVC04;Autre;Moyenne;En attente;;Guichet;;2026-05;2022-05-23;False
+TKT00482;2025-07-29;2025-08-24;COM082;SVC01;Dossier bloqué;Haute;Résolu;26.0;Formulaire web;1.0;2025-07;2021-06-26;False
+TKT00483;2025-04-17;2025-06-18;COM079;SVC04;Document non généré;Haute;Résolu;62.5;Guichet;3.0;2025-04;2022-05-23;False
+TKT00484;2025-05-27;;COM008;SVC09;Document non généré;Haute;En attente;;Téléphone;;2025-05;2021-01-16;False
+TKT00485;2026-10-03;;COM008;SVC12;Problème de connexion;Critique;En attente;;Téléphone;;2026-10;2021-08-13;False
+TKT00486;2025-01-29;2025-02-06;COM008;SVC10;Problème de connexion;Faible;Résolu;8.1;Email;3.0;2025-01;2023-01-26;False
+TKT00487;2025-07-08;2025-08-09;COM013;SVC07;Dossier bloqué;Faible;Résolu;32.1;Formulaire web;4.0;2025-07;2025-02-05;False
+TKT00488;2026-02-23;2026-03-13;COM087;SVC05;Difficulté de navigation;Critique;Résolu;18.2;Téléphone;4.0;2026-02;2023-04-20;False
+TKT00489;2026-10-23;2026-12-12;COM095;SVC02;Difficulté de navigation;Critique;Résolu;50.0;Guichet;2.0;2026-10;2024-07-05;False
+TKT00490;2026-09-22;2026-10-27;COM019;SVC09;Dossier bloqué;Moyenne;Escaladé;35.7;Guichet;;2026-09;2021-01-16;False
+TKT00491;2026-11-15;;COM090;SVC04;Erreur de paiement;Faible;En attente;;Formulaire web;;2026-11;2022-05-23;False
+TKT00492;2026-03-17;2026-04-10;COM074;SVC10;Compte usager;Haute;Résolu;24.9;Formulaire web;5.0;2026-03;2023-01-26;False
+TKT00493;2025-01-06;2025-02-03;COM052;SVC06;Erreur de paiement;Faible;Résolu;28.3;Formulaire web;4.0;2025-01;2022-06-18;False
+TKT00494;2026-06-04;2026-07-16;COM084;SVC05;Erreur de paiement;Faible;Résolu;42.6;Email;5.0;2026-06;2023-04-20;False
+TKT00495;2025-11-09;2025-11-30;COM025;SVC10;Autre;Faible;Résolu;21.8;Formulaire web;3.0;2025-11;2023-01-26;False
+TKT00496;2025-01-15;;COM041;SVC12;Dossier bloqué;Critique;En attente;;Formulaire web;;2025-01;2021-08-13;False
+TKT00497;2026-06-19;2026-07-14;COM063;SVC12;Compte usager;Haute;Résolu;25.4;Guichet;3.0;2026-06;2021-08-13;False
+TKT00498;2026-11-28;2026-12-18;COM074;SVC02;Autre;Faible;Résolu;20.3;Formulaire web;1.0;2026-11;2024-07-05;False
+TKT00499;2026-05-26;;COM013;SVC03;Autre;Critique;En attente;;Email;;2026-05;2021-08-01;False
+TKT00500;2025-10-05;2025-10-09;COM004;SVC06;Erreur de paiement;Critique;Résolu;4.6;Guichet;2.0;2025-10;2022-06-18;False
+TKT00501;2026-03-02;2026-03-23;COM047;SVC12;Erreur de paiement;Faible;Résolu;21.8;Guichet;2.0;2026-03;2021-08-13;False
+TKT00502;2025-06-12;2025-07-16;COM080;SVC10;Autre;Moyenne;Résolu;34.2;Formulaire web;2.0;2025-06;2023-01-26;False
+TKT00503;2026-04-18;2026-05-19;COM089;SVC05;Compte usager;Faible;Résolu;31.5;Formulaire web;2.0;2026-04;2023-04-20;False
+TKT00504;2025-04-14;2025-05-03;COM038;SVC01;Erreur de paiement;Faible;Escaladé;19.4;Guichet;;2025-04;2021-06-26;False
+TKT00505;2025-08-13;2025-08-28;COM030;SVC07;Document non généré;Moyenne;Fermé sans résolution;15.9;Téléphone;4.0;2025-08;2025-02-05;False
+TKT00506;2025-08-11;2025-09-15;COM080;SVC05;Compte usager;Critique;Résolu;35.4;Téléphone;4.0;2025-08;2023-04-20;False
+TKT00507;2026-10-13;2026-10-25;COM076;SVC02;Autre;Faible;Résolu;12.5;Formulaire web;5.0;2026-10;2024-07-05;False
+TKT00508;2026-03-09;;COM084;SVC09;Erreur de paiement;Critique;En attente;;Email;;2026-03;2021-01-16;False
+TKT00509;2025-11-09;2025-11-18;COM028;SVC07;Difficulté de navigation;Critique;Résolu;9.5;Guichet;5.0;2025-11;2025-02-05;False
+TKT00510;2026-08-16;;COM015;SVC07;Compte usager;Haute;En attente;;Email;;2026-08;2025-02-05;False
+TKT00511;2025-05-20;;COM020;SVC08;Autre;Faible;En attente;;Téléphone;;2025-05;2021-10-14;False
+TKT00512;2026-06-29;2026-07-03;COM085;SVC06;Autre;Critique;Escaladé;4.5;Email;;2026-06;2022-06-18;False
+TKT00513;2026-08-31;2026-10-20;COM025;SVC07;Document non généré;Faible;Escaladé;50.4;Formulaire web;;2026-08;2025-02-05;False
+TKT00514;2025-03-27;;COM082;SVC04;Compte usager;Moyenne;En attente;;Email;;2025-03;2022-05-23;False
+TKT00515;2025-03-04;2025-04-11;COM057;SVC02;Problème de connexion;Faible;Résolu;38.0;Guichet;2.0;2025-03;2024-07-05;False
+TKT00516;2025-10-08;2025-10-29;COM067;SVC12;Erreur de paiement;Faible;Résolu;21.7;Guichet;4.0;2025-10;2021-08-13;False
+TKT00517;2025-01-27;;COM009;SVC06;Erreur de paiement;Critique;En attente;;Téléphone;;2025-01;2022-06-18;False
+TKT00518;2026-07-06;;COM098;SVC09;Autre;Critique;En attente;;Email;;2026-07;2021-01-16;False
+TKT00519;2025-10-10;2025-10-24;COM010;SVC01;Erreur de paiement;Moyenne;Résolu;14.1;Email;3.0;2025-10;2021-06-26;False
+TKT00520;2026-04-22;2026-05-02;COM057;SVC03;Erreur de paiement;Haute;Résolu;10.2;Formulaire web;3.0;2026-04;2021-08-01;False
+TKT00521;2025-01-25;2025-03-08;COM100;SVC08;Document non généré;Critique;Résolu;42.8;Guichet;1.0;2025-01;2021-10-14;False
+TKT00522;2026-02-12;;COM071;SVC09;Document non généré;Faible;En attente;;Formulaire web;;2026-02;2021-01-16;False
+TKT00523;2026-08-04;2026-08-10;COM025;SVC08;Autre;Faible;Résolu;6.3;Téléphone;4.0;2026-08;2021-10-14;False
+TKT00524;2026-03-25;2026-04-12;COM001;SVC10;Document non généré;Critique;Résolu;18.9;Téléphone;3.0;2026-03;2023-01-26;False
+TKT00525;2025-10-14;2025-11-05;COM005;SVC09;Autre;Moyenne;Résolu;22.7;Téléphone;4.0;2025-10;2021-01-16;False
+TKT00526;2025-02-04;2025-02-20;COM004;SVC06;Erreur de paiement;Critique;Fermé sans résolution;16.1;Téléphone;1.0;2025-02;2022-06-18;False
+TKT00527;2026-05-09;2026-06-07;COM013;SVC02;Autre;Critique;Résolu;29.0;Téléphone;3.0;2026-05;2024-07-05;False
+TKT00528;2025-11-08;2025-11-22;COM058;SVC01;Dossier bloqué;Faible;Résolu;14.7;Formulaire web;4.0;2025-11;2021-06-26;False
+TKT00529;2026-09-25;2026-10-09;COM044;SVC06;Dossier bloqué;Moyenne;Résolu;14.1;Téléphone;2.0;2026-09;2022-06-18;False
+TKT00530;2026-02-22;2026-03-19;COM058;SVC01;Erreur de paiement;Moyenne;Résolu;25.0;Email;4.0;2026-02;2021-06-26;False
+TKT00531;2025-10-14;2025-10-26;COM069;SVC04;Dossier bloqué;Haute;Escaladé;;Email;;2025-10;2022-05-23;False
+TKT00532;2025-10-06;2025-10-21;COM071;SVC03;Difficulté de navigation;Faible;Résolu;15.1;Formulaire web;4.0;2025-10;2021-08-01;False
+TKT00533;2026-12-01;2026-12-19;COM065;SVC10;Dossier bloqué;Critique;Résolu;18.1;Email;1.0;2026-12;2023-01-26;False
+TKT00534;2025-03-22;2025-04-08;COM009;SVC05;Problème de connexion;Moyenne;Résolu;17.7;Téléphone;3.0;2025-03;2023-04-20;False
+TKT00535;2025-10-29;2025-11-11;COM015;SVC10;Autre;Critique;Résolu;13.4;Formulaire web;5.0;2025-10;2023-01-26;False
+TKT00536;2025-10-26;2025-11-06;COM090;SVC10;Dossier bloqué;Critique;Escaladé;11.3;Téléphone;;2025-10;2023-01-26;False
+TKT00537;2026-05-02;2026-05-08;COM055;SVC03;Compte usager;Moyenne;Résolu;6.1;Formulaire web;2.0;2026-05;2021-08-01;False
+TKT00538;2026-01-27;2026-04-27;COM066;SVC02;Difficulté de navigation;Critique;Résolu;90.5;Email;2.0;2026-01;2024-07-05;False
+TKT00539;2026-02-13;2026-02-22;COM018;SVC08;Compte usager;Haute;Résolu;9.2;Formulaire web;1.0;2026-02;2021-10-14;False
+TKT00540;2025-06-20;2025-08-21;COM014;SVC06;Difficulté de navigation;Critique;Fermé sans résolution;62.1;Email;3.0;2025-06;2022-06-18;False
+TKT00541;2026-08-04;2026-08-18;COM042;SVC01;Difficulté de navigation;Critique;Escaladé;14.2;Guichet;;2026-08;2021-06-26;False
+TKT00542;2026-11-18;;COM071;SVC06;Autre;Haute;En attente;;Formulaire web;;2026-11;2022-06-18;False
+TKT00543;2025-01-05;2025-02-08;COM004;SVC03;Difficulté de navigation;Faible;Escaladé;34.8;Guichet;;2025-01;2021-08-01;False
+TKT00544;2025-04-26;2025-05-09;COM032;SVC02;Compte usager;Faible;Fermé sans résolution;13.9;Téléphone;4.0;2025-04;2024-07-05;False
+TKT00545;2025-11-07;2025-12-26;COM048;SVC07;Dossier bloqué;Critique;Résolu;49.4;Téléphone;2.0;2025-11;2025-02-05;False
+TKT00546;2025-12-25;;COM011;SVC12;Document non généré;Moyenne;En attente;;Téléphone;;2025-12;2021-08-13;False
+TKT00547;2026-10-15;2026-11-24;COM045;SVC05;Compte usager;Faible;Résolu;40.9;Email;3.0;2026-10;2023-04-20;False
+TKT00548;2025-02-18;;COM008;SVC05;Erreur de paiement;Faible;En attente;;Formulaire web;;2025-02;2023-04-20;False
+TKT00549;2026-10-01;;COM046;SVC08;Problème de connexion;Faible;En attente;;Formulaire web;;2026-10;2021-10-14;False
+TKT00550;2025-11-24;2025-12-04;COM003;SVC05;Difficulté de navigation;Moyenne;Résolu;10.9;Email;3.0;2025-11;2023-04-20;False
+TKT00551;2026-05-12;2026-05-23;COM016;SVC10;Problème de connexion;Faible;Résolu;11.1;Guichet;3.0;2026-05;2023-01-26;False
+TKT00552;2026-06-11;2026-07-15;COM037;SVC06;Problème de connexion;Haute;Résolu;34.4;Email;1.0;2026-06;2022-06-18;False
+TKT00553;2025-06-16;2025-07-03;COM068;SVC04;Autre;Critique;Résolu;17.3;Guichet;5.0;2025-06;2022-05-23;False
+TKT00554;2025-02-24;2025-03-16;COM074;SVC07;Erreur de paiement;Moyenne;Escaladé;20.6;Email;;2025-02;2025-02-05;False
+TKT00555;2025-05-30;2025-06-09;COM010;SVC12;Dossier bloqué;Moyenne;Résolu;10.5;Email;1.0;2025-05;2021-08-13;False
+TKT00556;2026-06-04;2026-07-14;COM022;SVC07;Document non généré;Moyenne;Résolu;40.9;Téléphone;5.0;2026-06;2025-02-05;False
+TKT00557;2025-07-03;2025-08-01;COM034;SVC03;Compte usager;Faible;Résolu;29.5;Guichet;3.0;2025-07;2021-08-01;False
+TKT00558;2026-01-08;;COM095;SVC12;Compte usager;Critique;En attente;;Guichet;;2026-01;2021-08-13;False
+TKT00559;2025-11-12;;COM092;SVC10;Problème de connexion;Moyenne;En attente;;Guichet;;2025-11;2023-01-26;False
+TKT00560;2026-11-08;2026-11-15;COM030;SVC06;Dossier bloqué;Critique;Escaladé;7.3;Téléphone;;2026-11;2022-06-18;False
+TKT00561;2025-01-29;;COM039;SVC07;Document non généré;Moyenne;En attente;;Email;;2025-01;2025-02-05;True
+TKT00562;2025-09-05;2025-09-17;COM088;SVC11;Autre;Moyenne;Résolu;12.0;Email;4.0;2025-09;2021-03-03;False
+TKT00563;2026-06-23;2026-07-19;COM032;SVC02;Autre;Critique;Résolu;26.9;Email;1.0;2026-06;2024-07-05;False
+TKT00564;2026-05-29;2026-08-07;COM041;SVC01;Problème de connexion;Faible;Résolu;70.4;Guichet;4.0;2026-05;2021-06-26;False
+TKT00565;2026-02-27;2026-03-19;COM076;SVC12;Compte usager;Critique;Fermé sans résolution;20.4;Guichet;2.0;2026-02;2021-08-13;False
+TKT00566;2026-10-22;2026-10-30;COM068;SVC06;Document non généré;Critique;Résolu;8.6;Guichet;1.0;2026-10;2022-06-18;False
+TKT00567;2026-02-12;;COM088;SVC02;Erreur de paiement;Critique;En attente;;Formulaire web;;2026-02;2024-07-05;False
+TKT00568;2026-06-21;2026-08-02;COM080;SVC03;Erreur de paiement;Haute;Escaladé;42.2;Formulaire web;;2026-06;2021-08-01;False
+TKT00569;2026-03-31;2026-07-07;COM002;SVC08;Difficulté de navigation;Moyenne;Résolu;98.4;Formulaire web;2.0;2026-03;2021-10-14;False
+TKT00570;2025-10-20;2025-10-24;COM037;SVC01;Compte usager;Faible;Escaladé;4.4;Email;;2025-10;2021-06-26;False
+TKT00571;2025-04-20;2025-05-07;COM066;SVC05;Dossier bloqué;Moyenne;Résolu;17.0;Guichet;2.0;2025-04;2023-04-20;False
+TKT00572;2025-06-28;2025-08-15;COM072;SVC11;Autre;Faible;Résolu;48.5;Téléphone;4.0;2025-06;2021-03-03;False
+TKT00573;2025-03-05;2025-03-09;COM016;SVC05;Dossier bloqué;Haute;Résolu;4.7;Téléphone;3.0;2025-03;2023-04-20;False
+TKT00574;2025-07-13;2025-08-19;COM076;SVC06;Erreur de paiement;Moyenne;Résolu;37.1;Formulaire web;5.0;2025-07;2022-06-18;False
+TKT00575;2025-12-24;2026-02-04;COM049;SVC07;Compte usager;Moyenne;Escaladé;42.8;Téléphone;;2025-12;2025-02-05;False
+TKT00576;2025-11-12;2025-11-17;COM084;SVC07;Erreur de paiement;Moyenne;Résolu;5.9;Guichet;4.0;2025-11;2025-02-05;False
+TKT00577;2026-05-30;2026-07-01;COM012;SVC04;Erreur de paiement;Critique;Résolu;32.0;Formulaire web;3.0;2026-05;2022-05-23;False
+TKT00578;2025-08-04;;COM025;SVC04;Difficulté de navigation;Haute;En attente;;Téléphone;;2025-08;2022-05-23;False
+TKT00579;2026-11-04;2026-11-20;COM038;SVC01;Dossier bloqué;Moyenne;Résolu;16.8;Téléphone;3.0;2026-11;2021-06-26;False
+TKT00580;2026-10-25;2026-11-14;COM042;SVC12;Erreur de paiement;Critique;Résolu;20.5;Formulaire web;3.0;2026-10;2021-08-13;False
+TKT00581;2026-01-13;;COM009;SVC11;Autre;Moyenne;En attente;;Email;;2026-01;2021-03-03;False
+TKT00582;2025-08-11;2025-08-16;COM045;SVC09;Autre;Moyenne;Escaladé;5.3;Formulaire web;;2025-08;2021-01-16;False
+TKT00583;2026-07-23;2026-08-11;COM077;SVC05;Erreur de paiement;Faible;Résolu;19.7;Guichet;5.0;2026-07;2023-04-20;False
+TKT00584;2026-08-23;2026-10-16;COM033;SVC08;Difficulté de navigation;Faible;Résolu;54.6;Email;1.0;2026-08;2021-10-14;False
+TKT00585;2026-05-27;2026-06-22;COM030;SVC12;Difficulté de navigation;Critique;Résolu;26.0;Guichet;3.0;2026-05;2021-08-13;False
+TKT00586;2025-04-11;2025-04-20;COM072;SVC01;Compte usager;Haute;Résolu;9.0;Formulaire web;2.0;2025-04;2021-06-26;False
+TKT00587;2026-04-01;2026-05-06;COM095;SVC10;Difficulté de navigation;Critique;Résolu;35.3;Formulaire web;1.0;2026-04;2023-01-26;False
+TKT00588;2026-11-08;;COM046;SVC01;Autre;Haute;En attente;;Guichet;;2026-11;2021-06-26;False
+TKT00589;2025-05-01;2025-07-19;COM032;SVC04;Document non généré;Faible;Résolu;79.4;Email;2.0;2025-05;2022-05-23;False
+TKT00590;2025-10-27;;COM006;SVC07;Document non généré;Faible;En attente;;Email;;2025-10;2025-02-05;False
+TKT00591;2026-11-01;2026-11-25;COM038;SVC11;Difficulté de navigation;Haute;Résolu;24.9;Email;5.0;2026-11;2021-03-03;False
+TKT00592;2025-11-22;2026-01-05;COM092;SVC11;Problème de connexion;Moyenne;Résolu;44.4;Guichet;3.0;2025-11;2021-03-03;False
+TKT00593;2025-09-21;2025-09-29;COM085;SVC11;Compte usager;Haute;Résolu;8.4;Email;3.0;2025-09;2021-03-03;False
+TKT00594;2026-03-25;2026-04-17;COM077;SVC12;Problème de connexion;Critique;Résolu;23.5;Téléphone;3.0;2026-03;2021-08-13;False
+TKT00595;2025-05-21;2025-06-10;COM019;SVC06;Compte usager;Haute;Résolu;20.5;Formulaire web;2.0;2025-05;2022-06-18;False
+TKT00596;2025-10-19;;COM092;SVC09;Problème de connexion;Faible;En attente;;Formulaire web;;2025-10;2021-01-16;False
+TKT00597;2026-08-30;2026-09-21;COM093;SVC11;Document non généré;Moyenne;Fermé sans résolution;22.0;Guichet;4.0;2026-08;2021-03-03;False
+TKT00598;2025-12-26;;COM058;SVC03;Dossier bloqué;Haute;En attente;;Guichet;;2025-12;2021-08-01;False
+TKT00599;2026-09-24;2026-10-04;COM016;SVC06;Dossier bloqué;Faible;Résolu;10.6;Formulaire web;5.0;2026-09;2022-06-18;False
+TKT00600;2025-04-19;2025-06-25;COM094;SVC06;Document non généré;Haute;Résolu;67.8;Formulaire web;1.0;2025-04;2022-06-18;False
+TKT00601;2025-03-06;2025-03-17;COM078;SVC08;Problème de connexion;Moyenne;Résolu;11.3;Email;1.0;2025-03;2021-10-14;False
+TKT00602;2026-03-27;2026-04-20;COM044;SVC11;Problème de connexion;Haute;Résolu;24.4;Email;5.0;2026-03;2021-03-03;False
+TKT00603;2026-08-18;2026-09-17;COM070;SVC02;Difficulté de navigation;Critique;Résolu;30.2;Formulaire web;3.0;2026-08;2024-07-05;False
+TKT00604;2026-09-01;2026-09-06;COM020;SVC10;Autre;Faible;Résolu;5.8;Téléphone;3.0;2026-09;2023-01-26;False
+TKT00605;2025-11-18;2025-11-24;COM009;SVC02;Document non généré;Haute;Escaladé;6.2;Email;;2025-11;2024-07-05;False
+TKT00606;2026-11-02;2026-11-29;COM081;SVC08;Dossier bloqué;Moyenne;Résolu;27.8;Guichet;4.0;2026-11;2021-10-14;False
+TKT00607;2026-02-12;2026-02-27;COM090;SVC09;Erreur de paiement;Moyenne;Fermé sans résolution;15.3;Guichet;4.0;2026-02;2021-01-16;False
+TKT00608;2026-07-27;;COM098;SVC07;Autre;Moyenne;En attente;;Email;;2026-07;2025-02-05;False
+TKT00609;2025-05-30;2025-06-19;COM005;SVC11;Erreur de paiement;Critique;Résolu;20.2;Téléphone;5.0;2025-05;2021-03-03;False
+TKT00610;2025-04-18;;COM014;SVC09;Problème de connexion;Critique;En attente;;Téléphone;;2025-04;2021-01-16;False
+TKT00611;2025-01-01;;COM037;SVC09;Problème de connexion;Moyenne;En attente;;Email;;2025-01;2021-01-16;False
+TKT00612;2025-03-10;2025-03-21;COM098;SVC10;Difficulté de navigation;Faible;Résolu;11.6;Email;1.0;2025-03;2023-01-26;False
+TKT00613;2026-01-09;2026-02-16;COM048;SVC02;Difficulté de navigation;Faible;Escaladé;38.2;Email;;2026-01;2024-07-05;False
+TKT00614;2025-01-24;2025-02-25;COM016;SVC10;Document non généré;Haute;Résolu;32.4;Téléphone;1.0;2025-01;2023-01-26;False
+TKT00615;2025-08-05;2025-08-12;COM051;SVC02;Document non généré;Critique;Fermé sans résolution;7.9;Guichet;2.0;2025-08;2024-07-05;False
+TKT00616;2026-06-11;2026-06-28;COM007;SVC02;Document non généré;Faible;Résolu;17.0;Téléphone;3.0;2026-06;2024-07-05;False
+TKT00617;2026-10-16;2026-12-02;COM050;SVC04;Difficulté de navigation;Moyenne;Résolu;47.9;Formulaire web;4.0;2026-10;2022-05-23;False
+TKT00618;2025-06-21;;COM067;SVC01;Compte usager;Critique;En attente;;Email;;2025-06;2021-06-26;False
+TKT00619;2026-11-27;2026-12-25;COM086;SVC04;Dossier bloqué;Moyenne;Fermé sans résolution;28.8;Guichet;5.0;2026-11;2022-05-23;False
+TKT00620;2025-01-19;2025-02-11;COM037;SVC01;Problème de connexion;Moyenne;Résolu;23.6;Guichet;1.0;2025-01;2021-06-26;False
+TKT00621;2025-09-05;2025-10-14;COM047;SVC03;Dossier bloqué;Haute;Résolu;39.8;Formulaire web;4.0;2025-09;2021-08-01;False
+TKT00622;2025-11-15;2025-12-21;COM062;SVC10;Erreur de paiement;Moyenne;Escaladé;36.9;Email;;2025-11;2023-01-26;False
+TKT00623;2026-07-23;2026-09-02;COM035;SVC04;Difficulté de navigation;Moyenne;Résolu;41.7;Téléphone;4.0;2026-07;2022-05-23;False
+TKT00624;2025-03-23;2025-05-03;COM069;SVC02;Compte usager;Critique;Escaladé;41.3;Téléphone;;2025-03;2024-07-05;False
+TKT00625;2025-01-28;2025-03-10;COM081;SVC09;Dossier bloqué;Critique;Résolu;41.0;Téléphone;5.0;2025-01;2021-01-16;False
+TKT00626;2025-12-21;2026-01-14;COM089;SVC06;Autre;Faible;Résolu;24.4;Email;2.0;2025-12;2022-06-18;False
+TKT00627;2026-04-08;2026-04-15;COM006;SVC12;Autre;Critique;Fermé sans résolution;7.7;Formulaire web;3.0;2026-04;2021-08-13;False
+TKT00628;2025-09-28;2025-10-12;COM085;SVC04;Problème de connexion;Moyenne;Résolu;14.0;Guichet;4.0;2025-09;2022-05-23;False
+TKT00629;2025-11-26;2025-12-11;COM033;SVC03;Problème de connexion;Haute;Escaladé;15.7;Formulaire web;;2025-11;2021-08-01;False
+TKT00630;2025-11-20;2025-11-21;COM046;SVC04;Dossier bloqué;Faible;Résolu;1.3;Formulaire web;1.0;2025-11;2022-05-23;False
+TKT00631;2026-02-11;2026-02-24;COM014;SVC01;Compte usager;Haute;Résolu;13.0;Email;5.0;2026-02;2021-06-26;False
+TKT00632;2025-10-06;2025-11-02;COM021;SVC01;Erreur de paiement;Faible;Résolu;27.2;Téléphone;4.0;2025-10;2021-06-26;False
+TKT00633;2025-10-21;2025-10-29;COM022;SVC05;Difficulté de navigation;Haute;Résolu;8.2;Téléphone;2.0;2025-10;2023-04-20;False
+TKT00634;2025-05-01;2025-05-25;COM066;SVC02;Erreur de paiement;Critique;Résolu;24.2;Formulaire web;1.0;2025-05;2024-07-05;False
+TKT00635;2025-11-25;2025-12-29;COM038;SVC01;Problème de connexion;Faible;Résolu;34.2;Formulaire web;1.0;2025-11;2021-06-26;False
+TKT00636;2025-09-20;2025-12-01;COM014;SVC12;Autre;Moyenne;Résolu;72.1;Guichet;5.0;2025-09;2021-08-13;False
+TKT00637;2025-01-23;2025-02-01;COM032;SVC06;Difficulté de navigation;Critique;Résolu;9.2;Email;4.0;2025-01;2022-06-18;False
+TKT00638;2025-06-15;2025-07-20;COM067;SVC11;Autre;Haute;Escaladé;35.5;Formulaire web;;2025-06;2021-03-03;False
+TKT00639;2025-01-13;2025-02-05;COM036;SVC09;Difficulté de navigation;Faible;Résolu;23.5;Téléphone;1.0;2025-01;2021-01-16;False
+TKT00640;2025-05-13;2025-06-15;COM086;SVC12;Document non généré;Haute;Résolu;33.4;Formulaire web;5.0;2025-05;2021-08-13;False
+TKT00641;2025-05-19;2025-06-08;COM070;SVC08;Dossier bloqué;Critique;Fermé sans résolution;20.4;Guichet;1.0;2025-05;2021-10-14;False
+TKT00642;2025-02-09;2025-02-22;COM076;SVC08;Autre;Haute;Résolu;13.6;Téléphone;5.0;2025-02;2021-10-14;False
+TKT00643;2025-03-20;2025-03-31;COM059;SVC08;Compte usager;Faible;Escaladé;11.3;Téléphone;;2025-03;2021-10-14;False
+TKT00644;2026-02-28;2026-03-20;COM084;SVC08;Problème de connexion;Haute;Résolu;20.7;Téléphone;5.0;2026-02;2021-10-14;False
+TKT00645;2025-08-29;2025-09-25;COM084;SVC11;Dossier bloqué;Moyenne;Résolu;27.7;Formulaire web;2.0;2025-08;2021-03-03;False
+TKT00646;2025-04-19;2025-05-16;COM088;SVC01;Difficulté de navigation;Haute;Résolu;27.7;Téléphone;5.0;2025-04;2021-06-26;False
+TKT00647;2026-09-12;2026-10-02;COM062;SVC02;Dossier bloqué;Faible;Résolu;20.1;Formulaire web;5.0;2026-09;2024-07-05;False
+TKT00648;2026-01-08;2026-01-23;COM092;SVC12;Dossier bloqué;Haute;Résolu;15.3;Téléphone;4.0;2026-01;2021-08-13;False
+TKT00649;2025-01-14;;COM049;SVC02;Autre;Critique;En attente;;Téléphone;;2025-01;2024-07-05;False
+TKT00650;2026-04-18;2026-05-22;COM059;SVC06;Problème de connexion;Haute;Résolu;34.6;Formulaire web;1.0;2026-04;2022-06-18;False
+TKT00651;2026-06-13;2026-07-24;COM066;SVC07;Autre;Moyenne;Résolu;41.7;Formulaire web;3.0;2026-06;2025-02-05;False
+TKT00652;2025-02-15;2025-03-14;COM006;SVC11;Erreur de paiement;Critique;Escaladé;27.3;Formulaire web;;2025-02;2021-03-03;False
+TKT00653;2026-10-01;2026-10-09;COM014;SVC10;Compte usager;Critique;Résolu;8.2;Email;2.0;2026-10;2023-01-26;False
+TKT00654;2025-07-22;2025-07-30;COM023;SVC05;Autre;Moyenne;Résolu;8.7;Guichet;2.0;2025-07;2023-04-20;False
+TKT00655;2025-12-09;2026-01-14;COM032;SVC07;Compte usager;Faible;Escaladé;36.7;Guichet;;2025-12;2025-02-05;False
+TKT00656;2025-05-16;2025-06-10;COM026;SVC07;Document non généré;Haute;Résolu;25.6;Formulaire web;3.0;2025-05;2025-02-05;False
+TKT00657;2026-03-22;;COM082;SVC02;Erreur de paiement;Faible;En attente;;Formulaire web;;2026-03;2024-07-05;False
+TKT00658;2026-03-29;;COM050;SVC05;Compte usager;Moyenne;En attente;;Formulaire web;;2026-03;2023-04-20;False
+TKT00659;2025-12-15;2026-01-04;COM061;SVC08;Erreur de paiement;Faible;Résolu;20.2;Formulaire web;4.0;2025-12;2021-10-14;False
+TKT00660;2026-11-13;;COM041;SVC10;Erreur de paiement;Critique;En attente;;Email;;2026-11;2023-01-26;False
+TKT00661;2026-04-12;2026-05-20;COM002;SVC12;Erreur de paiement;Haute;Résolu;38.1;Formulaire web;5.0;2026-04;2021-08-13;False
+TKT00662;2025-10-04;2025-10-19;COM100;SVC08;Difficulté de navigation;Critique;Résolu;15.6;Formulaire web;5.0;2025-10;2021-10-14;False
+TKT00663;2025-09-28;2025-11-07;COM050;SVC10;Problème de connexion;Faible;Résolu;40.8;Guichet;4.0;2025-09;2023-01-26;False
+TKT00664;2025-06-25;;COM048;SVC11;Compte usager;Faible;En attente;;Téléphone;;2025-06;2021-03-03;False
+TKT00665;2026-10-25;2026-11-24;COM012;SVC05;Problème de connexion;Faible;Résolu;30.0;Email;4.0;2026-10;2023-04-20;False
+TKT00666;2026-08-17;2026-09-01;COM032;SVC02;Document non généré;Haute;Résolu;15.5;Téléphone;1.0;2026-08;2024-07-05;False
+TKT00667;2026-06-09;2026-07-05;COM090;SVC07;Autre;Moyenne;Résolu;26.8;Téléphone;2.0;2026-06;2025-02-05;False
+TKT00668;2026-05-06;2026-06-04;COM054;SVC04;Difficulté de navigation;Haute;Résolu;29.0;Formulaire web;4.0;2026-05;2022-05-23;False
+TKT00669;2025-11-01;2025-12-15;COM066;SVC09;Difficulté de navigation;Critique;Escaladé;44.1;Téléphone;;2025-11;2021-01-16;False
+TKT00670;2025-09-09;2025-09-28;;SVC11;Autre;Critique;Résolu;19.5;Email;3.0;2025-09;2021-03-03;False
+TKT00671;2026-11-12;2026-11-22;COM092;SVC07;Problème de connexion;Haute;Résolu;10.3;Formulaire web;5.0;2026-11;2025-02-05;False
+TKT00672;2026-10-27;;COM039;SVC12;Compte usager;Moyenne;En attente;;Email;;2026-10;2021-08-13;False
+TKT00673;2026-11-17;2027-01-17;COM049;SVC06;Difficulté de navigation;Critique;Résolu;61.2;Guichet;2.0;2026-11;2022-06-18;False
+TKT00674;2025-06-29;2025-08-09;COM009;SVC07;Difficulté de navigation;Critique;Résolu;41.9;Email;2.0;2025-06;2025-02-05;False
+TKT00675;2026-11-14;2026-11-29;COM046;SVC12;Autre;Critique;Résolu;15.6;Téléphone;5.0;2026-11;2021-08-13;False
+TKT00676;2025-02-08;2025-03-04;COM043;SVC10;Problème de connexion;Critique;Escaladé;24.7;Email;;2025-02;2023-01-26;False
+TKT00677;2025-12-15;2026-01-13;COM028;SVC12;Problème de connexion;Faible;Fermé sans résolution;29.9;Formulaire web;1.0;2025-12;2021-08-13;False
+TKT00678;2026-08-03;2026-09-22;COM094;SVC01;Erreur de paiement;Haute;Résolu;50.2;Téléphone;4.0;2026-08;2021-06-26;False
+TKT00679;2025-06-20;2025-07-09;COM093;SVC10;Compte usager;Faible;Résolu;19.2;Téléphone;2.0;2025-06;2023-01-26;False
+TKT00680;2026-02-16;2026-03-10;COM024;SVC07;Difficulté de navigation;Haute;Résolu;22.1;Téléphone;5.0;2026-02;2025-02-05;False
+TKT00681;2026-07-09;;COM100;SVC02;Document non généré;Moyenne;En attente;;Guichet;;2026-07;2024-07-05;False
+TKT00682;2026-04-02;2026-04-25;COM004;SVC04;Difficulté de navigation;Faible;Résolu;23.9;Email;4.0;2026-04;2022-05-23;False
+TKT00683;2026-04-16;2026-05-04;COM087;SVC06;Problème de connexion;Critique;Résolu;18.0;Téléphone;2.0;2026-04;2022-06-18;False
+TKT00684;2025-09-06;2025-09-15;COM013;SVC10;Dossier bloqué;Haute;Escaladé;9.1;Formulaire web;;2025-09;2023-01-26;False
+TKT00685;2025-03-28;2025-05-04;COM044;SVC01;Problème de connexion;Critique;Résolu;37.5;Téléphone;2.0;2025-03;2021-06-26;False
+TKT00686;2025-03-03;;COM078;SVC04;Erreur de paiement;Moyenne;En attente;;Formulaire web;;2025-03;2022-05-23;False
+TKT00687;2026-04-19;2026-05-13;COM090;SVC11;Problème de connexion;Haute;Fermé sans résolution;24.3;Téléphone;2.0;2026-04;2021-03-03;False
+TKT00688;2026-11-19;2026-12-27;COM060;SVC05;Document non généré;Critique;Résolu;38.8;Formulaire web;1.0;2026-11;2023-04-20;False
+TKT00689;2026-02-22;2026-04-03;COM073;SVC04;Problème de connexion;Faible;Résolu;40.3;Guichet;3.0;2026-02;2022-05-23;False
+TKT00690;2025-04-01;;COM014;SVC08;Problème de connexion;Critique;En attente;;Formulaire web;;2025-04;2021-10-14;False
+TKT00691;2025-10-24;2025-11-06;COM064;SVC06;Difficulté de navigation;Critique;Résolu;13.2;Téléphone;4.0;2025-10;2022-06-18;False
+TKT00692;2025-08-21;2025-09-29;COM039;SVC03;Document non généré;Faible;Fermé sans résolution;39.1;Email;3.0;2025-08;2021-08-01;False
+TKT00693;2025-03-12;2025-03-25;COM089;SVC07;Difficulté de navigation;Critique;Escaladé;13.2;Formulaire web;;2025-03;2025-02-05;False
+TKT00694;2025-02-22;2025-04-19;COM002;SVC01;Difficulté de navigation;Moyenne;Résolu;56.5;Guichet;2.0;2025-02;2021-06-26;False
+TKT00695;2025-04-07;2025-05-04;COM030;SVC07;Dossier bloqué;Faible;Résolu;27.4;Formulaire web;1.0;2025-04;2025-02-05;False
+TKT00696;2026-08-11;2026-08-25;COM055;SVC03;Difficulté de navigation;Faible;Résolu;14.3;Formulaire web;1.0;2026-08;2021-08-01;False
+TKT00697;2025-09-14;2025-10-03;COM037;SVC12;Compte usager;Moyenne;Résolu;19.0;Formulaire web;2.0;2025-09;2021-08-13;False
+TKT00698;2025-01-08;2025-02-24;COM053;SVC09;Difficulté de navigation;Critique;Résolu;47.7;Téléphone;4.0;2025-01;2021-01-16;False
+TKT00699;2025-03-01;2025-03-28;COM054;SVC04;Difficulté de navigation;Critique;Résolu;27.7;Email;1.0;2025-03;2022-05-23;False
+TKT00700;2025-11-24;2026-02-02;COM044;SVC08;Erreur de paiement;Faible;Résolu;70.1;Email;5.0;2025-11;2021-10-14;False
+TKT00701;2026-07-02;;COM048;SVC01;Compte usager;Critique;En attente;;Guichet;;2026-07;2021-06-26;False
+TKT00702;2026-05-14;2026-06-20;COM044;SVC10;Dossier bloqué;Faible;Résolu;37.9;Email;2.0;2026-05;2023-01-26;False
+TKT00703;2025-05-03;2025-08-10;COM017;SVC12;Dossier bloqué;Faible;Résolu;99.9;Email;2.0;2025-05;2021-08-13;False
+TKT00704;2026-09-22;;COM087;SVC08;Problème de connexion;Faible;En attente;;Email;;2026-09;2021-10-14;False
+TKT00705;2025-10-08;2025-10-15;COM016;SVC12;Compte usager;Faible;Escaladé;7.2;Guichet;;2025-10;2021-08-13;False
+TKT00706;2026-05-29;2026-07-25;COM060;SVC12;Erreur de paiement;Haute;Résolu;57.7;Guichet;1.0;2026-05;2021-08-13;False
+TKT00707;2026-04-26;2026-06-05;COM054;SVC03;Compte usager;Haute;Fermé sans résolution;40.8;Email;2.0;2026-04;2021-08-01;False
+TKT00708;2025-12-29;2026-01-25;COM050;SVC09;Dossier bloqué;Haute;Résolu;27.6;Formulaire web;4.0;2025-12;2021-01-16;False
+TKT00709;2025-02-21;;COM021;SVC05;Compte usager;Critique;En attente;;Email;;2025-02;2023-04-20;False
+TKT00710;2026-08-08;2026-08-29;COM075;SVC09;Difficulté de navigation;Faible;Résolu;21.2;Formulaire web;1.0;2026-08;2021-01-16;False
+TKT00711;2026-10-13;2026-10-23;COM068;SVC08;Document non généré;Haute;Escaladé;10.0;Email;;2026-10;2021-10-14;False
+TKT00712;2026-05-22;2026-06-11;COM097;SVC04;Difficulté de navigation;Haute;Résolu;20.5;Téléphone;2.0;2026-05;2022-05-23;False
+TKT00713;2025-02-18;2025-02-27;COM001;SVC06;Erreur de paiement;Moyenne;Résolu;9.0;Guichet;2.0;2025-02;2022-06-18;False
+TKT00714;2026-11-10;;COM036;SVC12;Difficulté de navigation;Faible;En attente;;Formulaire web;;2026-11;2021-08-13;False
+TKT00715;2026-02-18;2026-03-15;COM094;SVC11;Autre;Faible;Escaladé;25.5;Formulaire web;;2026-02;2021-03-03;False
+TKT00716;2025-10-28;;COM050;SVC12;Problème de connexion;Moyenne;En attente;;Email;;2025-10;2021-08-13;False
+TKT00717;2025-06-30;2025-07-16;COM057;SVC03;Document non généré;Faible;Fermé sans résolution;16.8;Email;2.0;2025-06;2021-08-01;False
+TKT00718;2025-12-02;2026-01-02;COM087;SVC11;Document non généré;Critique;Résolu;31.8;Téléphone;2.0;2025-12;2021-03-03;False
+TKT00719;2025-11-20;2025-11-24;COM092;SVC01;Erreur de paiement;Moyenne;Résolu;4.8;Téléphone;4.0;2025-11;2021-06-26;False
+TKT00720;2026-10-16;2026-11-09;COM059;SVC11;Erreur de paiement;Moyenne;Résolu;24.8;Email;2.0;2026-10;2021-03-03;False
+TKT00721;2025-03-13;2025-04-24;COM095;SVC05;Dossier bloqué;Moyenne;Résolu;42.7;Formulaire web;4.0;2025-03;2023-04-20;False
+TKT00722;2025-04-17;2025-06-01;COM006;SVC03;Dossier bloqué;Haute;Résolu;45.3;Guichet;2.0;2025-04;2021-08-01;False
+TKT00723;2026-08-08;2026-08-18;COM053;SVC06;Erreur de paiement;Critique;Résolu;10.3;Guichet;3.0;2026-08;2022-06-18;False
+TKT00724;2026-08-05;2026-08-16;COM046;SVC10;Document non généré;Faible;Résolu;11.7;Email;4.0;2026-08;2023-01-26;False
+TKT00725;2025-07-20;2025-08-30;COM055;SVC06;Difficulté de navigation;Faible;Résolu;41.4;Téléphone;3.0;2025-07;2022-06-18;False
+TKT00726;2025-03-05;2025-04-08;COM014;SVC03;Erreur de paiement;Moyenne;Fermé sans résolution;34.3;Email;3.0;2025-03;2021-08-01;False
+TKT00727;2026-04-01;2026-04-18;COM091;SVC06;Compte usager;Haute;Fermé sans résolution;17.3;Téléphone;3.0;2026-04;2022-06-18;False
+TKT00728;2026-02-04;2026-02-13;COM074;SVC11;Autre;Faible;Résolu;9.1;Téléphone;3.0;2026-02;2021-03-03;False
+TKT00729;2025-01-31;2025-02-24;COM092;SVC06;Problème de connexion;Moyenne;Résolu;24.5;Formulaire web;4.0;2025-01;2022-06-18;False
+TKT00730;2026-11-01;2026-11-23;COM032;SVC04;Difficulté de navigation;Critique;Résolu;22.6;Email;5.0;2026-11;2022-05-23;False
+TKT00731;2025-01-05;2025-02-22;COM003;SVC02;Dossier bloqué;Faible;Résolu;48.0;Téléphone;3.0;2025-01;2024-07-05;False
+TKT00732;2026-09-05;2026-11-17;COM043;SVC07;Compte usager;Critique;Résolu;73.1;Guichet;3.0;2026-09;2025-02-05;False
+TKT00733;2026-03-29;2026-05-02;COM041;SVC01;Erreur de paiement;Haute;Résolu;34.4;Email;3.0;2026-03;2021-06-26;False
+TKT00734;2025-07-11;2025-07-30;COM055;SVC11;Dossier bloqué;Critique;Fermé sans résolution;19.2;Email;3.0;2025-07;2021-03-03;False
+TKT00735;2025-07-04;;COM066;SVC11;Difficulté de navigation;Moyenne;En attente;;Email;;2025-07;2021-03-03;False
+TKT00736;2026-03-04;2026-03-19;COM033;SVC01;Compte usager;Critique;Résolu;15.9;Email;2.0;2026-03;2021-06-26;False
+TKT00737;2025-01-03;2025-01-20;COM077;SVC03;Compte usager;Faible;Résolu;17.2;Téléphone;3.0;2025-01;2021-08-01;False
+TKT00738;2026-10-26;2026-11-26;COM032;SVC02;Dossier bloqué;Haute;Résolu;31.8;Email;4.0;2026-10;2024-07-05;False
+TKT00739;2025-10-23;2025-11-15;COM051;SVC10;Difficulté de navigation;Faible;Résolu;23.1;Email;3.0;2025-10;2023-01-26;False
+TKT00740;2026-04-06;2026-04-13;COM084;SVC03;Problème de connexion;Haute;Résolu;7.5;Formulaire web;2.0;2026-04;2021-08-01;False
+TKT00741;2025-01-02;2025-02-06;COM044;SVC04;Problème de connexion;Faible;Résolu;35.9;Guichet;3.0;2025-01;2022-05-23;False
+TKT00742;2025-03-03;;COM030;SVC06;Compte usager;Faible;En attente;;Email;;2025-03;2022-06-18;False
+TKT00743;2026-09-24;2026-10-31;COM024;SVC10;Compte usager;Critique;Résolu;37.0;Formulaire web;5.0;2026-09;2023-01-26;False
+TKT00744;2025-08-21;2025-10-19;COM012;SVC01;Compte usager;Haute;Escaladé;59.1;Téléphone;;2025-08;2021-06-26;False
+TKT00745;2025-05-18;2025-06-07;COM093;SVC01;Difficulté de navigation;Faible;Résolu;20.8;Guichet;5.0;2025-05;2021-06-26;False
+TKT00746;2025-02-25;2025-03-12;COM100;SVC11;Dossier bloqué;Haute;Résolu;15.4;Téléphone;1.0;2025-02;2021-03-03;False
+TKT00747;2026-11-03;2026-11-22;COM090;SVC01;Compte usager;Haute;Escaladé;19.2;Guichet;;2026-11;2021-06-26;False
+TKT00748;2025-05-09;2025-05-22;COM033;SVC04;Autre;Faible;Résolu;13.4;Email;5.0;2025-05;2022-05-23;False
+TKT00749;2026-03-03;2026-04-18;COM068;SVC03;Autre;Critique;Résolu;46.4;Email;4.0;2026-03;2021-08-01;False
+TKT00750;2025-08-16;;COM098;SVC12;Erreur de paiement;Haute;En attente;;Email;;2025-08;2021-08-13;False
+TKT00751;2025-07-22;2025-09-01;COM024;SVC04;Problème de connexion;Moyenne;Résolu;41.3;Téléphone;5.0;2025-07;2022-05-23;False
+TKT00752;2025-08-02;2025-08-09;COM043;SVC06;Compte usager;Moyenne;Résolu;7.8;Téléphone;5.0;2025-08;2022-06-18;False
+TKT00753;2026-08-01;2026-08-12;COM006;SVC05;Erreur de paiement;Faible;Résolu;11.2;Guichet;1.0;2026-08;2023-04-20;False
+TKT00754;2026-06-29;2026-07-10;COM045;SVC12;Erreur de paiement;Faible;Résolu;11.4;Téléphone;3.0;2026-06;2021-08-13;False
+TKT00755;2025-12-24;2026-01-13;COM070;SVC08;Erreur de paiement;Haute;Fermé sans résolution;20.9;Guichet;1.0;2025-12;2021-10-14;False
+TKT00756;2025-05-07;2025-06-10;COM022;SVC04;Erreur de paiement;Moyenne;Résolu;34.6;Téléphone;3.0;2025-05;2022-05-23;False
+TKT00757;2025-06-30;2025-07-17;COM020;SVC08;Erreur de paiement;Haute;Résolu;17.8;Email;4.0;2025-06;2021-10-14;False
+TKT00758;2026-02-06;2026-03-19;COM034;SVC10;Difficulté de navigation;Haute;Escaladé;41.0;Formulaire web;;2026-02;2023-01-26;False
+TKT00759;2026-08-21;2026-09-08;COM078;SVC02;Erreur de paiement;Critique;Fermé sans résolution;18.6;Guichet;3.0;2026-08;2024-07-05;False
+TKT00760;2025-08-10;2025-08-21;COM022;SVC09;Dossier bloqué;Faible;Résolu;11.8;Guichet;3.0;2025-08;2021-01-16;False
+TKT00761;2025-11-19;2025-12-14;COM087;SVC03;Erreur de paiement;Moyenne;Résolu;25.2;Téléphone;5.0;2025-11;2021-08-01;False
+TKT00762;2025-02-15;2025-02-26;COM032;SVC06;Compte usager;Moyenne;Résolu;11.5;Guichet;5.0;2025-02;2022-06-18;False
+TKT00763;2025-01-22;2025-02-19;COM035;SVC11;Erreur de paiement;Critique;Escaladé;28.4;Formulaire web;;2025-01;2021-03-03;False
+TKT00764;2025-05-17;2025-06-19;COM077;SVC08;Problème de connexion;Critique;Escaladé;33.9;Formulaire web;;2025-05;2021-10-14;False
+TKT00765;2025-12-13;2025-12-19;COM065;SVC08;Dossier bloqué;Moyenne;Résolu;6.6;Guichet;3.0;2025-12;2021-10-14;False
+TKT00766;2025-12-31;;COM095;SVC07;Compte usager;Haute;En attente;;Email;;2025-12;2025-02-05;False
+TKT00767;2025-08-27;;COM007;SVC03;Dossier bloqué;Faible;En attente;;Formulaire web;;2025-08;2021-08-01;False
+TKT00768;2026-01-18;2026-03-07;COM019;SVC03;Difficulté de navigation;Haute;Résolu;48.8;Téléphone;5.0;2026-01;2021-08-01;False
+TKT00769;2026-06-18;2026-07-05;COM044;SVC01;Compte usager;Faible;Résolu;17.9;Formulaire web;3.0;2026-06;2021-06-26;False
+TKT00770;2025-02-02;2025-02-11;COM094;SVC12;Document non généré;Haute;Résolu;9.5;Guichet;3.0;2025-02;2021-08-13;False
+TKT00771;2026-09-23;2026-10-28;COM080;SVC06;Compte usager;Critique;Résolu;35.6;Formulaire web;4.0;2026-09;2022-06-18;False
+TKT00772;2025-04-22;2025-05-02;COM039;SVC09;Erreur de paiement;Critique;Résolu;10.8;Formulaire web;1.0;2025-04;2021-01-16;False
+TKT00773;2025-05-07;2025-06-13;COM035;SVC12;Difficulté de navigation;Moyenne;Résolu;37.6;Guichet;4.0;2025-05;2021-08-13;False
+TKT00774;2026-06-14;;COM004;SVC06;Difficulté de navigation;Critique;En attente;;Email;;2026-06;2022-06-18;False
+TKT00775;2026-11-19;;COM076;SVC07;Problème de connexion;Haute;En attente;;Téléphone;;2026-11;2025-02-05;False
+TKT00776;2026-02-25;2026-04-01;COM023;SVC07;Document non généré;Moyenne;Escaladé;35.7;Guichet;;2026-02;2025-02-05;False
+TKT00777;2026-03-18;;COM007;SVC10;Document non généré;Moyenne;En attente;;Téléphone;;2026-03;2023-01-26;False
+TKT00778;2025-01-06;2025-02-07;COM060;SVC08;Document non généré;Critique;Escaladé;32.8;Email;;2025-01;2021-10-14;False
+TKT00779;2026-04-29;;COM056;SVC05;Compte usager;Moyenne;En attente;;Formulaire web;;2026-04;2023-04-20;False
+TKT00780;2025-11-25;2025-11-28;COM080;SVC08;Dossier bloqué;Haute;Résolu;3.6;Email;2.0;2025-11;2021-10-14;False
+TKT00781;2026-04-30;2026-05-31;COM027;SVC05;Document non généré;Faible;Escaladé;31.8;Formulaire web;;2026-04;2023-04-20;False
+TKT00782;2025-04-09;2025-05-20;COM068;SVC11;Document non généré;Critique;Résolu;41.8;Formulaire web;5.0;2025-04;2021-03-03;False
+TKT00783;2025-10-30;2025-12-19;COM093;SVC09;Problème de connexion;Critique;Résolu;50.5;Formulaire web;4.0;2025-10;2021-01-16;False
+TKT00784;2026-11-22;2026-12-16;COM069;SVC07;Dossier bloqué;Haute;Résolu;24.1;Email;3.0;2026-11;2025-02-05;False
+TKT00785;2026-06-23;2026-07-05;COM075;SVC10;Erreur de paiement;Haute;Escaladé;12.3;Guichet;;2026-06;2023-01-26;False
+TKT00786;2026-10-12;2026-10-22;COM028;SVC02;Compte usager;Haute;Résolu;10.8;Email;3.0;2026-10;2024-07-05;False
+TKT00787;2026-08-05;2026-08-09;COM066;SVC02;Autre;Haute;Fermé sans résolution;4.5;Guichet;1.0;2026-08;2024-07-05;False
+TKT00788;2025-03-23;2025-03-29;COM100;SVC04;Erreur de paiement;Haute;Résolu;6.2;Email;5.0;2025-03;2022-05-23;False
+TKT00789;2025-03-06;2025-04-01;COM042;SVC10;Difficulté de navigation;Critique;Résolu;26.8;Téléphone;1.0;2025-03;2023-01-26;False
+TKT00790;2026-09-14;2026-11-04;COM070;SVC12;Autre;Faible;Fermé sans résolution;51.7;Téléphone;5.0;2026-09;2021-08-13;False
+TKT00791;2025-03-15;2025-04-29;COM021;SVC11;Erreur de paiement;Critique;Fermé sans résolution;45.5;Téléphone;2.0;2025-03;2021-03-03;False
+TKT00792;2025-09-01;2025-09-29;COM005;SVC12;Dossier bloqué;Faible;Résolu;28.8;Email;1.0;2025-09;2021-08-13;False
+TKT00793;2026-10-17;2026-11-08;COM092;SVC11;Dossier bloqué;Moyenne;Résolu;22.5;Email;1.0;2026-10;2021-03-03;False
+TKT00794;2025-07-19;2025-07-29;COM058;SVC08;Difficulté de navigation;Moyenne;Résolu;10.3;Guichet;1.0;2025-07;2021-10-14;False
+TKT00795;2025-03-18;2025-04-05;COM098;SVC12;Erreur de paiement;Faible;Résolu;18.4;Formulaire web;3.0;2025-03;2021-08-13;False
+TKT00796;2026-02-12;2026-02-18;COM061;SVC04;Problème de connexion;Moyenne;Escaladé;6.7;Téléphone;;2026-02;2022-05-23;False
+TKT00797;2025-06-24;2025-07-11;COM094;SVC11;Compte usager;Faible;Résolu;17.0;Email;4.0;2025-06;2021-03-03;False
+TKT00798;2025-01-09;2025-01-13;COM069;SVC06;Difficulté de navigation;Haute;Résolu;4.7;Téléphone;3.0;2025-01;2022-06-18;False
+TKT00799;2025-06-27;2025-07-14;COM092;SVC08;Autre;Faible;Résolu;17.1;Guichet;5.0;2025-06;2021-10-14;False
+TKT00800;2026-05-07;2026-05-22;COM023;SVC06;Difficulté de navigation;Critique;Résolu;15.4;Email;2.0;2026-05;2022-06-18;False
+TKT00801;2026-08-31;;COM048;SVC09;Document non généré;Critique;En attente;;Formulaire web;;2026-08;2021-01-16;False
+TKT00802;2026-03-04;2026-03-20;COM094;SVC01;Compte usager;Critique;Résolu;16.3;Téléphone;1.0;2026-03;2021-06-26;False
+TKT00803;2025-08-06;2025-10-27;COM068;SVC11;Autre;Critique;Résolu;82.6;Formulaire web;2.0;2025-08;2021-03-03;False
+TKT00804;2025-08-09;2025-08-23;COM003;SVC04;Erreur de paiement;Critique;Résolu;14.8;Téléphone;1.0;2025-08;2022-05-23;False
+TKT00805;2026-05-21;2026-05-28;COM023;SVC01;Compte usager;Critique;Escaladé;7.4;Email;;2026-05;2021-06-26;False
+TKT00806;2026-07-17;2026-08-08;COM079;SVC08;Difficulté de navigation;Haute;Fermé sans résolution;22.8;Téléphone;3.0;2026-07;2021-10-14;False
+TKT00807;2025-07-02;2025-07-17;COM041;SVC02;Document non généré;Moyenne;Résolu;15.4;Téléphone;5.0;2025-07;2024-07-05;False
+TKT00808;2026-03-10;2026-04-16;COM051;SVC12;Erreur de paiement;Moyenne;Escaladé;37.9;Formulaire web;;2026-03;2021-08-13;False
+TKT00809;2025-08-04;2025-09-04;COM027;SVC08;Dossier bloqué;Critique;Résolu;31.8;Email;4.0;2025-08;2021-10-14;False
+TKT00810;2025-08-23;2025-09-11;COM051;SVC08;Problème de connexion;Critique;Résolu;19.5;Guichet;1.0;2025-08;2021-10-14;False
+TKT00811;2025-12-19;2026-01-08;COM031;SVC06;Problème de connexion;Moyenne;Escaladé;20.1;Guichet;;2025-12;2022-06-18;False
+TKT00812;2026-06-22;2026-07-17;COM079;SVC07;Compte usager;Moyenne;Escaladé;25.7;Formulaire web;;2026-06;2025-02-05;False
+TKT00813;2025-01-05;;COM063;SVC02;Compte usager;Haute;En attente;;Email;;2025-01;2024-07-05;False
+TKT00814;2026-04-29;2026-05-18;COM063;SVC07;Dossier bloqué;Moyenne;Escaladé;19.1;Téléphone;;2026-04;2025-02-05;False
+TKT00815;2026-11-22;2026-12-29;COM064;SVC01;Compte usager;Critique;Résolu;37.2;Guichet;5.0;2026-11;2021-06-26;False
+TKT00816;2025-04-14;;COM086;SVC10;Autre;Critique;En attente;;Guichet;;2025-04;2023-01-26;False
+TKT00817;2026-06-10;2026-07-15;COM024;SVC11;Autre;Critique;Résolu;35.7;Email;1.0;2026-06;2021-03-03;False
+TKT00818;2025-01-08;2025-01-21;COM094;SVC03;Difficulté de navigation;Haute;Résolu;13.3;Email;4.0;2025-01;2021-08-01;False
+TKT00819;2025-10-29;2025-12-17;COM096;SVC07;Document non généré;Critique;Résolu;49.0;Formulaire web;3.0;2025-10;2025-02-05;False
+TKT00820;2025-04-21;;COM020;SVC01;Autre;Moyenne;En attente;;Guichet;;2025-04;2021-06-26;False
+TKT00821;2026-11-19;2027-01-08;COM033;SVC01;Compte usager;Haute;Résolu;50.3;Formulaire web;1.0;2026-11;2021-06-26;False
+TKT00822;2025-11-22;2026-01-08;COM055;SVC04;Document non généré;Haute;Fermé sans résolution;47.0;Téléphone;5.0;2025-11;2022-05-23;False
+TKT00823;2025-10-03;2025-10-17;COM082;SVC10;Erreur de paiement;Critique;Résolu;14.9;Téléphone;3.0;2025-10;2023-01-26;False
+TKT00824;2026-07-02;2026-07-17;COM024;SVC04;Autre;Faible;Résolu;15.6;Formulaire web;1.0;2026-07;2022-05-23;False
+TKT00825;2025-06-05;2025-07-21;COM057;SVC07;Compte usager;Critique;Résolu;46.5;Téléphone;2.0;2025-06;2025-02-05;False
+TKT00826;2026-04-05;;COM055;SVC10;Problème de connexion;Faible;En attente;;Email;;2026-04;2023-01-26;False
+TKT00827;2026-08-09;;COM075;SVC07;Erreur de paiement;Faible;En attente;;Téléphone;;2026-08;2025-02-05;False
+TKT00828;2025-09-29;2025-10-18;COM029;SVC03;Difficulté de navigation;Moyenne;Résolu;19.0;Téléphone;4.0;2025-09;2021-08-01;False
+TKT00829;2025-12-02;;COM040;SVC03;Compte usager;Haute;En attente;;Email;;2025-12;2021-08-01;False
+TKT00830;2026-10-07;2026-11-11;COM071;SVC02;Compte usager;Faible;Résolu;35.4;Téléphone;2.0;2026-10;2024-07-05;False
+TKT00831;2026-10-23;2026-11-06;COM058;SVC05;Compte usager;Moyenne;Résolu;14.4;Email;1.0;2026-10;2023-04-20;False
+TKT00832;2025-02-23;2025-03-15;COM052;SVC05;Autre;Critique;Résolu;20.7;Téléphone;5.0;2025-02;2023-04-20;False
+TKT00833;2025-06-28;2025-07-18;COM004;SVC02;Dossier bloqué;Haute;Résolu;20.3;Email;1.0;2025-06;2024-07-05;False
+TKT00834;2025-11-21;2025-12-30;COM044;SVC06;Erreur de paiement;Haute;Résolu;39.5;Formulaire web;5.0;2025-11;2022-06-18;False
+TKT00835;2025-05-31;2025-06-15;COM033;SVC04;Autre;Haute;Fermé sans résolution;15.7;Email;3.0;2025-05;2022-05-23;False
+TKT00836;2026-06-03;2026-07-13;COM097;SVC04;Difficulté de navigation;Faible;Résolu;40.9;Téléphone;3.0;2026-06;2022-05-23;False
+TKT00837;2026-11-08;2026-12-01;COM087;SVC04;Difficulté de navigation;Critique;Résolu;23.8;Formulaire web;5.0;2026-11;2022-05-23;False
+TKT00838;2025-12-25;2026-01-13;COM025;SVC05;Problème de connexion;Moyenne;Résolu;19.8;Email;2.0;2025-12;2023-04-20;False
+TKT00839;2026-10-11;2026-11-30;COM044;SVC06;Document non généré;Faible;Résolu;50.0;Téléphone;4.0;2026-10;2022-06-18;False
+TKT00840;2026-01-10;2026-01-16;COM065;SVC05;Dossier bloqué;Moyenne;Résolu;6.2;Guichet;3.0;2026-01;2023-04-20;False
+TKT00841;2025-11-28;2026-01-27;COM028;SVC11;Dossier bloqué;Critique;Fermé sans résolution;60.7;Email;5.0;2025-11;2021-03-03;False
+TKT00842;2025-05-04;;COM054;SVC09;Document non généré;Critique;En attente;;Guichet;;2025-05;2021-01-16;False
+TKT00843;2026-08-04;2026-08-10;COM019;SVC05;Erreur de paiement;Critique;Résolu;6.8;Email;4.0;2026-08;2023-04-20;False
+TKT00844;2025-07-28;2025-08-15;COM096;SVC03;Dossier bloqué;Faible;Fermé sans résolution;18.5;Guichet;5.0;2025-07;2021-08-01;False
+TKT00845;2025-06-26;2025-08-14;COM054;SVC06;Problème de connexion;Critique;Résolu;49.0;Guichet;4.0;2025-06;2022-06-18;False
+TKT00846;2026-10-01;2026-10-08;COM093;SVC02;Document non généré;Haute;Escaladé;7.7;Formulaire web;;2026-10;2024-07-05;False
+TKT00847;2025-02-23;2025-03-21;COM082;SVC10;Autre;Faible;Résolu;26.1;Téléphone;5.0;2025-02;2023-01-26;False
+TKT00848;2026-07-09;;COM015;SVC12;Difficulté de navigation;Haute;En attente;;Téléphone;;2026-07;2021-08-13;False
+TKT00849;2026-05-06;2026-05-18;COM013;SVC10;Problème de connexion;Critique;Résolu;12.8;Email;4.0;2026-05;2023-01-26;False
+TKT00850;2025-08-09;2025-08-30;COM022;SVC06;Difficulté de navigation;Moyenne;Résolu;21.6;Téléphone;2.0;2025-08;2022-06-18;False
+TKT00851;2025-05-20;2025-05-29;COM059;SVC06;Dossier bloqué;Haute;Résolu;9.6;Téléphone;4.0;2025-05;2022-06-18;False
+TKT00852;2025-02-01;2025-02-19;COM020;SVC05;Compte usager;Critique;Résolu;18.3;Email;3.0;2025-02;2023-04-20;False
+TKT00853;2025-08-20;2025-09-07;COM083;SVC09;Compte usager;Moyenne;Résolu;18.6;Formulaire web;1.0;2025-08;2021-01-16;False
+TKT00854;2026-05-01;2026-05-24;COM072;SVC07;Autre;Haute;Résolu;23.5;Email;4.0;2026-05;2025-02-05;False
+TKT00855;2026-02-28;2026-03-12;COM047;SVC02;Difficulté de navigation;Moyenne;Résolu;12.1;Email;1.0;2026-02;2024-07-05;False
+TKT00856;2026-07-24;2026-08-21;COM086;SVC10;Erreur de paiement;Critique;Fermé sans résolution;28.0;Formulaire web;3.0;2026-07;2023-01-26;False
+TKT00857;2026-01-02;2026-01-05;COM023;SVC01;Erreur de paiement;Critique;Résolu;3.0;Email;2.0;2026-01;2021-06-26;False
+TKT00858;2025-07-05;2025-08-15;COM075;SVC01;Problème de connexion;Haute;Fermé sans résolution;41.5;Téléphone;3.0;2025-07;2021-06-26;False
+TKT00859;2025-11-19;2025-11-22;COM035;SVC03;Erreur de paiement;Faible;Fermé sans résolution;3.5;Email;2.0;2025-11;2021-08-01;False
+TKT00860;2025-07-07;2025-07-17;COM001;SVC11;Autre;Faible;Résolu;10.7;Téléphone;5.0;2025-07;2021-03-03;False
+TKT00861;2025-10-16;2025-10-22;COM062;SVC09;Problème de connexion;Haute;Escaladé;6.5;Email;;2025-10;2021-01-16;False
+TKT00862;2026-02-06;2026-03-27;COM095;SVC03;Autre;Haute;Résolu;49.4;Téléphone;5.0;2026-02;2021-08-01;False
+TKT00863;2025-06-25;2025-06-26;COM041;SVC05;Document non généré;Haute;Fermé sans résolution;1.5;Formulaire web;3.0;2025-06;2023-04-20;False
+TKT00864;2025-01-17;2025-02-09;COM007;SVC04;Difficulté de navigation;Critique;Escaladé;23.6;Email;;2025-01;2022-05-23;False
+TKT00865;2025-08-24;2025-09-13;COM002;SVC06;Document non généré;Moyenne;Résolu;20.5;Email;2.0;2025-08;2022-06-18;False
+TKT00866;2025-05-21;2025-05-30;COM056;SVC05;Difficulté de navigation;Haute;Résolu;9.6;Guichet;1.0;2025-05;2023-04-20;False
+TKT00867;2025-07-22;;COM020;SVC11;Autre;Moyenne;En attente;;Guichet;;2025-07;2021-03-03;False
+TKT00868;2026-06-03;2026-07-14;COM044;SVC02;Dossier bloqué;Critique;Escaladé;41.8;Guichet;;2026-06;2024-07-05;False
+TKT00869;2025-08-15;;COM034;SVC02;Autre;Haute;En attente;;Formulaire web;;2025-08;2024-07-05;False
+TKT00870;2025-06-29;;COM029;SVC12;Problème de connexion;Faible;En attente;;Guichet;;2025-06;2021-08-13;False
+TKT00871;2026-01-16;2026-03-03;COM044;SVC05;Difficulté de navigation;Haute;Résolu;46.8;Formulaire web;5.0;2026-01;2023-04-20;False
+TKT00872;2025-07-22;2025-09-10;COM054;SVC05;Compte usager;Haute;Résolu;50.4;Guichet;3.0;2025-07;2023-04-20;False
+TKT00873;2025-01-31;2025-02-20;COM031;SVC08;Dossier bloqué;Haute;Résolu;20.6;Email;5.0;2025-01;2021-10-14;False
+TKT00874;2025-03-14;2025-05-02;COM072;SVC02;Autre;Haute;Résolu;49.1;Guichet;2.0;2025-03;2024-07-05;False
+TKT00875;2026-09-26;;COM061;SVC04;Erreur de paiement;Faible;En attente;;Formulaire web;;2026-09;2022-05-23;False
+TKT00876;2025-06-11;2025-06-23;COM039;SVC06;Problème de connexion;Haute;Résolu;12.5;Téléphone;1.0;2025-06;2022-06-18;False
+TKT00877;2026-08-22;2026-09-07;COM100;SVC09;Document non généré;Moyenne;Résolu;16.7;Formulaire web;1.0;2026-08;2021-01-16;False
+TKT00878;2025-05-26;2025-06-06;COM082;SVC09;Dossier bloqué;Haute;Résolu;11.8;Téléphone;2.0;2025-05;2021-01-16;False
+TKT00879;2025-11-21;2025-12-15;COM045;SVC03;Compte usager;Faible;Résolu;24.5;Email;3.0;2025-11;2021-08-01;False
+TKT00880;2025-10-11;2025-10-23;COM004;SVC11;Document non généré;Moyenne;Résolu;12.5;Téléphone;3.0;2025-10;2021-03-03;False
+TKT00881;2025-06-29;;COM028;SVC05;Difficulté de navigation;Moyenne;En attente;;Email;;2025-06;2023-04-20;False
+TKT00882;2026-05-09;2026-06-02;COM049;SVC08;Difficulté de navigation;Critique;Résolu;24.2;Formulaire web;2.0;2026-05;2021-10-14;False
+TKT00883;2026-07-20;2026-07-26;COM085;SVC02;Document non généré;Haute;Résolu;6.7;Téléphone;5.0;2026-07;2024-07-05;False
+TKT00884;2025-04-03;2025-05-20;COM004;SVC03;Problème de connexion;Moyenne;Résolu;47.8;Guichet;5.0;2025-04;2021-08-01;False
+TKT00885;2025-01-15;2025-01-30;COM071;SVC02;Dossier bloqué;Haute;Résolu;15.0;Téléphone;2.0;2025-01;2024-07-05;False
+TKT00886;2025-10-18;2025-11-13;COM006;SVC10;Problème de connexion;Faible;Résolu;26.2;Email;3.0;2025-10;2023-01-26;False
+TKT00887;2025-10-17;2025-10-31;COM023;SVC07;Dossier bloqué;Critique;Résolu;14.0;Formulaire web;4.0;2025-10;2025-02-05;False
+TKT00888;2026-01-13;2026-01-24;COM005;SVC09;Compte usager;Moyenne;Résolu;11.2;Téléphone;1.0;2026-01;2021-01-16;False
+TKT00889;2025-01-27;2025-02-05;COM019;SVC02;Dossier bloqué;Critique;Résolu;9.0;Email;1.0;2025-01;2024-07-05;False
+TKT00890;2025-10-20;2025-11-27;COM064;SVC12;Document non généré;Critique;Escaladé;38.6;Guichet;;2025-10;2021-08-13;False
+TKT00891;2025-01-23;2025-02-14;COM023;SVC01;Dossier bloqué;Faible;Résolu;22.6;Téléphone;1.0;2025-01;2021-06-26;False
+TKT00892;2025-05-25;2025-07-02;COM039;SVC02;Difficulté de navigation;Haute;Résolu;38.3;Email;5.0;2025-05;2024-07-05;False
+TKT00893;2026-06-13;;COM088;SVC12;Document non généré;Faible;En attente;;Email;;2026-06;2021-08-13;False
+TKT00894;2026-10-19;2026-11-18;COM063;SVC12;Erreur de paiement;Haute;Résolu;30.9;Guichet;2.0;2026-10;2021-08-13;False
+TKT00895;2025-03-03;2025-05-04;COM080;SVC03;Autre;Faible;Résolu;62.3;Guichet;5.0;2025-03;2021-08-01;False
+TKT00896;2026-02-04;2026-02-19;COM050;SVC08;Problème de connexion;Faible;Résolu;15.1;Téléphone;5.0;2026-02;2021-10-14;False
+TKT00897;2025-12-02;;COM044;SVC03;Problème de connexion;Moyenne;En attente;;Téléphone;;2025-12;2021-08-01;False
+TKT00898;2025-04-14;2025-05-06;COM064;SVC11;Document non généré;Haute;Escaladé;22.9;Téléphone;;2025-04;2021-03-03;False
+TKT00899;2025-03-01;2025-03-06;COM090;SVC11;Difficulté de navigation;Haute;Fermé sans résolution;5.3;Téléphone;4.0;2025-03;2021-03-03;False
+TKT00900;2026-11-13;2026-11-30;COM089;SVC10;Document non généré;Faible;Escaladé;17.1;Téléphone;;2026-11;2023-01-26;False
+TKT00901;2026-09-25;2026-10-10;COM015;SVC01;Autre;Critique;Escaladé;15.2;Téléphone;;2026-09;2021-06-26;False
+TKT00902;2025-09-17;2025-09-29;COM035;SVC09;Compte usager;Faible;Escaladé;12.5;Téléphone;;2025-09;2021-01-16;False
+TKT00903;2026-04-27;2026-05-20;COM034;SVC09;Autre;Critique;Résolu;23.7;Téléphone;1.0;2026-04;2021-01-16;False
+TKT00904;2025-08-30;2025-09-11;COM100;SVC05;Erreur de paiement;Critique;Fermé sans résolution;12.4;Email;4.0;2025-08;2023-04-20;False
+TKT00905;2025-08-27;;COM081;SVC04;Problème de connexion;Critique;En attente;;Formulaire web;;2025-08;2022-05-23;False
+TKT00906;2025-06-21;2025-07-01;COM057;SVC03;Compte usager;Moyenne;Résolu;10.1;Guichet;3.0;2025-06;2021-08-01;False
+TKT00907;2025-11-17;2025-12-11;COM026;SVC07;Dossier bloqué;Faible;Résolu;24.3;Téléphone;4.0;2025-11;2025-02-05;False
+TKT00908;2025-12-21;2026-01-16;COM095;SVC04;Problème de connexion;Faible;Fermé sans résolution;26.8;Email;4.0;2025-12;2022-05-23;False
+TKT00909;2025-05-07;;COM007;SVC06;Difficulté de navigation;Critique;En attente;;Email;;2025-05;2022-06-18;False
+TKT00910;2025-08-13;2025-09-10;COM083;SVC01;Compte usager;Faible;Escaladé;28.0;Guichet;;2025-08;2021-06-26;False
+TKT00911;2026-07-10;;COM092;SVC02;Difficulté de navigation;Critique;En attente;;Guichet;;2026-07;2024-07-05;False
+TKT00912;2025-10-25;2025-11-05;COM084;SVC05;Erreur de paiement;Haute;Résolu;11.1;Téléphone;1.0;2025-10;2023-04-20;False
+TKT00913;2025-05-11;;COM006;SVC10;Problème de connexion;Faible;En attente;;Formulaire web;;2025-05;2023-01-26;False
+TKT00914;2026-05-23;2026-06-02;COM100;SVC07;Problème de connexion;Haute;Résolu;10.1;Formulaire web;5.0;2026-05;2025-02-05;False
+TKT00915;2025-08-11;2025-08-23;COM057;SVC03;Document non généré;Critique;Résolu;12.0;Guichet;4.0;2025-08;2021-08-01;False
+TKT00916;2026-08-19;2026-08-23;COM047;SVC10;Erreur de paiement;Critique;Résolu;4.0;Guichet;1.0;2026-08;2023-01-26;False
+TKT00917;2026-11-20;2027-01-11;COM047;SVC02;Dossier bloqué;Haute;Résolu;52.4;Formulaire web;3.0;2026-11;2024-07-05;False
+TKT00918;2025-08-27;2025-10-28;COM020;SVC11;Document non généré;Critique;Résolu;62.8;Formulaire web;5.0;2025-08;2021-03-03;False
+TKT00919;2026-09-30;2026-10-16;COM038;SVC01;Autre;Moyenne;Fermé sans résolution;16.7;Formulaire web;4.0;2026-09;2021-06-26;False
+TKT00920;2026-05-18;2026-06-12;COM036;SVC12;Difficulté de navigation;Faible;Escaladé;25.1;Téléphone;;2026-05;2021-08-13;False
+TKT00921;2025-08-05;2025-09-08;COM056;SVC03;Compte usager;Critique;Résolu;34.7;Guichet;1.0;2025-08;2021-08-01;False
+TKT00922;2025-01-25;2025-02-15;COM023;SVC02;Difficulté de navigation;Critique;Fermé sans résolution;21.1;Téléphone;3.0;2025-01;2024-07-05;False
+TKT00923;2026-10-11;2026-10-19;COM016;SVC07;Difficulté de navigation;Moyenne;Fermé sans résolution;8.4;Formulaire web;1.0;2026-10;2025-02-05;False
+TKT00924;2026-07-08;2026-08-07;COM059;SVC01;Erreur de paiement;Faible;Résolu;30.2;Guichet;1.0;2026-07;2021-06-26;False
+TKT00925;2025-04-16;;COM029;SVC05;Difficulté de navigation;Critique;En attente;;Téléphone;;2025-04;2023-04-20;False
+TKT00926;2026-06-13;;COM074;SVC10;Erreur de paiement;Moyenne;En attente;;Guichet;;2026-06;2023-01-26;False
+TKT00927;2025-01-25;2025-02-11;COM018;SVC07;Dossier bloqué;Moyenne;Résolu;17.2;Guichet;3.0;2025-01;2025-02-05;True
+TKT00928;2025-09-05;;COM016;SVC11;Problème de connexion;Critique;En attente;;Formulaire web;;2025-09;2021-03-03;False
+TKT00929;2025-08-08;2025-08-15;COM055;SVC08;Dossier bloqué;Moyenne;Résolu;7.3;Formulaire web;4.0;2025-08;2021-10-14;False
+TKT00930;2025-08-03;;COM074;SVC01;Erreur de paiement;Faible;En attente;;Email;;2025-08;2021-06-26;False
+TKT00931;2026-10-28;;COM087;SVC12;Autre;Critique;En attente;;Formulaire web;;2026-10;2021-08-13;False
+TKT00932;2026-01-02;2026-02-08;COM012;SVC03;Document non généré;Haute;Résolu;37.9;Guichet;3.0;2026-01;2021-08-01;False
+TKT00933;2026-03-16;2026-04-09;COM041;SVC01;Problème de connexion;Faible;Résolu;24.9;Guichet;4.0;2026-03;2021-06-26;False
+TKT00934;2026-05-18;2026-06-12;COM095;SVC02;Erreur de paiement;Haute;Résolu;25.1;Téléphone;5.0;2026-05;2024-07-05;False
+TKT00935;2025-09-11;2025-10-03;COM089;SVC10;Document non généré;Moyenne;Résolu;22.6;Téléphone;4.0;2025-09;2023-01-26;False
+TKT00936;2026-11-29;;COM095;SVC02;Problème de connexion;Haute;En attente;;Guichet;;2026-11;2024-07-05;False
+TKT00937;2025-07-22;2025-08-27;COM090;SVC07;Difficulté de navigation;Haute;Résolu;36.3;Guichet;3.0;2025-07;2025-02-05;False
+TKT00938;2025-11-25;;COM067;SVC03;Dossier bloqué;Faible;En attente;;Téléphone;;2025-11;2021-08-01;False
+TKT00939;2026-06-20;2026-08-08;COM013;SVC08;Erreur de paiement;Moyenne;Fermé sans résolution;49.5;Téléphone;4.0;2026-06;2021-10-14;False
+TKT00940;2026-06-28;2026-07-20;COM053;SVC01;Erreur de paiement;Critique;Escaladé;22.3;Formulaire web;;2026-06;2021-06-26;False
+TKT00941;2026-04-02;2026-05-21;COM077;SVC07;Erreur de paiement;Haute;Résolu;49.1;Téléphone;1.0;2026-04;2025-02-05;False
+TKT00942;2025-04-02;2025-04-13;COM045;SVC10;Document non généré;Haute;Résolu;11.7;Guichet;1.0;2025-04;2023-01-26;False
+TKT00943;2025-09-10;2025-10-16;COM076;SVC05;Document non généré;Moyenne;Résolu;36.6;Guichet;4.0;2025-09;2023-04-20;False
+TKT00944;2026-06-05;2026-07-06;COM066;SVC03;Dossier bloqué;Moyenne;Escaladé;31.6;Téléphone;;2026-06;2021-08-01;False
+TKT00945;2025-05-13;2025-05-26;COM027;SVC10;Difficulté de navigation;Critique;Résolu;13.9;Email;5.0;2025-05;2023-01-26;False
+TKT00946;2026-01-30;2026-04-05;COM043;SVC04;Dossier bloqué;Faible;Résolu;65.2;Email;2.0;2026-01;2022-05-23;False
+TKT00947;2026-03-03;;COM048;SVC11;Difficulté de navigation;Faible;En attente;;Guichet;;2026-03;2021-03-03;False
+TKT00948;2025-11-21;2025-12-24;COM095;SVC02;Difficulté de navigation;Faible;Escaladé;33.1;Guichet;;2025-11;2024-07-05;False
+TKT00949;2025-05-24;2025-06-05;COM041;SVC06;Difficulté de navigation;Faible;Résolu;12.7;Guichet;1.0;2025-05;2022-06-18;False
+TKT00950;2026-06-26;;COM064;SVC09;Erreur de paiement;Critique;En attente;;Formulaire web;;2026-06;2021-01-16;False
+TKT00951;2026-04-24;;COM066;SVC04;Erreur de paiement;Critique;En attente;;Guichet;;2026-04;2022-05-23;False
+TKT00952;2025-01-02;;COM096;SVC04;Problème de connexion;Haute;En attente;;Guichet;;2025-01;2022-05-23;False
+TKT00953;2025-06-09;2025-06-20;COM080;SVC10;Compte usager;Haute;Résolu;11.8;Email;3.0;2025-06;2023-01-26;False
+TKT00954;2025-06-25;2025-07-30;COM007;SVC12;Dossier bloqué;Faible;Résolu;35.0;Formulaire web;1.0;2025-06;2021-08-13;False
+TKT00955;2025-04-08;2025-04-29;COM035;SVC12;Problème de connexion;Moyenne;Résolu;21.1;Téléphone;4.0;2025-04;2021-08-13;False
+TKT00956;2026-06-26;2026-08-12;COM012;SVC01;Compte usager;Critique;Résolu;47.1;Email;2.0;2026-06;2021-06-26;False
+TKT00957;2026-10-07;2026-10-30;COM003;SVC07;Erreur de paiement;Critique;Résolu;23.6;Formulaire web;1.0;2026-10;2025-02-05;False
+TKT00958;2025-01-26;;COM001;SVC09;Difficulté de navigation;Critique;En attente;;Guichet;;2025-01;2021-01-16;False
+TKT00959;2026-01-21;2026-02-21;COM033;SVC05;Compte usager;Critique;Résolu;;Formulaire web;1.0;2026-01;2023-04-20;False
+TKT00960;2025-03-14;2025-04-22;COM099;SVC06;Autre;Haute;Résolu;39.7;Email;2.0;2025-03;2022-06-18;False
+TKT00961;2026-04-19;2026-05-24;COM067;SVC08;Compte usager;Haute;Fermé sans résolution;35.1;Formulaire web;3.0;2026-04;2021-10-14;False
+TKT00962;2026-08-02;;COM081;SVC12;Erreur de paiement;Haute;En attente;;Formulaire web;;2026-08;2021-08-13;False
+TKT00963;2026-10-18;2026-11-12;COM038;SVC05;Document non généré;Faible;Résolu;25.6;Formulaire web;1.0;2026-10;2023-04-20;False
+TKT00964;2026-07-20;2026-08-21;COM043;SVC05;Compte usager;Critique;Résolu;32.3;Téléphone;1.0;2026-07;2023-04-20;False
+TKT00965;2026-10-27;2026-12-12;COM075;SVC12;Dossier bloqué;Moyenne;Résolu;46.8;Formulaire web;2.0;2026-10;2021-08-13;False
+TKT00966;2026-09-14;;COM071;SVC12;Problème de connexion;Haute;En attente;;Formulaire web;;2026-09;2021-08-13;False
+TKT00967;2026-08-05;;COM068;SVC06;Problème de connexion;Moyenne;En attente;;Téléphone;;2026-08;2022-06-18;False
+TKT00968;2025-05-23;2025-06-03;COM057;SVC11;Compte usager;Critique;Résolu;11.7;Formulaire web;3.0;2025-05;2021-03-03;False
+TKT00969;2026-10-03;;COM010;SVC04;Erreur de paiement;Moyenne;En attente;;Guichet;;2026-10;2022-05-23;False
+TKT00970;2025-08-22;2025-09-03;COM055;SVC10;Dossier bloqué;Haute;Résolu;12.4;Téléphone;3.0;2025-08;2023-01-26;False
+TKT00971;2025-09-23;;COM083;SVC03;Problème de connexion;Critique;En attente;;Email;;2025-09;2021-08-01;False
+TKT00972;2025-11-20;2026-01-02;COM062;SVC02;Problème de connexion;Faible;Résolu;43.2;Téléphone;1.0;2025-11;2024-07-05;False
+TKT00973;2026-10-30;2026-11-29;COM059;SVC09;Document non généré;Haute;Résolu;30.6;Guichet;1.0;2026-10;2021-01-16;False
+TKT00974;2026-02-13;2026-03-02;COM091;SVC11;Document non généré;Haute;Escaladé;17.9;Guichet;;2026-02;2021-03-03;False
+TKT00975;2025-07-27;2025-09-10;COM003;SVC10;Problème de connexion;Moyenne;Résolu;45.2;Téléphone;4.0;2025-07;2023-01-26;False
+TKT00976;2026-11-24;2026-12-11;COM024;SVC04;Erreur de paiement;Moyenne;Escaladé;17.1;Formulaire web;;2026-11;2022-05-23;False
+TKT00977;2025-11-02;2025-11-20;COM029;SVC09;Document non généré;Critique;Résolu;18.7;Email;1.0;2025-11;2021-01-16;False
+TKT00978;2026-10-15;2026-11-16;COM089;SVC11;Document non généré;Faible;Résolu;32.4;Formulaire web;2.0;2026-10;2021-03-03;False
+TKT00979;2026-06-03;2026-06-29;COM095;SVC07;Problème de connexion;Moyenne;Résolu;26.4;Guichet;5.0;2026-06;2025-02-05;False
+TKT00980;2026-01-29;2026-03-16;COM043;SVC12;Problème de connexion;Moyenne;Résolu;46.4;Guichet;2.0;2026-01;2021-08-13;False
+TKT00981;2026-03-14;2026-03-23;COM085;SVC09;Compte usager;Faible;Résolu;9.8;Email;1.0;2026-03;2021-01-16;False
+TKT00982;2025-03-07;2025-04-27;COM010;SVC12;Document non généré;Moyenne;Résolu;51.0;Email;1.0;2025-03;2021-08-13;False
+TKT00983;2026-01-08;2026-02-10;COM076;SVC11;Compte usager;Haute;Résolu;33.3;Téléphone;4.0;2026-01;2021-03-03;False
+TKT00984;2026-01-21;2026-02-08;COM080;SVC08;Document non généré;Haute;Résolu;18.9;Formulaire web;3.0;2026-01;2021-10-14;False
+TKT00985;2025-10-19;2025-11-09;COM001;SVC10;Autre;Faible;Résolu;21.4;Formulaire web;1.0;2025-10;2023-01-26;False
+TKT00986;2026-01-12;2026-02-14;COM055;SVC03;Problème de connexion;Faible;Résolu;33.7;Guichet;1.0;2026-01;2021-08-01;False
+TKT00987;2026-08-06;2026-09-15;COM004;SVC10;Difficulté de navigation;Critique;Escaladé;40.8;Guichet;;2026-08;2023-01-26;False
+TKT00988;2026-01-16;2026-02-06;COM059;SVC05;Erreur de paiement;Haute;Résolu;21.6;Téléphone;4.0;2026-01;2023-04-20;False
+TKT00989;2026-05-11;2026-05-24;COM040;SVC12;Document non généré;Critique;Escaladé;13.0;Formulaire web;;2026-05;2021-08-13;False
+TKT00990;2026-05-27;2026-06-04;COM059;SVC07;Compte usager;Moyenne;Résolu;8.3;Email;3.0;2026-05;2025-02-05;False
+TKT00991;2025-09-24;;COM007;SVC09;Document non généré;Critique;En attente;;Email;;2025-09;2021-01-16;False
+TKT00992;2025-01-16;2025-02-11;COM016;SVC02;Document non généré;Faible;Résolu;26.1;Email;3.0;2025-01;2024-07-05;False
+TKT00993;2026-11-05;2026-11-19;COM093;SVC03;Document non généré;Haute;Résolu;14.0;Formulaire web;4.0;2026-11;2021-08-01;False
+TKT00994;2026-04-03;2026-04-18;COM022;SVC04;Compte usager;Faible;Escaladé;15.9;Formulaire web;;2026-04;2022-05-23;False
+TKT00995;2026-06-07;;COM031;SVC04;Dossier bloqué;Critique;En attente;;Formulaire web;;2026-06;2022-05-23;False
+TKT00996;2026-03-25;2026-06-07;COM065;SVC12;Problème de connexion;Haute;Résolu;74.4;Email;2.0;2026-03;2021-08-13;False
+TKT00997;2026-08-08;2026-08-26;COM026;SVC11;Erreur de paiement;Haute;Résolu;18.6;Formulaire web;4.0;2026-08;2021-03-03;False
+TKT00998;2025-04-19;;COM072;SVC03;Dossier bloqué;Haute;En attente;;Formulaire web;;2025-04;2021-08-01;False
+TKT00999;2026-06-14;2026-08-06;COM084;SVC04;Dossier bloqué;Moyenne;Résolu;53.8;Téléphone;1.0;2026-06;2022-05-23;False
+TKT01000;2025-03-19;2025-03-27;COM005;SVC06;Document non généré;Haute;Résolu;8.5;Guichet;3.0;2025-03;2022-06-18;False
+TKT01001;2026-09-08;2026-09-14;COM080;SVC01;Difficulté de navigation;Critique;Résolu;6.4;Formulaire web;2.0;2026-09;2021-06-26;False
+TKT01002;2025-05-24;2025-07-01;COM041;SVC08;Problème de connexion;Moyenne;Résolu;38.8;Email;2.0;2025-05;2021-10-14;False
+TKT01003;2026-07-29;2026-08-07;COM062;SVC05;Erreur de paiement;Haute;Résolu;9.1;Guichet;3.0;2026-07;2023-04-20;False
+TKT01004;2025-08-26;2025-08-26;COM022;SVC12;Problème de connexion;Moyenne;Fermé sans résolution;0.6;Guichet;3.0;2025-08;2021-08-13;False
+TKT01005;2025-01-19;2025-02-08;COM058;SVC01;Problème de connexion;Moyenne;Résolu;20.7;Email;1.0;2025-01;2021-06-26;False
+TKT01006;2025-10-21;2025-12-12;COM049;SVC10;Difficulté de navigation;Haute;Résolu;52.4;Formulaire web;2.0;2025-10;2023-01-26;False
+TKT01007;2026-03-02;2026-03-30;COM011;SVC10;Dossier bloqué;Critique;Résolu;28.5;Guichet;4.0;2026-03;2023-01-26;False
+TKT01008;2025-06-19;2025-06-24;COM084;SVC04;Problème de connexion;Faible;Résolu;5.2;Guichet;5.0;2025-06;2022-05-23;False
+TKT01009;2025-03-06;;COM031;SVC12;Erreur de paiement;Critique;En attente;;Téléphone;;2025-03;2021-08-13;False
+TKT01010;2026-10-12;2026-11-17;COM009;SVC03;Document non généré;Critique;Résolu;36.0;Formulaire web;1.0;2026-10;2021-08-01;False
+TKT01011;2025-02-27;2025-03-19;COM078;SVC10;Problème de connexion;Haute;Résolu;20.3;Téléphone;4.0;2025-02;2023-01-26;False
+TKT01012;2025-06-22;2025-07-22;COM012;SVC01;Erreur de paiement;Haute;Résolu;30.6;Formulaire web;4.0;2025-06;2021-06-26;False
+TKT01013;2025-11-16;2025-11-25;COM079;SVC12;Erreur de paiement;Haute;Résolu;9.6;Email;4.0;2025-11;2021-08-13;False
+TKT01014;2025-05-05;2025-06-13;COM069;SVC10;Autre;Moyenne;Résolu;39.0;Formulaire web;5.0;2025-05;2023-01-26;False
+TKT01015;2026-04-08;2026-05-07;COM096;SVC03;Erreur de paiement;Faible;Résolu;29.8;Formulaire web;4.0;2026-04;2021-08-01;False
+TKT01016;2025-01-23;2025-02-11;COM076;SVC11;Difficulté de navigation;Haute;Résolu;19.6;Guichet;5.0;2025-01;2021-03-03;False
+TKT01017;2025-01-04;2025-01-27;COM060;SVC10;Erreur de paiement;Moyenne;Résolu;23.4;Guichet;5.0;2025-01;2023-01-26;False
+TKT01018;2025-07-21;;COM031;SVC07;Problème de connexion;Moyenne;En attente;;Guichet;;2025-07;2025-02-05;False
+TKT01019;2026-10-14;;COM067;SVC01;Problème de connexion;Faible;En attente;;Formulaire web;;2026-10;2021-06-26;False
+TKT01020;2025-04-30;2025-05-24;COM081;SVC11;Erreur de paiement;Faible;Résolu;24.4;Email;1.0;2025-04;2021-03-03;False
+TKT01021;2026-10-19;2026-10-31;COM006;SVC01;Dossier bloqué;Critique;Escaladé;12.0;Email;;2026-10;2021-06-26;False
+TKT01022;2025-12-27;;COM027;SVC05;Difficulté de navigation;Faible;En attente;;Email;;2025-12;2023-04-20;False
+TKT01023;2025-06-21;2025-07-27;COM078;SVC12;Difficulté de navigation;Haute;Résolu;36.3;Guichet;4.0;2025-06;2021-08-13;False
+TKT01024;2025-09-15;;COM074;SVC10;Compte usager;Critique;En attente;;Email;;2025-09;2023-01-26;False
+TKT01025;2026-10-14;2026-11-01;COM025;SVC02;Difficulté de navigation;Faible;Résolu;18.0;Guichet;1.0;2026-10;2024-07-05;False
+TKT01026;2026-11-06;2026-12-03;COM066;SVC07;Erreur de paiement;Faible;Escaladé;27.0;Guichet;;2026-11;2025-02-05;False
+TKT01027;2026-04-23;2026-04-30;COM016;SVC09;Problème de connexion;Haute;Fermé sans résolution;7.1;Email;2.0;2026-04;2021-01-16;False
+TKT01028;2026-05-11;2026-06-03;COM071;SVC05;Problème de connexion;Faible;Escaladé;23.9;Formulaire web;;2026-05;2023-04-20;False
+TKT01029;2026-01-18;;COM024;SVC05;Compte usager;Haute;En attente;;Formulaire web;;2026-01;2023-04-20;False
+TKT01030;2026-01-28;2026-02-07;COM022;SVC02;Autre;Haute;Fermé sans résolution;10.2;Téléphone;3.0;2026-01;2024-07-05;False
+TKT01031;2026-07-03;2026-07-21;COM052;SVC08;Problème de connexion;Haute;Résolu;18.3;Formulaire web;4.0;2026-07;2021-10-14;False
+TKT01032;2025-08-09;2025-08-29;COM059;SVC03;Document non généré;Haute;Résolu;20.1;Guichet;1.0;2025-08;2021-08-01;False
+TKT01033;2026-01-26;2026-02-20;COM033;SVC01;Compte usager;Haute;Résolu;25.1;Email;3.0;2026-01;2021-06-26;False
+TKT01034;2025-09-29;2025-10-07;COM032;SVC07;Erreur de paiement;Haute;Escaladé;8.9;Guichet;;2025-09;2025-02-05;False
+TKT01035;2025-12-29;2026-01-12;COM090;SVC07;Document non généré;Moyenne;Résolu;14.2;Email;5.0;2025-12;2025-02-05;False
+TKT01036;2025-07-31;2025-08-14;COM098;SVC11;Dossier bloqué;Critique;Résolu;14.3;Email;2.0;2025-07;2021-03-03;False
+TKT01037;2025-02-23;2025-03-14;COM009;SVC10;Problème de connexion;Critique;Résolu;19.1;Formulaire web;5.0;2025-02;2023-01-26;False
+TKT01038;2026-02-28;;COM004;SVC05;Erreur de paiement;Moyenne;En attente;;Formulaire web;;2026-02;2023-04-20;False
+TKT01039;2025-10-29;2025-11-26;COM015;SVC11;Difficulté de navigation;Faible;Résolu;28.9;Email;4.0;2025-10;2021-03-03;False
+TKT01040;2025-12-14;2025-12-24;COM014;SVC08;Document non généré;Moyenne;Résolu;10.0;Formulaire web;5.0;2025-12;2021-10-14;False
+TKT01041;2025-02-27;2025-03-25;COM099;SVC07;Document non généré;Critique;Fermé sans résolution;26.5;Formulaire web;1.0;2025-02;2025-02-05;False
+TKT01042;2026-04-02;2026-04-24;COM056;SVC02;Document non généré;Faible;Escaladé;22.4;Email;;2026-04;2024-07-05;False
+TKT01043;2026-10-21;2026-11-04;COM014;SVC09;Difficulté de navigation;Moyenne;Résolu;14.4;Formulaire web;4.0;2026-10;2021-01-16;False
+TKT01044;2026-09-26;;COM069;SVC07;Erreur de paiement;Faible;En attente;;Email;;2026-09;2025-02-05;False
+TKT01045;2025-11-09;2025-11-14;COM003;SVC11;Problème de connexion;Moyenne;Escaladé;5.6;Formulaire web;;2025-11;2021-03-03;False
+TKT01046;2026-04-22;2026-05-22;COM048;SVC09;Dossier bloqué;Faible;Fermé sans résolution;30.3;Téléphone;1.0;2026-04;2021-01-16;False
+TKT01047;2026-05-18;2026-05-26;COM016;SVC02;Compte usager;Faible;Fermé sans résolution;8.5;Email;5.0;2026-05;2024-07-05;False
+TKT01048;2026-06-02;;COM013;SVC09;Difficulté de navigation;Haute;En attente;;Formulaire web;;2026-06;2021-01-16;False
+TKT01049;2026-11-16;2026-11-22;COM017;SVC08;Autre;Moyenne;Résolu;6.9;Email;4.0;2026-11;2021-10-14;False
+TKT01050;2025-11-24;2025-12-17;COM026;SVC02;Dossier bloqué;Faible;Résolu;23.4;Formulaire web;2.0;2025-11;2024-07-05;False
+TKT01051;2026-10-18;2026-11-20;COM013;SVC06;Dossier bloqué;Haute;Résolu;33.4;Email;4.0;2026-10;2022-06-18;False
+TKT01052;2025-06-12;2025-07-12;COM091;SVC09;Document non généré;Moyenne;Résolu;30.1;Formulaire web;2.0;2025-06;2021-01-16;False
+TKT01053;2025-02-15;;COM035;SVC06;Autre;Haute;En attente;;Téléphone;;2025-02;2022-06-18;False
+TKT01054;2025-05-23;2025-06-23;COM050;SVC10;Autre;Haute;Résolu;31.8;Guichet;1.0;2025-05;2023-01-26;False
+TKT01055;2025-06-19;2025-07-24;COM032;SVC01;Dossier bloqué;Haute;Résolu;35.5;Email;4.0;2025-06;2021-06-26;False
+TKT01056;2025-06-14;2025-07-12;COM064;SVC09;Problème de connexion;Haute;Fermé sans résolution;28.2;Formulaire web;5.0;2025-06;2021-01-16;False
+TKT01057;2026-03-19;;COM081;SVC10;Document non généré;Moyenne;En attente;;Guichet;;2026-03;2023-01-26;False
+TKT01058;2025-09-25;;COM083;SVC10;Problème de connexion;Haute;En attente;;Email;;2025-09;2023-01-26;False
+TKT01059;2026-03-31;2026-05-07;COM068;SVC12;Autre;Faible;Résolu;37.6;Téléphone;5.0;2026-03;2021-08-13;False
+TKT01060;2026-07-21;2026-08-10;COM003;SVC04;Problème de connexion;Critique;Escaladé;20.7;Formulaire web;;2026-07;2022-05-23;False
+TKT01061;2026-11-19;2027-01-04;COM089;SVC06;Difficulté de navigation;Critique;Résolu;46.3;Email;2.0;2026-11;2022-06-18;False
+TKT01062;2025-07-10;2025-07-18;COM033;SVC07;Problème de connexion;Critique;Résolu;8.6;Guichet;2.0;2025-07;2025-02-05;False
+TKT01063;2025-09-20;2025-10-08;COM032;SVC08;Erreur de paiement;Haute;Résolu;18.0;Formulaire web;1.0;2025-09;2021-10-14;False
+TKT01064;2025-03-21;2025-03-26;COM043;SVC07;Erreur de paiement;Critique;Escaladé;5.9;Email;;2025-03;2025-02-05;False
+TKT01065;2026-09-24;;COM078;SVC03;Dossier bloqué;Critique;En attente;;Formulaire web;;2026-09;2021-08-01;False
+TKT01066;2026-04-16;2026-05-08;COM041;SVC05;Document non généré;Haute;Résolu;22.4;Email;3.0;2026-04;2023-04-20;False
+TKT01067;2025-06-04;2025-06-10;COM051;SVC10;Erreur de paiement;Haute;Résolu;6.9;Téléphone;5.0;2025-06;2023-01-26;False
+TKT01068;2025-07-29;2025-08-13;COM041;SVC08;Difficulté de navigation;Moyenne;Résolu;15.1;Téléphone;5.0;2025-07;2021-10-14;False
+TKT01069;2025-11-13;2025-11-28;COM054;SVC02;Compte usager;Critique;Fermé sans résolution;15.6;Téléphone;5.0;2025-11;2024-07-05;False
+TKT01070;2025-12-30;2026-02-23;COM084;SVC12;Dossier bloqué;Moyenne;Résolu;55.9;Guichet;4.0;2025-12;2021-08-13;False
+TKT01071;2025-02-28;2025-03-27;COM086;SVC12;Dossier bloqué;Critique;Résolu;27.3;Guichet;2.0;2025-02;2021-08-13;False
+TKT01072;2026-10-25;2026-11-11;COM010;SVC12;Document non généré;Haute;Résolu;17.6;Guichet;3.0;2026-10;2021-08-13;False
+TKT01073;2025-03-10;2025-03-19;COM035;SVC07;Document non généré;Moyenne;Résolu;9.4;Email;5.0;2025-03;2025-02-05;False
+TKT01074;2026-06-05;2026-07-09;COM022;SVC09;Erreur de paiement;Haute;Résolu;34.8;Guichet;2.0;2026-06;2021-01-16;False
+TKT01075;2025-12-27;2026-01-30;COM062;SVC07;Compte usager;Haute;Résolu;34.1;Guichet;5.0;2025-12;2025-02-05;False
+TKT01076;2025-04-13;2025-04-29;COM088;SVC09;Compte usager;Critique;Résolu;16.6;Formulaire web;2.0;2025-04;2021-01-16;False
+TKT01077;2026-04-10;2026-04-18;COM084;SVC02;Dossier bloqué;Haute;Résolu;8.6;Téléphone;2.0;2026-04;2024-07-05;False
+TKT01078;2025-04-24;2025-05-03;COM086;SVC05;Dossier bloqué;Haute;Résolu;9.9;Guichet;3.0;2025-04;2023-04-20;False
+TKT01079;2026-03-19;2026-04-02;COM008;SVC07;Difficulté de navigation;Moyenne;Fermé sans résolution;14.3;Email;5.0;2026-03;2025-02-05;False
+TKT01080;2026-03-30;2026-04-29;COM097;SVC02;Autre;Faible;Résolu;30.4;Téléphone;3.0;2026-03;2024-07-05;False
+TKT01081;2025-12-02;;COM077;SVC06;Autre;Moyenne;En attente;;Formulaire web;;2025-12;2022-06-18;False
+TKT01082;2025-02-21;2025-03-10;COM087;SVC11;Erreur de paiement;Faible;Résolu;17.0;Email;1.0;2025-02;2021-03-03;False
+TKT01083;2025-05-16;2025-05-31;COM043;SVC06;Problème de connexion;Haute;Résolu;15.3;Email;3.0;2025-05;2022-06-18;False
+TKT01084;2025-04-18;2025-05-28;COM048;SVC11;Document non généré;Moyenne;Résolu;40.1;Email;1.0;2025-04;2021-03-03;False
+TKT01085;2026-08-23;2026-09-25;COM020;SVC07;Dossier bloqué;Critique;Résolu;33.6;Formulaire web;5.0;2026-08;2025-02-05;False
+TKT01086;2026-09-22;2026-10-16;COM029;SVC03;Document non généré;Haute;Résolu;24.3;Formulaire web;4.0;2026-09;2021-08-01;False
+TKT01087;2026-08-27;2026-09-12;COM064;SVC12;Problème de connexion;Faible;Résolu;16.9;Téléphone;5.0;2026-08;2021-08-13;False
+TKT01088;2025-06-25;2025-07-11;COM082;SVC11;Dossier bloqué;Critique;Résolu;16.2;Guichet;4.0;2025-06;2021-03-03;False
+TKT01089;2025-03-29;2025-04-11;COM077;SVC06;Problème de connexion;Moyenne;Résolu;13.7;Formulaire web;1.0;2025-03;2022-06-18;False
+TKT01090;2025-05-02;2025-06-11;COM055;SVC09;Document non généré;Faible;Résolu;40.6;Guichet;3.0;2025-05;2021-01-16;False
+TKT01091;2026-01-15;2026-02-11;COM009;SVC10;Compte usager;Haute;Fermé sans résolution;27.9;Email;5.0;2026-01;2023-01-26;False
+TKT01092;2026-01-03;2026-03-16;COM077;SVC03;Erreur de paiement;Haute;Fermé sans résolution;72.4;Email;3.0;2026-01;2021-08-01;False
+TKT01093;2026-04-23;2026-05-12;COM054;SVC10;Compte usager;Critique;Escaladé;19.2;Email;;2026-04;2023-01-26;False
+TKT01094;2025-08-18;2025-09-18;COM044;SVC08;Autre;Critique;Fermé sans résolution;31.3;Email;4.0;2025-08;2021-10-14;False
+TKT01095;2026-02-13;2026-04-22;COM018;SVC01;Dossier bloqué;Haute;Résolu;68.5;Email;2.0;2026-02;2021-06-26;False
+TKT01096;2025-06-05;2025-08-05;COM037;SVC02;Difficulté de navigation;Faible;Escaladé;61.6;Guichet;;2025-06;2024-07-05;False
+TKT01097;2026-05-12;2026-05-23;COM090;SVC10;Autre;Critique;Escaladé;11.6;Téléphone;;2026-05;2023-01-26;False
+TKT01098;2026-11-10;2026-12-01;COM078;SVC07;Erreur de paiement;Critique;Résolu;21.3;Guichet;4.0;2026-11;2025-02-05;False
+TKT01099;2026-11-22;2026-12-14;COM044;SVC01;Problème de connexion;Critique;Résolu;22.7;Guichet;5.0;2026-11;2021-06-26;False
+TKT01100;2025-08-19;2025-09-23;COM010;SVC07;Autre;Critique;Escaladé;35.5;Formulaire web;;2025-08;2025-02-05;False
+TKT01101;2025-09-16;2025-10-14;COM083;SVC12;Dossier bloqué;Haute;Résolu;28.3;Guichet;4.0;2025-09;2021-08-13;False
+TKT01102;2026-07-16;2026-08-04;COM018;SVC12;Compte usager;Faible;Fermé sans résolution;19.8;Téléphone;2.0;2026-07;2021-08-13;False
+TKT01103;2026-05-22;2026-06-11;COM035;SVC03;Difficulté de navigation;Moyenne;Résolu;20.3;Email;2.0;2026-05;2021-08-01;False
+TKT01104;2025-05-04;2025-05-23;COM086;SVC06;Document non généré;Faible;Résolu;19.1;Email;4.0;2025-05;2022-06-18;False
+TKT01105;2026-09-01;2026-10-10;COM038;SVC09;Erreur de paiement;Haute;Résolu;39.2;Email;5.0;2026-09;2021-01-16;False
+TKT01106;2026-03-18;2026-03-31;COM048;SVC06;Autre;Haute;Fermé sans résolution;13.0;Formulaire web;5.0;2026-03;2022-06-18;False
+TKT01107;2025-06-30;;COM060;SVC09;Autre;Haute;En attente;;Formulaire web;;2025-06;2021-01-16;False
+TKT01108;2026-09-03;;COM094;SVC09;Erreur de paiement;Critique;En attente;;Email;;2026-09;2021-01-16;False
+TKT01109;2025-08-27;2025-10-19;COM021;SVC05;Problème de connexion;Moyenne;Escaladé;53.6;Téléphone;;2025-08;2023-04-20;False
+TKT01110;2025-05-14;2025-06-05;COM044;SVC09;Autre;Moyenne;Résolu;22.6;Guichet;3.0;2025-05;2021-01-16;False
+TKT01111;2026-10-28;;COM023;SVC04;Difficulté de navigation;Critique;En attente;;Email;;2026-10;2022-05-23;False
+TKT01112;2025-09-05;2025-09-29;COM035;SVC01;Erreur de paiement;Critique;Résolu;24.8;Email;4.0;2025-09;2021-06-26;False
+TKT01113;2026-06-23;2026-08-12;COM067;SVC01;Document non généré;Haute;Résolu;50.7;Email;5.0;2026-06;2021-06-26;False
+TKT01114;2026-08-17;2026-08-31;COM088;SVC07;Problème de connexion;Moyenne;Résolu;14.5;Formulaire web;5.0;2026-08;2025-02-05;False
+TKT01115;2025-06-08;2025-06-19;COM002;SVC03;Autre;Moyenne;Résolu;11.5;Guichet;4.0;2025-06;2021-08-01;False
+TKT01116;2025-08-27;2025-09-08;COM071;SVC05;Compte usager;Critique;Résolu;12.6;Formulaire web;2.0;2025-08;2023-04-20;False
+TKT01117;2025-11-01;2025-12-13;COM090;SVC07;Dossier bloqué;Critique;Escaladé;42.0;Guichet;;2025-11;2025-02-05;False
+TKT01118;2025-07-15;2025-07-29;COM075;SVC09;Difficulté de navigation;Haute;Résolu;14.9;Email;4.0;2025-07;2021-01-16;False
+TKT01119;2026-11-14;2026-12-09;COM066;SVC04;Compte usager;Critique;Résolu;25.8;Guichet;4.0;2026-11;2022-05-23;False
+TKT01120;2025-01-12;2025-01-17;COM041;SVC02;Autre;Faible;Résolu;5.8;Email;3.0;2025-01;2024-07-05;False
+TKT01121;2026-07-12;2026-09-13;COM030;SVC08;Erreur de paiement;Faible;Résolu;63.8;Formulaire web;5.0;2026-07;2021-10-14;False
+TKT01122;2025-08-25;2025-09-17;COM083;SVC02;Document non généré;Critique;Escaladé;23.0;Téléphone;;2025-08;2024-07-05;False
+TKT01123;2025-02-10;2025-03-18;COM053;SVC04;Document non généré;Haute;Résolu;36.5;Téléphone;2.0;2025-02;2022-05-23;False
+TKT01124;2026-05-04;2026-06-13;COM031;SVC11;Difficulté de navigation;Haute;Escaladé;40.3;Téléphone;;2026-05;2021-03-03;False
+TKT01125;2025-07-30;2025-08-04;COM039;SVC03;Problème de connexion;Critique;Escaladé;5.7;Formulaire web;;2025-07;2021-08-01;False
+TKT01126;2026-06-16;;COM063;SVC11;Difficulté de navigation;Faible;En attente;;Formulaire web;;2026-06;2021-03-03;False
+TKT01127;2026-07-27;2026-08-20;COM023;SVC04;Problème de connexion;Critique;Résolu;24.5;Email;1.0;2026-07;2022-05-23;False
+TKT01128;2026-03-11;2026-04-03;COM075;SVC06;Document non généré;Moyenne;Escaladé;23.3;Téléphone;;2026-03;2022-06-18;False
+TKT01129;2025-11-04;2025-11-12;COM053;SVC10;Erreur de paiement;Haute;Résolu;8.0;Téléphone;5.0;2025-11;2023-01-26;False
+TKT01130;2026-08-30;2026-09-15;COM012;SVC06;Compte usager;Faible;Résolu;16.8;Guichet;4.0;2026-08;2022-06-18;False
+TKT01131;2026-11-06;2027-01-01;COM053;SVC10;Dossier bloqué;Moyenne;Résolu;56.9;Formulaire web;4.0;2026-11;2023-01-26;False
+TKT01132;2025-04-01;;COM094;SVC04;Erreur de paiement;Faible;En attente;;Téléphone;;2025-04;2022-05-23;False
+TKT01133;2026-07-08;2026-08-25;COM087;SVC09;Compte usager;Moyenne;Résolu;48.3;Formulaire web;1.0;2026-07;2021-01-16;False
+TKT01134;2025-03-28;2025-04-05;COM044;SVC10;Autre;Moyenne;Résolu;8.3;Téléphone;1.0;2025-03;2023-01-26;False
+TKT01135;2025-12-19;2025-12-25;COM029;SVC02;Document non généré;Haute;Résolu;6.5;Téléphone;3.0;2025-12;2024-07-05;False
+TKT01136;2026-08-05;2026-11-08;COM017;SVC12;Dossier bloqué;Faible;Résolu;95.7;Email;2.0;2026-08;2021-08-13;False
+TKT01137;2026-09-19;;COM097;SVC06;Difficulté de navigation;Haute;En attente;;Guichet;;2026-09;2022-06-18;False
+TKT01138;2025-05-24;2025-06-08;COM021;SVC05;Compte usager;Critique;Résolu;15.3;Email;4.0;2025-05;2023-04-20;False
+TKT01139;2026-08-18;2026-09-01;COM001;SVC07;Compte usager;Faible;Résolu;14.3;Guichet;2.0;2026-08;2025-02-05;False
+TKT01140;2025-09-06;2025-09-21;COM094;SVC05;Compte usager;Faible;Résolu;15.9;Guichet;5.0;2025-09;2023-04-20;False
+TKT01141;2026-06-27;2026-07-24;COM026;SVC07;Problème de connexion;Moyenne;Résolu;27.2;Formulaire web;4.0;2026-06;2025-02-05;False
+TKT01142;2026-07-06;2026-08-08;COM009;SVC12;Difficulté de navigation;Haute;Résolu;33.7;Guichet;5.0;2026-07;2021-08-13;False
+TKT01143;2026-07-22;;COM080;SVC10;Problème de connexion;Haute;En attente;;Email;;2026-07;2023-01-26;False
+TKT01144;2026-11-06;2026-11-17;COM086;SVC05;Compte usager;Critique;Résolu;11.9;Email;5.0;2026-11;2023-04-20;False
+TKT01145;2025-08-14;;COM075;SVC07;Compte usager;Critique;En attente;;Téléphone;;2025-08;2025-02-05;False
+TKT01146;2026-05-04;2026-05-31;COM071;SVC11;Dossier bloqué;Haute;Résolu;27.7;Formulaire web;2.0;2026-05;2021-03-03;False
+TKT01147;2026-06-26;2026-07-21;COM059;SVC05;Erreur de paiement;Faible;Résolu;25.3;Guichet;4.0;2026-06;2023-04-20;False
+TKT01148;2025-03-22;2025-04-09;COM046;SVC05;Autre;Haute;Résolu;18.8;Email;4.0;2025-03;2023-04-20;False
+TKT01149;2025-08-09;2025-08-28;COM100;SVC11;Problème de connexion;Faible;Résolu;19.8;Téléphone;3.0;2025-08;2021-03-03;False
+TKT01150;2025-04-09;2025-04-30;COM023;SVC12;Erreur de paiement;Moyenne;Escaladé;21.3;Guichet;;2025-04;2021-08-13;False
+TKT01151;2026-06-12;2026-07-07;COM057;SVC11;Compte usager;Moyenne;Fermé sans résolution;25.0;Téléphone;2.0;2026-06;2021-03-03;False
+TKT01152;2026-02-06;2026-02-28;COM074;SVC12;Compte usager;Haute;Résolu;22.3;Téléphone;2.0;2026-02;2021-08-13;False
+TKT01153;2025-04-15;2025-04-26;COM051;SVC08;Autre;Faible;Résolu;11.9;Email;3.0;2025-04;2021-10-14;False
+TKT01154;2025-02-24;2025-03-01;COM079;SVC03;Autre;Critique;Résolu;5.1;Guichet;2.0;2025-02;2021-08-01;False
+TKT01155;2026-02-21;2026-03-15;COM028;SVC08;Difficulté de navigation;Moyenne;Résolu;22.6;Téléphone;2.0;2026-02;2021-10-14;False
+TKT01156;2026-01-26;2026-02-14;COM081;SVC04;Problème de connexion;Haute;Résolu;19.4;Email;5.0;2026-01;2022-05-23;False
+TKT01157;2025-03-22;2025-03-30;COM077;SVC01;Autre;Moyenne;Escaladé;8.5;Email;;2025-03;2021-06-26;False
+TKT01158;2025-02-21;2025-05-01;COM052;SVC11;Problème de connexion;Faible;Résolu;69.7;Guichet;1.0;2025-02;2021-03-03;False
+TKT01159;2026-03-17;2026-04-23;COM099;SVC12;Erreur de paiement;Haute;Résolu;37.3;Guichet;4.0;2026-03;2021-08-13;False
+TKT01160;2025-04-03;;COM012;SVC01;Autre;Critique;En attente;;Formulaire web;;2025-04;2021-06-26;False
+TKT01161;2025-12-07;2025-12-30;COM079;SVC03;Difficulté de navigation;Faible;Fermé sans résolution;23.4;Email;4.0;2025-12;2021-08-01;False
+TKT01162;2026-02-10;2026-03-31;COM070;SVC08;Problème de connexion;Critique;Résolu;49.8;Téléphone;5.0;2026-02;2021-10-14;False
+TKT01163;2025-02-28;2025-03-09;COM037;SVC03;Erreur de paiement;Haute;Résolu;9.8;Téléphone;4.0;2025-02;2021-08-01;False
+TKT01164;2026-05-24;2026-05-28;COM034;SVC01;Compte usager;Haute;Résolu;4.6;Téléphone;4.0;2026-05;2021-06-26;False
+TKT01165;2026-10-07;2026-11-05;COM057;SVC02;Autre;Faible;Résolu;29.2;Email;1.0;2026-10;2024-07-05;False
+TKT01166;2025-03-27;2025-04-12;COM050;SVC06;Document non généré;Critique;Résolu;16.5;Email;4.0;2025-03;2022-06-18;False
+TKT01167;2025-11-02;2025-11-17;COM026;SVC01;Difficulté de navigation;Haute;Résolu;15.8;Téléphone;2.0;2025-11;2021-06-26;False
+TKT01168;2025-12-15;2025-12-21;COM080;SVC03;Compte usager;Moyenne;Escaladé;6.9;Guichet;;2025-12;2021-08-01;False
+TKT01169;2025-01-01;2025-01-27;COM068;SVC01;Document non généré;Critique;Résolu;26.2;Guichet;1.0;2025-01;2021-06-26;False
+TKT01170;2026-05-27;;COM048;SVC07;Autre;Moyenne;En attente;;Guichet;;2026-05;2025-02-05;False
+TKT01171;2025-01-23;2025-03-16;COM025;SVC08;Document non généré;Critique;Résolu;52.4;Guichet;5.0;2025-01;2021-10-14;False
+TKT01172;2026-07-12;2026-07-21;COM038;SVC05;Erreur de paiement;Haute;Fermé sans résolution;9.9;Email;3.0;2026-07;2023-04-20;False
+TKT01173;2026-07-22;2026-08-13;COM041;SVC05;Dossier bloqué;Haute;Résolu;22.9;Téléphone;5.0;2026-07;2023-04-20;False
+TKT01174;2026-07-06;2026-09-07;COM092;SVC03;Autre;Haute;Résolu;63.7;Formulaire web;3.0;2026-07;2021-08-01;False
+TKT01175;2026-01-04;2026-02-04;COM095;SVC03;Dossier bloqué;Moyenne;Résolu;31.9;Formulaire web;5.0;2026-01;2021-08-01;False
+TKT01176;2025-05-26;2025-06-18;COM033;SVC04;Autre;Moyenne;Résolu;23.3;Téléphone;3.0;2025-05;2022-05-23;False
+TKT01177;2025-05-10;2025-05-18;COM062;SVC07;Difficulté de navigation;Moyenne;Résolu;8.0;Téléphone;2.0;2025-05;2025-02-05;False
+TKT01178;2025-09-29;;COM071;SVC01;Document non généré;Critique;En attente;;Formulaire web;;2025-09;2021-06-26;False
+TKT01179;2025-04-14;2025-04-26;COM085;SVC03;Difficulté de navigation;Haute;Résolu;12.9;Formulaire web;4.0;2025-04;2021-08-01;False
+TKT01180;2026-05-18;2026-06-10;COM087;SVC02;Problème de connexion;Critique;Résolu;23.7;Formulaire web;4.0;2026-05;2024-07-05;False
+TKT01181;2025-10-28;;COM057;SVC09;Document non généré;Moyenne;En attente;;Guichet;;2025-10;2021-01-16;False
+TKT01182;2026-10-09;2026-10-11;COM023;SVC11;Difficulté de navigation;Moyenne;Résolu;2.2;Email;1.0;2026-10;2021-03-03;False
+TKT01183;2026-07-02;2026-08-07;COM065;SVC12;Erreur de paiement;Haute;Résolu;36.4;Téléphone;5.0;2026-07;2021-08-13;False
+TKT01184;2025-11-09;2025-11-30;COM038;SVC08;Dossier bloqué;Moyenne;Résolu;21.4;Téléphone;1.0;2025-11;2021-10-14;False
+TKT01185;2025-11-18;2026-01-06;COM040;SVC01;Difficulté de navigation;Moyenne;Escaladé;49.1;Formulaire web;;2025-11;2021-06-26;False
+TKT01186;2025-04-23;2025-05-14;COM085;SVC07;Dossier bloqué;Moyenne;Résolu;21.3;Téléphone;5.0;2025-04;2025-02-05;False
+TKT01187;2026-06-22;2026-06-26;COM013;SVC02;Autre;Critique;Résolu;4.0;Formulaire web;1.0;2026-06;2024-07-05;False
+TKT01188;2025-10-22;2025-11-01;COM056;SVC07;Compte usager;Moyenne;Résolu;10.8;Formulaire web;5.0;2025-10;2025-02-05;False
+TKT01189;2026-09-02;2026-10-05;COM044;SVC09;Erreur de paiement;Faible;Escaladé;33.4;Formulaire web;;2026-09;2021-01-16;False
+TKT01190;2025-03-10;;COM046;SVC08;Erreur de paiement;Moyenne;En attente;;Formulaire web;;2025-03;2021-10-14;False
+TKT01191;2025-02-27;2025-03-01;COM025;SVC08;Erreur de paiement;Moyenne;Résolu;2.6;Guichet;5.0;2025-02;2021-10-14;False
+TKT01192;2025-09-23;2025-10-22;COM059;SVC11;Difficulté de navigation;Haute;Résolu;29.4;Guichet;4.0;2025-09;2021-03-03;False
+TKT01193;2026-06-25;2026-09-27;COM026;SVC01;Problème de connexion;Moyenne;Résolu;94.3;Guichet;4.0;2026-06;2021-06-26;False
+TKT01194;2026-06-18;2026-07-30;COM087;SVC12;Erreur de paiement;Faible;Fermé sans résolution;42.3;Téléphone;3.0;2026-06;2021-08-13;False
+TKT01195;2025-04-07;2025-04-22;COM059;SVC10;Difficulté de navigation;Faible;Escaladé;15.1;Téléphone;;2025-04;2023-01-26;False
+TKT01196;2026-11-24;2026-12-23;COM027;SVC12;Dossier bloqué;Haute;Résolu;29.2;Email;1.0;2026-11;2021-08-13;False
+TKT01197;2026-04-19;2026-05-20;COM006;SVC02;Autre;Moyenne;Résolu;31.2;Guichet;1.0;2026-04;2024-07-05;False
+TKT01198;2025-04-22;;COM018;SVC04;Dossier bloqué;Moyenne;En attente;;Formulaire web;;2025-04;2022-05-23;False
+TKT01199;2026-11-13;2026-11-22;COM041;SVC01;Erreur de paiement;Faible;Résolu;9.7;Formulaire web;5.0;2026-11;2021-06-26;False
+TKT01200;2025-05-15;;COM069;SVC11;Dossier bloqué;Critique;En attente;;Formulaire web;;2025-05;2021-03-03;False
+TKT01201;2026-02-26;2026-03-03;COM003;SVC12;Erreur de paiement;Haute;Escaladé;5.7;Formulaire web;;2026-02;2021-08-13;False
+TKT01202;2025-11-18;2025-12-23;COM058;SVC04;Difficulté de navigation;Moyenne;Escaladé;35.9;Formulaire web;;2025-11;2022-05-23;False
+TKT01203;2025-12-24;2026-01-01;COM042;SVC06;Compte usager;Moyenne;Résolu;8.1;Formulaire web;1.0;2025-12;2022-06-18;False
+TKT01204;2025-03-20;2025-04-07;COM005;SVC08;Dossier bloqué;Haute;Fermé sans résolution;18.5;Guichet;1.0;2025-03;2021-10-14;False
+TKT01205;2025-02-21;;COM043;SVC03;Document non généré;Moyenne;En attente;;Guichet;;2025-02;2021-08-01;False
+TKT01206;2026-01-23;2026-02-10;COM093;SVC10;Difficulté de navigation;Critique;Résolu;18.4;Guichet;5.0;2026-01;2023-01-26;False
+TKT01207;2025-09-23;2025-10-19;COM009;SVC04;Dossier bloqué;Critique;Résolu;26.4;Guichet;2.0;2025-09;2022-05-23;False
+TKT01208;2025-03-02;2025-03-18;COM016;SVC01;Autre;Faible;Résolu;16.3;Téléphone;3.0;2025-03;2021-06-26;False
+TKT01209;2025-10-06;2025-11-16;COM027;SVC07;Compte usager;Critique;Fermé sans résolution;41.7;Email;5.0;2025-10;2025-02-05;False
+TKT01210;2025-04-16;;COM076;SVC06;Compte usager;Moyenne;En attente;;Téléphone;;2025-04;2022-06-18;False
+TKT01211;2026-10-20;2026-11-04;COM015;SVC10;Difficulté de navigation;Moyenne;Résolu;15.9;Formulaire web;1.0;2026-10;2023-01-26;False
+TKT01212;2026-07-11;;COM074;SVC10;Dossier bloqué;Critique;En attente;;Guichet;;2026-07;2023-01-26;False
+TKT01213;2026-08-01;;COM073;SVC08;Difficulté de navigation;Haute;En attente;;Téléphone;;2026-08;2021-10-14;False
+TKT01214;2025-08-05;2025-09-05;COM067;SVC04;Dossier bloqué;Critique;Résolu;31.9;Téléphone;1.0;2025-08;2022-05-23;False
+TKT01215;2025-10-30;2025-12-04;COM028;SVC02;Autre;Faible;Escaladé;35.8;Guichet;;2025-10;2024-07-05;False
+TKT01216;2025-03-21;2025-05-02;COM026;SVC04;Autre;Moyenne;Résolu;42.8;Formulaire web;1.0;2025-03;2022-05-23;False
+TKT01217;2025-07-14;2025-10-01;COM028;SVC01;Erreur de paiement;Faible;Résolu;79.4;Téléphone;2.0;2025-07;2021-06-26;False
+TKT01218;2025-09-14;2025-10-12;COM090;SVC06;Difficulté de navigation;Haute;Résolu;28.3;Email;2.0;2025-09;2022-06-18;False
+TKT01219;2026-03-05;2026-03-15;COM087;SVC06;Autre;Moyenne;Escaladé;10.4;Formulaire web;;2026-03;2022-06-18;False
+TKT01220;2025-12-20;2026-01-13;COM062;SVC09;Problème de connexion;Faible;Fermé sans résolution;24.0;Formulaire web;5.0;2025-12;2021-01-16;False
+TKT01221;2025-04-02;2025-04-29;COM052;SVC05;Dossier bloqué;Moyenne;Fermé sans résolution;27.4;Formulaire web;4.0;2025-04;2023-04-20;False
+TKT01222;2025-05-26;2025-06-22;COM096;SVC06;Erreur de paiement;Critique;Résolu;27.5;Téléphone;4.0;2025-05;2022-06-18;False
+TKT01223;2025-11-17;2025-12-01;COM037;SVC06;Dossier bloqué;Haute;Escaladé;14.3;Téléphone;;2025-11;2022-06-18;False
+TKT01224;2026-07-22;2026-09-24;COM095;SVC01;Problème de connexion;Critique;Escaladé;64.8;Formulaire web;;2026-07;2021-06-26;False
+TKT01225;2025-10-18;2025-10-31;COM098;SVC09;Erreur de paiement;Haute;Résolu;13.6;Téléphone;3.0;2025-10;2021-01-16;False
+TKT01226;2026-01-14;2026-02-06;COM076;SVC03;Document non généré;Haute;Fermé sans résolution;23.5;Email;1.0;2026-01;2021-08-01;False
+TKT01227;2026-01-07;2026-01-27;COM078;SVC01;Compte usager;Faible;Escaladé;20.2;Téléphone;;2026-01;2021-06-26;False
+TKT01228;2026-01-11;2026-02-03;;SVC05;Erreur de paiement;Moyenne;Résolu;23.6;Téléphone;1.0;2026-01;2023-04-20;False
+TKT01229;2025-03-12;;COM012;SVC07;Problème de connexion;Critique;En attente;;Formulaire web;;2025-03;2025-02-05;False
+TKT01230;2026-06-15;2026-07-03;COM017;SVC07;Problème de connexion;Critique;Résolu;18.6;Formulaire web;1.0;2026-06;2025-02-05;False
+TKT01231;2025-12-08;2025-12-17;COM047;SVC04;Compte usager;Haute;Résolu;9.6;Email;4.0;2025-12;2022-05-23;False
+TKT01232;2026-01-24;2026-02-07;COM050;SVC05;Autre;Haute;Escaladé;14.6;Téléphone;;2026-01;2023-04-20;False
+TKT01233;2025-12-08;2026-01-04;COM053;SVC03;Compte usager;Critique;Résolu;27.3;Email;5.0;2025-12;2021-08-01;False
+TKT01234;2026-11-15;2026-11-24;COM078;SVC07;Dossier bloqué;Critique;Résolu;9.7;Téléphone;2.0;2026-11;2025-02-05;False
+TKT01235;2026-02-01;2026-03-03;COM043;SVC06;Erreur de paiement;Faible;Résolu;30.1;Téléphone;4.0;2026-02;2022-06-18;False
+TKT01236;2026-05-05;2026-06-07;COM043;SVC12;Problème de connexion;Moyenne;Résolu;33.2;Guichet;3.0;2026-05;2021-08-13;False
+TKT01237;2026-11-02;2026-12-10;COM052;SVC08;Erreur de paiement;Moyenne;Escaladé;38.6;Email;;2026-11;2021-10-14;False
+TKT01238;2026-08-14;2026-08-22;COM095;SVC08;Autre;Moyenne;Résolu;8.0;Email;4.0;2026-08;2021-10-14;False
+TKT01239;2026-10-30;2026-12-14;COM100;SVC01;Problème de connexion;Faible;Résolu;45.2;Téléphone;5.0;2026-10;2021-06-26;False
+TKT01240;2026-03-10;;COM047;SVC08;Dossier bloqué;Moyenne;En attente;;Email;;2026-03;2021-10-14;False
+TKT01241;2025-01-07;2025-01-15;COM053;SVC11;Compte usager;Faible;Résolu;8.8;Guichet;4.0;2025-01;2021-03-03;False
+TKT01242;2025-04-01;2025-04-15;COM043;SVC04;Erreur de paiement;Haute;Escaladé;14.6;Formulaire web;;2025-04;2022-05-23;False
+TKT01243;2026-10-13;2026-11-01;COM095;SVC05;Compte usager;Haute;Résolu;19.0;Guichet;4.0;2026-10;2023-04-20;False
+TKT01244;2025-10-24;;COM001;SVC12;Erreur de paiement;Faible;En attente;;Email;;2025-10;2021-08-13;False
+TKT01245;2026-01-18;2026-02-22;COM041;SVC02;Autre;Haute;Résolu;35.3;Formulaire web;5.0;2026-01;2024-07-05;False
+TKT01246;2025-07-13;2025-07-29;COM053;SVC06;Problème de connexion;Faible;Résolu;16.0;Guichet;5.0;2025-07;2022-06-18;False
+TKT01247;2025-09-26;;COM005;SVC08;Autre;Moyenne;En attente;;Email;;2025-09;2021-10-14;False
+TKT01248;2025-07-14;2025-07-23;COM009;SVC12;Difficulté de navigation;Faible;Escaladé;9.2;Téléphone;;2025-07;2021-08-13;False
+TKT01249;2026-10-04;2026-10-11;COM100;SVC07;Problème de connexion;Haute;Résolu;7.6;Téléphone;1.0;2026-10;2025-02-05;False
+TKT01250;2025-10-02;2025-10-11;COM094;SVC09;Compte usager;Moyenne;Résolu;9.5;Formulaire web;5.0;2025-10;2021-01-16;False
+TKT01251;2025-05-30;2025-06-18;COM089;SVC01;Compte usager;Critique;Résolu;19.0;Guichet;1.0;2025-05;2021-06-26;False
+TKT01252;2026-01-21;2026-02-21;COM050;SVC10;Document non généré;Haute;Résolu;31.2;Guichet;5.0;2026-01;2023-01-26;False
+TKT01253;2025-06-01;2025-07-02;COM053;SVC07;Document non généré;Haute;Résolu;31.1;Formulaire web;4.0;2025-06;2025-02-05;False
+TKT01254;2026-05-05;;COM081;SVC07;Dossier bloqué;Faible;En attente;;Téléphone;;2026-05;2025-02-05;False
+TKT01255;2026-04-14;;COM076;SVC06;Difficulté de navigation;Haute;En attente;;Formulaire web;;2026-04;2022-06-18;False
+TKT01256;2026-01-27;2026-03-06;COM011;SVC12;Autre;Moyenne;Résolu;38.7;Guichet;4.0;2026-01;2021-08-13;False
+TKT01257;2025-06-27;;COM080;SVC11;Compte usager;Haute;En attente;;Email;;2025-06;2021-03-03;False
+TKT01258;2025-09-25;2025-10-19;COM056;SVC04;Difficulté de navigation;Haute;Résolu;24.5;Téléphone;4.0;2025-09;2022-05-23;False
+TKT01259;2025-02-12;;COM034;SVC12;Erreur de paiement;Faible;En attente;;Email;;2025-02;2021-08-13;False
+TKT01260;2026-10-21;;COM060;SVC03;Difficulté de navigation;Moyenne;En attente;;Téléphone;;2026-10;2021-08-01;False
+TKT01261;2026-08-06;2026-08-19;COM078;SVC03;Difficulté de navigation;Critique;Résolu;13.1;Email;4.0;2026-08;2021-08-01;False
+TKT01262;2026-01-16;;COM096;SVC10;Erreur de paiement;Moyenne;En attente;;Téléphone;;2026-01;2023-01-26;False
+TKT01263;2026-08-15;2026-08-21;COM082;SVC09;Compte usager;Critique;Résolu;6.5;Email;4.0;2026-08;2021-01-16;False
+TKT01264;2025-11-29;;COM032;SVC04;Difficulté de navigation;Critique;En attente;;Formulaire web;;2025-11;2022-05-23;False
+TKT01265;2025-09-20;;COM051;SVC07;Autre;Moyenne;En attente;;Guichet;;2025-09;2025-02-05;False
+TKT01266;2026-06-13;2026-07-23;COM068;SVC03;Compte usager;Moyenne;Escaladé;40.2;Téléphone;;2026-06;2021-08-01;False
+TKT01267;2025-09-14;;COM095;SVC12;Difficulté de navigation;Haute;En attente;;Email;;2025-09;2021-08-13;False
+TKT01268;2026-07-29;2026-08-24;COM006;SVC08;Erreur de paiement;Critique;Résolu;26.5;Email;2.0;2026-07;2021-10-14;False
+TKT01269;2025-11-05;2025-12-12;COM019;SVC01;Difficulté de navigation;Critique;Résolu;37.1;Formulaire web;2.0;2025-11;2021-06-26;False
+TKT01270;2025-08-04;2025-09-12;COM005;SVC03;Difficulté de navigation;Faible;Résolu;39.9;Email;5.0;2025-08;2021-08-01;False
+TKT01271;2025-05-27;2025-07-13;COM072;SVC03;Compte usager;Faible;Résolu;47.3;Téléphone;2.0;2025-05;2021-08-01;False
+TKT01272;2026-02-03;2026-02-15;COM025;SVC05;Document non généré;Haute;Résolu;12.9;Formulaire web;3.0;2026-02;2023-04-20;False
+TKT01273;2025-01-02;2025-01-22;COM056;SVC08;Dossier bloqué;Critique;Fermé sans résolution;20.3;Guichet;2.0;2025-01;2021-10-14;False
+TKT01274;2025-04-05;2025-05-01;COM096;SVC08;Document non généré;Moyenne;Résolu;26.3;Email;5.0;2025-04;2021-10-14;False
+TKT01275;2025-10-22;2025-10-26;COM088;SVC08;Document non généré;Critique;Résolu;4.7;Formulaire web;2.0;2025-10;2021-10-14;False
+TKT01276;2025-11-03;2025-11-28;COM065;SVC11;Difficulté de navigation;Critique;Résolu;25.4;Téléphone;1.0;2025-11;2021-03-03;False
+TKT01277;2025-04-28;2025-05-01;COM001;SVC07;Problème de connexion;Critique;Résolu;3.5;Email;3.0;2025-04;2025-02-05;False
+TKT01278;2026-08-14;2026-09-01;COM001;SVC09;Dossier bloqué;Moyenne;Résolu;18.4;Téléphone;3.0;2026-08;2021-01-16;False
+TKT01279;2025-01-17;2025-01-30;COM063;SVC08;Document non généré;Moyenne;Résolu;13.1;Email;1.0;2025-01;2021-10-14;False
+TKT01280;2025-05-29;;COM099;SVC06;Autre;Haute;En attente;;Email;;2025-05;2022-06-18;False
+TKT01281;2025-06-11;2025-07-05;COM094;SVC12;Document non généré;Critique;Résolu;24.8;Email;3.0;2025-06;2021-08-13;False
+TKT01282;2025-05-08;;COM004;SVC06;Compte usager;Haute;En attente;;Email;;2025-05;2022-06-18;False
+TKT01283;2026-04-07;2026-04-15;COM007;SVC04;Dossier bloqué;Critique;Résolu;8.5;Téléphone;1.0;2026-04;2022-05-23;False
+TKT01284;2025-01-09;2025-01-10;COM058;SVC09;Erreur de paiement;Critique;Résolu;1.6;Formulaire web;3.0;2025-01;2021-01-16;False
+TKT01285;2026-02-09;2026-02-17;COM020;SVC08;Document non généré;Faible;Fermé sans résolution;8.6;Email;4.0;2026-02;2021-10-14;False
+TKT01286;2026-05-15;2026-06-29;COM090;SVC04;Document non généré;Faible;Escaladé;45.9;Email;;2026-05;2022-05-23;False
+TKT01287;2025-01-24;2025-02-13;COM013;SVC07;Dossier bloqué;Haute;Résolu;20.6;Formulaire web;3.0;2025-01;2025-02-05;True
+TKT01288;2025-10-07;2025-10-22;COM005;SVC12;Autre;Moyenne;Résolu;15.2;Téléphone;5.0;2025-10;2021-08-13;False
+TKT01289;2025-03-02;2025-05-03;COM069;SVC03;Document non généré;Faible;Résolu;62.5;Formulaire web;2.0;2025-03;2021-08-01;False
+TKT01290;2026-11-21;2027-01-07;COM064;SVC05;Dossier bloqué;Faible;Escaladé;47.5;Formulaire web;;2026-11;2023-04-20;False
+TKT01291;2025-07-03;2025-08-28;COM018;SVC05;Compte usager;Faible;Résolu;56.8;Formulaire web;5.0;2025-07;2023-04-20;False
+TKT01292;2025-12-28;2026-01-26;COM092;SVC03;Dossier bloqué;Moyenne;Résolu;29.7;Email;4.0;2025-12;2021-08-01;False
+TKT01293;2025-01-11;2025-02-15;COM067;SVC06;Erreur de paiement;Critique;Escaladé;35.3;Email;;2025-01;2022-06-18;False
+TKT01294;2026-11-05;2026-11-17;COM061;SVC07;Document non généré;Haute;Fermé sans résolution;12.8;Email;3.0;2026-11;2025-02-05;False
+TKT01295;2026-05-24;2026-06-08;COM020;SVC06;Autre;Moyenne;Résolu;15.0;Téléphone;4.0;2026-05;2022-06-18;False
+TKT01296;2026-06-30;2026-08-05;COM046;SVC09;Difficulté de navigation;Critique;Résolu;36.0;Guichet;5.0;2026-06;2021-01-16;False
+TKT01297;2025-10-10;2025-10-14;COM006;SVC03;Erreur de paiement;Faible;Résolu;4.5;Formulaire web;5.0;2025-10;2021-08-01;False
+TKT01298;2026-06-30;;COM046;SVC11;Compte usager;Haute;En attente;;Email;;2026-06;2021-03-03;False
+TKT01299;2026-09-14;2026-11-17;COM035;SVC11;Autre;Moyenne;Résolu;64.1;Formulaire web;2.0;2026-09;2021-03-03;False
+TKT01300;2026-06-01;2026-07-01;COM014;SVC02;Erreur de paiement;Critique;Résolu;30.0;Formulaire web;2.0;2026-06;2024-07-05;False
+TKT01301;2026-06-10;2026-07-02;COM069;SVC08;Autre;Moyenne;Résolu;22.6;Formulaire web;4.0;2026-06;2021-10-14;False
+TKT01302;2026-06-29;;COM035;SVC07;Dossier bloqué;Critique;En attente;;Guichet;;2026-06;2025-02-05;False
+TKT01303;2025-04-02;2025-04-07;COM018;SVC04;Problème de connexion;Moyenne;Résolu;5.3;Téléphone;1.0;2025-04;2022-05-23;False
+TKT01304;2025-04-11;;COM088;SVC12;Erreur de paiement;Faible;En attente;;Téléphone;;2025-04;2021-08-13;False
+TKT01305;2026-06-17;2026-07-06;COM100;SVC10;Difficulté de navigation;Faible;Escaladé;19.3;Guichet;;2026-06;2023-01-26;False
+TKT01306;2025-12-09;2026-01-01;COM017;SVC11;Difficulté de navigation;Faible;Fermé sans résolution;23.4;Téléphone;5.0;2025-12;2021-03-03;False
+TKT01307;2025-12-28;2026-02-27;COM042;SVC11;Compte usager;Critique;Résolu;61.0;Guichet;5.0;2025-12;2021-03-03;False
+TKT01308;2026-04-08;2026-05-03;COM070;SVC02;Erreur de paiement;Critique;Résolu;25.9;Email;3.0;2026-04;2024-07-05;False
+TKT01309;2025-04-06;;COM043;SVC01;Document non généré;Haute;En attente;;Guichet;;2025-04;2021-06-26;False
+TKT01310;2025-12-25;2026-02-02;COM029;SVC12;Compte usager;Critique;Escaladé;39.9;Téléphone;;2025-12;2021-08-13;False
+TKT01311;2026-06-03;2026-07-08;COM060;SVC07;Document non généré;Moyenne;Résolu;35.0;Formulaire web;2.0;2026-06;2025-02-05;False
+TKT01312;2025-10-28;2025-11-16;COM064;SVC02;Erreur de paiement;Haute;Résolu;19.3;Email;4.0;2025-10;2024-07-05;False
+TKT01313;2025-12-20;2026-01-18;COM010;SVC12;Problème de connexion;Moyenne;Résolu;29.4;Formulaire web;3.0;2025-12;2021-08-13;False
+TKT01314;2026-10-11;2026-10-14;COM095;SVC01;Document non généré;Moyenne;Résolu;3.3;Email;5.0;2026-10;2021-06-26;False
+TKT01315;2026-05-01;2026-06-05;COM083;SVC03;Compte usager;Critique;Fermé sans résolution;35.2;Téléphone;4.0;2026-05;2021-08-01;False
+TKT01316;2026-07-19;2026-08-07;COM013;SVC07;Compte usager;Critique;Résolu;19.5;Téléphone;1.0;2026-07;2025-02-05;False
+TKT01317;2026-05-22;2026-06-03;COM020;SVC02;Difficulté de navigation;Critique;Résolu;12.7;Guichet;3.0;2026-05;2024-07-05;False
+TKT01318;2026-10-14;2026-10-26;COM100;SVC09;Difficulté de navigation;Haute;Résolu;12.7;Guichet;2.0;2026-10;2021-01-16;False
+TKT01319;2026-01-11;2026-02-01;COM076;SVC01;Autre;Haute;Résolu;21.1;Email;1.0;2026-01;2021-06-26;False
+TKT01320;2026-07-01;2026-08-20;COM051;SVC01;Erreur de paiement;Moyenne;Résolu;50.4;Formulaire web;1.0;2026-07;2021-06-26;False
+TKT01321;2026-10-20;;COM024;SVC02;Autre;Faible;En attente;;Formulaire web;;2026-10;2024-07-05;False
+TKT01322;2025-02-13;2025-04-08;COM040;SVC08;Compte usager;Faible;Résolu;54.6;Email;2.0;2025-02;2021-10-14;False
+TKT01323;2026-07-22;2026-09-01;COM007;SVC08;Dossier bloqué;Critique;Escaladé;41.7;Email;;2026-07;2021-10-14;False
+TKT01324;2026-08-18;2026-10-04;COM025;SVC11;Dossier bloqué;Critique;Résolu;47.4;Téléphone;5.0;2026-08;2021-03-03;False
+TKT01325;2025-07-24;2025-08-03;COM004;SVC01;Autre;Moyenne;Résolu;10.7;Formulaire web;4.0;2025-07;2021-06-26;False
+TKT01326;2025-01-22;;COM064;SVC07;Problème de connexion;Haute;En attente;;Formulaire web;;2025-01;2025-02-05;True
+TKT01327;2025-07-05;2025-08-01;COM061;SVC07;Erreur de paiement;Faible;Résolu;27.8;Téléphone;4.0;2025-07;2025-02-05;False
+TKT01328;2025-07-26;2025-08-14;COM050;SVC08;Compte usager;Haute;Résolu;19.1;Email;4.0;2025-07;2021-10-14;False
+TKT01329;2026-10-02;2026-10-22;COM091;SVC08;Autre;Haute;Fermé sans résolution;20.1;Email;1.0;2026-10;2021-10-14;False
+TKT01330;2025-08-29;2025-09-22;COM046;SVC04;Autre;Moyenne;Résolu;24.0;Email;4.0;2025-08;2022-05-23;False
+TKT01331;2026-01-14;;COM057;SVC05;Autre;Critique;En attente;;Guichet;;2026-01;2023-04-20;False
+TKT01332;2025-03-06;2025-04-15;COM081;SVC01;Compte usager;Haute;Résolu;40.5;Email;4.0;2025-03;2021-06-26;False
+TKT01333;2026-02-20;2026-03-03;COM032;SVC05;Difficulté de navigation;Faible;Résolu;11.3;Téléphone;2.0;2026-02;2023-04-20;False
+TKT01334;2026-07-21;2026-09-30;COM024;SVC08;Document non généré;Moyenne;Escaladé;71.2;Formulaire web;;2026-07;2021-10-14;False
+TKT01335;2026-10-02;2026-11-04;COM069;SVC10;Erreur de paiement;Moyenne;Résolu;33.8;Email;3.0;2026-10;2023-01-26;False
+TKT01336;2025-06-12;;COM079;SVC02;Autre;Faible;En attente;;Formulaire web;;2025-06;2024-07-05;False
+TKT01337;2025-01-15;;COM042;SVC07;Difficulté de navigation;Haute;En attente;;Email;;2025-01;2025-02-05;True
+TKT01338;2026-01-06;2026-02-09;COM090;SVC04;Document non généré;Faible;Fermé sans résolution;34.1;Téléphone;1.0;2026-01;2022-05-23;False
+TKT01339;2025-02-13;2025-02-16;COM079;SVC09;Dossier bloqué;Moyenne;Résolu;3.6;Formulaire web;3.0;2025-02;2021-01-16;False
+TKT01340;2025-03-18;;COM063;SVC01;Dossier bloqué;Faible;En attente;;Téléphone;;2025-03;2021-06-26;False
+TKT01341;2026-03-18;2026-03-27;COM064;SVC07;Dossier bloqué;Moyenne;Résolu;9.9;Guichet;4.0;2026-03;2025-02-05;False
+TKT01342;2025-10-25;2025-11-04;COM044;SVC08;Erreur de paiement;Critique;Fermé sans résolution;10.3;Guichet;4.0;2025-10;2021-10-14;False
+TKT01343;2025-12-12;2025-12-31;COM023;SVC02;Dossier bloqué;Haute;Résolu;19.6;Guichet;5.0;2025-12;2024-07-05;False
+TKT01344;2025-10-12;2025-10-26;COM067;SVC11;Erreur de paiement;Moyenne;Résolu;14.3;Téléphone;2.0;2025-10;2021-03-03;False
+TKT01345;2025-10-16;;COM016;SVC05;Problème de connexion;Critique;En attente;;Téléphone;;2025-10;2023-04-20;False
+TKT01346;2026-05-16;2026-06-04;COM085;SVC08;Problème de connexion;Haute;Résolu;19.5;Email;1.0;2026-05;2021-10-14;False
+TKT01347;2026-08-02;2026-08-13;COM095;SVC03;Erreur de paiement;Critique;Résolu;11.7;Téléphone;3.0;2026-08;2021-08-01;False
+TKT01348;2026-10-19;2026-11-27;COM086;SVC01;Erreur de paiement;Critique;Résolu;39.7;Téléphone;4.0;2026-10;2021-06-26;False
+TKT01349;2026-03-18;2026-03-26;COM054;SVC04;Autre;Critique;Résolu;8.9;Formulaire web;2.0;2026-03;2022-05-23;False
+TKT01350;2025-12-16;2026-01-09;COM085;SVC05;Problème de connexion;Moyenne;Résolu;24.1;Email;4.0;2025-12;2023-04-20;False
+TKT01351;2025-12-14;2026-01-04;COM053;SVC04;Document non généré;Haute;Résolu;21.2;Email;5.0;2025-12;2022-05-23;False
+TKT01352;2025-01-23;2025-02-23;COM011;SVC09;Compte usager;Critique;Résolu;31.0;Guichet;4.0;2025-01;2021-01-16;False
+TKT01353;2025-12-31;2026-01-20;COM055;SVC03;Autre;Moyenne;Résolu;20.5;Email;4.0;2025-12;2021-08-01;False
+TKT01354;2025-12-02;2025-12-27;COM061;SVC12;Autre;Faible;Résolu;25.7;Guichet;4.0;2025-12;2021-08-13;False
+TKT01355;2025-06-05;2025-07-04;COM097;SVC04;Compte usager;Haute;Fermé sans résolution;29.4;Téléphone;2.0;2025-06;2022-05-23;False
+TKT01356;2026-03-12;2026-05-13;COM059;SVC03;Document non généré;Critique;Résolu;62.4;Email;1.0;2026-03;2021-08-01;False
+TKT01357;2025-07-01;;COM024;SVC01;Autre;Moyenne;En attente;;Guichet;;2025-07;2021-06-26;False
+TKT01358;2025-06-09;;COM045;SVC05;Erreur de paiement;Faible;En attente;;Guichet;;2025-06;2023-04-20;False
+TKT01359;2025-08-17;2025-09-14;COM066;SVC05;Problème de connexion;Moyenne;Escaladé;28.4;Formulaire web;;2025-08;2023-04-20;False
+TKT01360;2025-02-24;2025-03-21;COM012;SVC09;Autre;Moyenne;Escaladé;25.2;Guichet;;2025-02;2021-01-16;False
+TKT01361;2025-03-06;2025-03-20;COM063;SVC02;Difficulté de navigation;Faible;Résolu;14.7;Email;5.0;2025-03;2024-07-05;False
+TKT01362;2025-12-14;2026-01-03;COM033;SVC07;Difficulté de navigation;Moyenne;Résolu;20.7;Téléphone;1.0;2025-12;2025-02-05;False
+TKT01363;2026-02-09;;COM008;SVC06;Compte usager;Moyenne;En attente;;Guichet;;2026-02;2022-06-18;False
+TKT01364;2025-03-08;2025-04-15;COM005;SVC05;Compte usager;Critique;Escaladé;38.3;Téléphone;;2025-03;2023-04-20;False
+TKT01365;2025-02-10;2025-03-19;COM030;SVC02;Problème de connexion;Faible;Résolu;37.3;Formulaire web;2.0;2025-02;2024-07-05;False
+TKT01366;2026-04-03;2026-04-11;COM052;SVC06;Erreur de paiement;Critique;Résolu;8.9;Guichet;1.0;2026-04;2022-06-18;False
+TKT01367;2026-08-31;2026-10-14;COM005;SVC08;Compte usager;Haute;Résolu;44.3;Email;4.0;2026-08;2021-10-14;False
+TKT01368;2025-05-24;2025-05-31;COM012;SVC12;Autre;Faible;Résolu;7.4;Email;3.0;2025-05;2021-08-13;False
+TKT01369;2026-06-18;2026-07-10;COM097;SVC02;Document non généré;Faible;Résolu;22.2;Téléphone;4.0;2026-06;2024-07-05;False
+TKT01370;2026-01-11;;COM048;SVC06;Autre;Moyenne;En attente;;Formulaire web;;2026-01;2022-06-18;False
+TKT01371;2025-05-13;2025-05-25;COM042;SVC01;Erreur de paiement;Critique;Escaladé;12.4;Email;;2025-05;2021-06-26;False
+TKT01372;2026-06-05;2026-06-10;COM098;SVC08;Compte usager;Critique;Résolu;5.2;Formulaire web;1.0;2026-06;2021-10-14;False
+TKT01373;2026-04-05;2026-04-14;COM045;SVC01;Dossier bloqué;Critique;Résolu;9.9;Téléphone;1.0;2026-04;2021-06-26;False
+TKT01374;2026-06-01;2026-06-30;COM058;SVC03;Problème de connexion;Haute;Résolu;29.6;Téléphone;2.0;2026-06;2021-08-01;False
+TKT01375;2025-12-09;2026-01-02;COM088;SVC01;Difficulté de navigation;Moyenne;Résolu;24.1;Formulaire web;5.0;2025-12;2021-06-26;False
+TKT01376;2026-03-15;2026-04-10;COM076;SVC09;Problème de connexion;Critique;Escaladé;26.9;Formulaire web;;2026-03;2021-01-16;False
+TKT01377;2026-01-01;2026-01-18;COM047;SVC06;Document non généré;Critique;Résolu;17.7;Téléphone;1.0;2026-01;2022-06-18;False
+TKT01378;2025-11-27;2026-01-11;COM089;SVC09;Difficulté de navigation;Faible;Résolu;45.6;Email;1.0;2025-11;2021-01-16;False
+TKT01379;2025-11-27;2025-12-24;COM080;SVC12;Compte usager;Haute;Résolu;27.8;Téléphone;2.0;2025-11;2021-08-13;False
+TKT01380;2026-04-04;2026-04-28;COM010;SVC01;Document non généré;Haute;Résolu;24.8;Email;1.0;2026-04;2021-06-26;False
+TKT01381;2026-08-14;2026-09-13;COM084;SVC05;Problème de connexion;Haute;Résolu;30.8;Formulaire web;1.0;2026-08;2023-04-20;False
+TKT01382;2025-12-25;2026-01-10;COM081;SVC02;Erreur de paiement;Moyenne;Résolu;16.4;Email;5.0;2025-12;2024-07-05;False
+TKT01383;2025-04-28;2025-05-23;COM035;SVC09;Dossier bloqué;Faible;Fermé sans résolution;25.4;Email;4.0;2025-04;2021-01-16;False
+TKT01384;2026-03-20;2026-04-15;COM086;SVC08;Dossier bloqué;Haute;Escaladé;26.7;Guichet;;2026-03;2021-10-14;False
+TKT01385;2026-11-07;2026-11-27;COM054;SVC06;Compte usager;Faible;Résolu;20.9;Téléphone;5.0;2026-11;2022-06-18;False
+TKT01386;2026-07-21;2026-08-09;COM038;SVC04;Autre;Moyenne;Résolu;19.7;Téléphone;4.0;2026-07;2022-05-23;False
+TKT01387;2025-03-29;2025-04-07;COM046;SVC12;Document non généré;Haute;Résolu;9.9;Téléphone;5.0;2025-03;2021-08-13;False
+TKT01388;2026-01-26;2026-02-01;COM097;SVC05;Dossier bloqué;Haute;Résolu;6.2;Email;1.0;2026-01;2023-04-20;False
+TKT01389;2025-09-17;;COM093;SVC09;Compte usager;Critique;En attente;;Guichet;;2025-09;2021-01-16;False
+TKT01390;2026-07-28;2026-09-09;COM091;SVC02;Problème de connexion;Moyenne;Résolu;43.6;Email;3.0;2026-07;2024-07-05;False
+TKT01391;2025-09-19;2025-10-04;COM061;SVC04;Compte usager;Critique;Fermé sans résolution;15.5;Email;4.0;2025-09;2022-05-23;False
+TKT01392;2026-08-16;;COM049;SVC03;Document non généré;Haute;En attente;;Formulaire web;;2026-08;2021-08-01;False
+TKT01393;2025-12-24;2026-01-04;COM013;SVC04;Autre;Faible;Résolu;11.9;Formulaire web;2.0;2025-12;2022-05-23;False
+TKT01394;2026-10-04;2026-10-27;COM049;SVC09;Autre;Moyenne;Résolu;23.4;Formulaire web;1.0;2026-10;2021-01-16;False
+TKT01395;2026-02-23;2026-03-29;COM036;SVC01;Problème de connexion;Faible;Résolu;34.6;Formulaire web;5.0;2026-02;2021-06-26;False
+TKT01396;2025-02-12;2025-02-25;COM064;SVC04;Dossier bloqué;Haute;Résolu;13.0;Guichet;5.0;2025-02;2022-05-23;False
+TKT01397;2025-11-29;2025-12-13;COM007;SVC12;Problème de connexion;Moyenne;Escaladé;14.1;Guichet;;2025-11;2021-08-13;False
+TKT01398;2025-04-03;2025-04-22;COM053;SVC12;Erreur de paiement;Critique;Résolu;19.8;Formulaire web;4.0;2025-04;2021-08-13;False
+TKT01399;2025-09-09;2025-10-26;COM100;SVC02;Erreur de paiement;Haute;Résolu;47.5;Formulaire web;4.0;2025-09;2024-07-05;False
+TKT01400;2025-02-10;2025-02-18;COM089;SVC09;Compte usager;Critique;Escaladé;8.5;Email;;2025-02;2021-01-16;False
+TKT01401;2025-07-03;2025-07-23;COM060;SVC03;Compte usager;Critique;Résolu;20.2;Guichet;5.0;2025-07;2021-08-01;False
+TKT01402;2025-04-28;2025-05-28;COM006;SVC12;Problème de connexion;Faible;Escaladé;30.1;Téléphone;;2025-04;2021-08-13;False
+TKT01403;2025-10-22;2025-11-02;COM084;SVC06;Difficulté de navigation;Faible;Résolu;11.2;Guichet;4.0;2025-10;2022-06-18;False
+TKT01404;2026-06-28;2026-07-08;COM075;SVC08;Dossier bloqué;Critique;Escaladé;10.9;Téléphone;;2026-06;2021-10-14;False
+TKT01405;2026-01-04;2026-02-09;COM087;SVC07;Problème de connexion;Critique;Résolu;36.8;Formulaire web;4.0;2026-01;2025-02-05;False
+TKT01406;2026-03-31;2026-04-29;COM027;SVC05;Document non généré;Moyenne;Résolu;29.8;Formulaire web;2.0;2026-03;2023-04-20;False
+TKT01407;2025-07-14;2025-07-31;COM019;SVC05;Autre;Critique;Fermé sans résolution;17.7;Guichet;2.0;2025-07;2023-04-20;False
+TKT01408;2026-05-17;2026-06-14;COM045;SVC09;Compte usager;Haute;Escaladé;28.4;Téléphone;;2026-05;2021-01-16;False
+TKT01409;2025-10-02;2025-10-09;COM019;SVC01;Compte usager;Haute;Résolu;7.2;Email;2.0;2025-10;2021-06-26;False
+TKT01410;2026-11-22;2026-11-26;COM098;SVC03;Dossier bloqué;Moyenne;Résolu;4.8;Téléphone;5.0;2026-11;2021-08-01;False
+TKT01411;2026-10-05;2026-10-21;COM080;SVC11;Difficulté de navigation;Haute;Escaladé;16.9;Téléphone;;2026-10;2021-03-03;False
+TKT01412;2026-01-04;2026-01-16;COM023;SVC12;Compte usager;Critique;Résolu;12.7;Téléphone;3.0;2026-01;2021-08-13;False
+TKT01413;2026-08-01;2026-08-16;COM059;SVC08;Problème de connexion;Haute;Résolu;15.7;Formulaire web;4.0;2026-08;2021-10-14;False
+TKT01414;2025-03-16;;COM097;SVC01;Document non généré;Moyenne;En attente;;Email;;2025-03;2021-06-26;False
+TKT01415;2025-10-29;2025-11-22;COM022;SVC11;Difficulté de navigation;Moyenne;Résolu;24.4;Email;1.0;2025-10;2021-03-03;False
+TKT01416;2025-03-11;2025-04-15;COM034;SVC07;Document non généré;Faible;Résolu;;Formulaire web;5.0;2025-03;2025-02-05;False
+TKT01417;2025-04-23;;COM038;SVC08;Erreur de paiement;Moyenne;En attente;;Guichet;;2025-04;2021-10-14;False
+TKT01418;2025-12-02;2025-12-22;COM003;SVC04;Difficulté de navigation;Haute;Fermé sans résolution;20.2;Téléphone;1.0;2025-12;2022-05-23;False
+TKT01419;2025-12-14;2026-01-07;COM097;SVC07;Dossier bloqué;Critique;Résolu;24.6;Téléphone;3.0;2025-12;2025-02-05;False
+TKT01420;2026-03-16;;COM083;SVC12;Dossier bloqué;Faible;En attente;;Téléphone;;2026-03;2021-08-13;False
+TKT01421;2026-10-04;2026-10-14;COM014;SVC11;Problème de connexion;Haute;Résolu;10.4;Email;2.0;2026-10;2021-03-03;False
+TKT01422;2026-09-28;2026-10-12;COM097;SVC09;Autre;Critique;Résolu;14.9;Guichet;1.0;2026-09;2021-01-16;False
+TKT01423;2025-03-31;2025-04-21;COM080;SVC04;Problème de connexion;Critique;Résolu;21.3;Guichet;2.0;2025-03;2022-05-23;False
+TKT01424;2026-04-20;2026-05-06;COM031;SVC07;Erreur de paiement;Critique;Escaladé;16.8;Formulaire web;;2026-04;2025-02-05;False
+TKT01425;2026-07-25;2026-09-08;COM100;SVC04;Autre;Haute;Escaladé;45.5;Email;;2026-07;2022-05-23;False
+TKT01426;2025-11-18;2025-11-22;COM089;SVC04;Problème de connexion;Faible;Résolu;4.1;Formulaire web;3.0;2025-11;2022-05-23;False
+TKT01427;2026-10-21;2026-11-12;COM009;SVC10;Document non généré;Moyenne;Résolu;22.0;Formulaire web;5.0;2026-10;2023-01-26;False
+TKT01428;2026-07-07;2026-08-02;COM085;SVC08;Compte usager;Haute;Résolu;26.7;Téléphone;4.0;2026-07;2021-10-14;False
+TKT01429;2025-12-26;2026-01-11;COM013;SVC10;Problème de connexion;Faible;Escaladé;16.3;Téléphone;;2025-12;2023-01-26;False
+TKT01430;2026-11-23;2026-12-12;COM064;SVC12;Dossier bloqué;Moyenne;Escaladé;19.4;Guichet;;2026-11;2021-08-13;False
+TKT01431;2025-04-05;2025-04-10;COM069;SVC12;Problème de connexion;Faible;Résolu;5.1;Téléphone;4.0;2025-04;2021-08-13;False
+TKT01432;2025-03-01;2025-03-07;COM004;SVC06;Difficulté de navigation;Critique;Résolu;6.3;Guichet;4.0;2025-03;2022-06-18;False
+TKT01433;2025-12-08;2025-12-17;COM088;SVC08;Document non généré;Moyenne;Résolu;9.2;Guichet;3.0;2025-12;2021-10-14;False
+TKT01434;2025-03-09;2025-04-28;COM088;SVC10;Dossier bloqué;Haute;Résolu;50.5;Téléphone;5.0;2025-03;2023-01-26;False
+TKT01435;2026-09-26;2026-10-17;COM079;SVC01;Erreur de paiement;Faible;Fermé sans résolution;21.0;Téléphone;4.0;2026-09;2021-06-26;False
+TKT01436;2026-08-04;2026-08-30;COM079;SVC01;Problème de connexion;Haute;Résolu;26.9;Email;1.0;2026-08;2021-06-26;False
+TKT01437;2025-07-14;2025-07-17;COM075;SVC04;Compte usager;Critique;Résolu;3.3;Formulaire web;5.0;2025-07;2022-05-23;False
+TKT01438;2026-01-28;2026-02-17;COM055;SVC12;Compte usager;Moyenne;Résolu;20.8;Email;5.0;2026-01;2021-08-13;False
+TKT01439;2025-09-05;2025-10-09;COM094;SVC09;Problème de connexion;Critique;Escaladé;34.3;Email;;2025-09;2021-01-16;False
+TKT01440;2026-03-20;2026-04-02;COM052;SVC03;Difficulté de navigation;Haute;Résolu;13.0;Email;3.0;2026-03;2021-08-01;False
+TKT01441;2025-02-13;2025-03-05;COM049;SVC09;Difficulté de navigation;Moyenne;Résolu;20.4;Guichet;5.0;2025-02;2021-01-16;False
+TKT01442;2025-03-12;2025-03-13;COM063;SVC03;Compte usager;Faible;Escaladé;1.4;Guichet;;2025-03;2021-08-01;False
+TKT01443;2025-09-07;2025-09-23;COM042;SVC01;Autre;Faible;Escaladé;16.2;Email;;2025-09;2021-06-26;False
+TKT01444;2026-05-12;2026-05-31;COM098;SVC08;Compte usager;Haute;Fermé sans résolution;19.1;Formulaire web;4.0;2026-05;2021-10-14;False
+TKT01445;2026-06-24;2026-07-10;COM082;SVC01;Autre;Critique;Résolu;16.4;Guichet;2.0;2026-06;2021-06-26;False
+TKT01446;2026-07-11;2026-08-03;COM004;SVC10;Difficulté de navigation;Faible;Escaladé;23.3;Formulaire web;;2026-07;2023-01-26;False
+TKT01447;2026-02-11;2026-03-16;COM026;SVC11;Problème de connexion;Critique;Résolu;33.0;Guichet;5.0;2026-02;2021-03-03;False
+TKT01448;2026-04-22;2026-04-26;COM047;SVC06;Problème de connexion;Moyenne;Résolu;4.7;Formulaire web;2.0;2026-04;2022-06-18;False
+TKT01449;2026-07-11;;COM008;SVC08;Autre;Faible;En attente;;Téléphone;;2026-07;2021-10-14;False
+TKT01450;2026-03-20;2026-03-30;COM093;SVC01;Erreur de paiement;Faible;Résolu;10.9;Téléphone;2.0;2026-03;2021-06-26;False

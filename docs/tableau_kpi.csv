@@ -1,0 +1,11 @@
+﻿code;dimension;kpi;valeur;unite
+K1;Adoption;Volume de transactions;4200.0;transactions
+K2;Adoption;Part des canaux numériques;78.0;%
+K3;Performance;Taux de réussite;78.0;%
+K4;Performance;Taux d'abandon;8.2;%
+K5;Performance;Respect du délai cible;38.2;%
+K6;Support;Recours à l'assistance;49.5;%
+K7;Support;Taux de résolution des tickets;63.0;%
+K8;Satisfaction;Part d'usagers satisfaits;43.0;%
+K9;Territoire;Transactions pour 1 000 habitants;0.4;pour 1 000 hab.
+K10;Campagnes;Taux d'interaction des campagnes;23.1;%

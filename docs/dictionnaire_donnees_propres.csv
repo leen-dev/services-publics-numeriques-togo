@@ -1,0 +1,93 @@
+﻿table;colonne;description;unite;origine;type;valeurs_ou_plage;pct_manquants;valeurs_distinctes
+transactions;transaction_id;Identifiant unique de la transaction;;source;texte;;0.0;4200
+transactions;date_soumission;Date de soumission de la transaction (AAAA-MM-JJ);date;source;texte;;0.0;698
+transactions;usager_id;Identifiant d'usager. Non fiable : un même usager apparaît dans plusieurs communes;;source;texte;;0.0;2006
+transactions;service_id;Clé vers le catalogue des services;;source;texte;;0.0;12
+transactions;commune_id;Clé vers le référentiel territorial. Peut être vide ou inconnue;;source;texte;;0.67;100
+transactions;structure_id;Clé vers les structures publiques;;source;texte;;0.0;50
+transactions;canal;Canal utilisé pour la transaction;;source (harmonisé);texte;"Guichet assisté ; Mobile ; USSD ; Web";0.0;4
+transactions;statut_transaction;État de la transaction;;source (harmonisé);texte;"Abandonnée ; En cours ; Rejetée ; Terminée";0.0;4
+transactions;delai_traitement_jours;Délai de traitement. Vide si manquant ou négatif;jours;source (nettoyé);décimal;0 à 23;8.45;22
+transactions;montant_paye_fcfa;Montant payé. 0 pour les services gratuits;FCFA;source;entier;"0 ; 500 ; 1000 ; 1500 ; 2500 ; 5000 ; 10000";0.0;7
+transactions;tentatives_soumission;Nombre de tentatives de soumission. Vide si 0;tentatives;source (nettoyé);décimal;"1.0 ; 2.0 ; 3.0 ; 4.0 ; 5.0";0.07;5
+transactions;assistance_requise;Une assistance a-t-elle été requise (Oui ou Non);;source;texte;"Non ; Oui";0.0;2
+transactions;mois;Mois de l'événement (AAAA-MM);;dérivée;texte;;0.0;24
+transactions;trimestre;Trimestre de la transaction (AAAAQn);;dérivée;texte;"2025Q1 ; 2025Q2 ; 2025Q3 ; 2025Q4 ; 2026Q1 ; 2026Q2 ; 2026Q3 ; 2026Q4";0.0;8
+transactions;nom_service;Nom du service (jointure avec le catalogue);;dérivée;texte;;0.0;12
+transactions;domaine;Domaine du service (jointure avec le catalogue);;dérivée;texte;"Administration générale ; Administration territoriale ; Commerce ; Finances ; Foncier ; Justice ; Relation usager ; État civil";0.0;8
+transactions;type_service;Type de service (jointure avec le catalogue);;dérivée;texte;"Autorisation ; Document administratif ; Démarche administrative ; Inscription ; Paiement ; Rendez-vous ; Réclamation ; Suivi";0.0;8
+transactions;delai_cible_jours;Délai cible du service;jours;dérivée;entier;"1 ; 2 ; 3 ; 4 ; 5 ; 7";0.0;6
+transactions;date_lancement;Date de lancement du service;date;dérivée;texte;;0.0;12
+transactions;ecart_delai_jours;Délai de traitement moins délai cible. Positif = retard;jours;dérivée;décimal;-7 à 20;8.45;28
+transactions;paiement_incoherent;Drapeau : montant payé > 0 sur une transaction non terminée;vrai/faux;dérivée;vrai/faux;"False ; True";0.0;2
+transactions;avant_lancement;Drapeau : événement daté avant le lancement du service;vrai/faux;dérivée;vrai/faux;"False ; True";0.0;2
+tickets;ticket_id;Identifiant unique du ticket;;source;texte;;0.0;1450
+tickets;date_ouverture;Date d'ouverture du ticket;date;source;texte;;0.0;607
+tickets;date_cloture;Date de clôture. Vide pour un ticket non clôturé;date;source;texte;;15.66;591
+tickets;commune_id;Clé vers le référentiel territorial. Peut être vide ou inconnue;;source;texte;;0.34;100
+tickets;service_id;Clé vers le catalogue des services;;source;texte;;0.0;12
+tickets;categorie_ticket;Catégorie de la difficulté rencontrée;;source (harmonisé);texte;"Autre ; Compte usager ; Difficulté de navigation ; Document non généré ; Dossier bloqué ; Erreur de paiement ; Problème de connexion";0.0;7
+tickets;priorite;Priorité du ticket. « Urgente » rapprochée de « Critique »;;source (harmonisé);texte;"Critique ; Faible ; Haute ; Moyenne";0.0;4
+tickets;statut_ticket;État du ticket;;source;texte;"En attente ; Escaladé ; Fermé sans résolution ; Résolu";0.0;4
+tickets;delai_resolution_heures;Délai de résolution. Vide si manquant ou négatif;heures;source (nettoyé);décimal;0.6 à 99.9;16.0;501
+tickets;canal_reception;Canal par lequel le ticket est reçu;;source;texte;"Email ; Formulaire web ; Guichet ; Téléphone";0.0;4
+tickets;note_resolution;Note associée à la résolution. Vide si non renseignée;note;source;décimal;"1.0 ; 2.0 ; 3.0 ; 4.0 ; 5.0";29.03;5
+tickets;mois;Mois de l'événement (AAAA-MM);;dérivée;texte;;0.0;24
+tickets;date_lancement;Date de lancement du service;date;dérivée;texte;;0.0;12
+tickets;avant_lancement;Drapeau : événement daté avant le lancement du service;vrai/faux;dérivée;vrai/faux;"False ; True";0.0;2
+enquête;reponse_id;Identifiant unique de la réponse à l'enquête;;source;texte;;0.0;1250
+enquête;date_reponse;Date de la réponse;date;source;texte;;0.0;588
+enquête;usager_id;Identifiant d'usager. Non fiable : un même usager apparaît dans plusieurs communes;;source;texte;;0.0;985
+enquête;commune_id;Clé vers le référentiel territorial. Peut être vide ou inconnue;;source;texte;;1.76;100
+enquête;service_id;Clé vers le catalogue des services;;source;texte;;0.0;12
+enquête;facilite_utilisation;Facilité d'utilisation perçue. Vide si hors échelle;note de 1 à 5;source (nettoyé);décimal;"1.0 ; 2.0 ; 3.0 ; 4.0 ; 5.0";0.4;5
+enquête;satisfaction_globale;Satisfaction globale. Vide si hors échelle;note de 1 à 5;source (nettoyé);décimal;"1.0 ; 2.0 ; 3.0 ; 4.0 ; 5.0";0.56;5
+enquête;recommanderait_service;Recommanderait le service. « Incertain » regroupé avec « Ne sait pas »;;source (harmonisé);texte;"Ne sait pas ; Non ; Oui";0.0;3
+enquête;commentaire_court;Commentaire libre court;texte;source;texte;"Bonne expérience ; Difficulté de connexion ; Délai trop long ; Interface à améliorer ; Rapide et pratique";16.48;5
+enquête;tranche_age;Tranche d'âge du répondant;;source;texte;"18-25 ; 26-35 ; 36-45 ; 46-60 ; Plus de 60";0.0;5
+enquête;mois;Mois de l'événement (AAAA-MM);;dérivée;texte;;0.0;23
+enquête;date_lancement;Date de lancement du service;date;dérivée;texte;;0.0;12
+enquête;avant_lancement;Drapeau : événement daté avant le lancement du service;vrai/faux;dérivée;vrai/faux;"False ; True";0.0;2
+campagnes;campagne_id;Identifiant unique de la campagne;;source;texte;;0.0;90
+campagnes;date_debut;Date de début de la campagne;date;source;texte;;0.0;83
+campagnes;commune_id;Clé vers le référentiel territorial. Peut être vide ou inconnue;;source;texte;;0.0;62
+campagnes;theme;Thème de la campagne;;source;texte;"Accompagnement usagers ; Création de compte ; Paiement en ligne ; Sensibilisation e-services ; Sécurité numérique";0.0;5
+campagnes;canal_diffusion;Canal de diffusion de la campagne;;source;texte;"Radio ; Réseaux sociaux ; SMS ; Sensibilisation terrain ; Télévision";0.0;5
+campagnes;budget_fcfa;Budget de la campagne. Peut être vide;FCFA;source;décimal;101592 à 4.46298e+06;3.33;87
+campagnes;personnes_touchees;Portée : personnes touchées. Vide si négatif;personnes;source (nettoyé);décimal;324 à 17365;3.33;86
+campagnes;interactions;Nombre d'interactions;interactions;source;entier;79 à 6252;0.0;90
+campagnes;clics_ou_inscriptions;Clics ou inscriptions générés;nombre;source;entier;15 à 3073;0.0;89
+campagnes;organisateur;Organisme porteur de la campagne;;source;texte;"Administration partenaire ; Collectivité locale ; Prestataire ; Togo AI Lab";0.0;4
+campagnes;mois;Mois de l'événement (AAAA-MM);;dérivée;texte;;0.0;23
+campagnes;taux_interaction;Interactions divisées par personnes touchées, par campagne;ratio;dérivée;décimal;0.040818 à 0.374025;3.33;87
+campagnes;cout_par_inscription_fcfa;Budget divisé par clics ou inscriptions, par campagne;FCFA;dérivée;décimal;113.892 à 170110;3.33;87
+structures;structure_id;Clé vers les structures publiques;;source;texte;;0.0;50
+structures;nom_structure;Nom de la structure publique;texte;source;texte;;0.0;50
+structures;type_structure;Type de structure;;source;texte;"Centre de services ; Direction régionale ; Mairie ; Préfecture";0.0;4
+structures;commune_id;Clé vers le référentiel territorial. Peut être vide ou inconnue;;source;texte;;0.0;50
+structures;effectif_total;Effectif total de la structure;personnes;source;entier;4 à 44;0.0;30
+structures;postes_numeriques;Nombre de postes numériques;postes;source;entier;2 à 21;0.0;19
+structures;statut;Statut de la structure;;source;texte;"En travaux ; Opérationnelle ; Partiellement opérationnelle";0.0;3
+structures;date_mise_service;Date de mise en service;date;source;texte;;0.0;50
+structures;postes_sup_effectif;Drapeau : plus de postes numériques que d'effectif total;vrai/faux;dérivée;vrai/faux;"False ; True";0.0;2
+catalogue;service_id;Clé vers le catalogue des services;;source;texte;;0.0;12
+catalogue;nom_service;Nom du service (jointure avec le catalogue);;dérivée;texte;;0.0;12
+catalogue;domaine;Domaine du service (jointure avec le catalogue);;dérivée;texte;"Administration générale ; Administration territoriale ; Commerce ; Finances ; Foncier ; Justice ; Relation usager ; État civil";0.0;8
+catalogue;type_service;Type de service (jointure avec le catalogue);;dérivée;texte;"Autorisation ; Document administratif ; Démarche administrative ; Inscription ; Paiement ; Rendez-vous ; Réclamation ; Suivi";0.0;8
+catalogue;delai_cible_jours;Délai cible du service;jours;dérivée;entier;"1 ; 2 ; 3 ; 4 ; 5 ; 7";0.0;6
+catalogue;disponible_mobile;Service disponible sur mobile;;source;texte;"Non ; Oui";0.0;2
+catalogue;date_lancement;Date de lancement du service;date;dérivée;texte;;0.0;12
+catalogue;niveau_priorite;Niveau de priorité du service;;source;texte;"Critique ; Standard ; Élevé";0.0;3
+territoire;commune_id;Clé vers le référentiel territorial. Peut être vide ou inconnue;;source;texte;;0.0;100
+territoire;commune;Nom de la commune;texte;source;texte;;0.0;100
+territoire;prefecture;Préfecture de la commune;;source;texte;;0.0;26
+territoire;region;Région de la commune;;source;texte;"Centrale ; Kara ; Maritime ; Plateaux ; Savanes";0.0;5
+territoire;population_estimee;Population estimée de la commune;habitants;source;entier;19405 à 179368;0.0;100
+territoire;taux_urbanisation_pct;Taux d'urbanisation;%;source;décimal;8.3 à 87.4;0.0;93
+territoire;distance_lome_km;Distance à Lomé;km;source;décimal;0.9 à 615.9;0.0;99
+connectivité;commune_id;Clé vers le référentiel territorial. Peut être vide ou inconnue;;source;texte;;0.0;100
+connectivité;couverture_4g_pct;Couverture 4G. Peut être vide;%;source;décimal;14.3 à 99;2.0;93
+connectivité;couverture_internet_fixe_pct;Couverture internet fixe;%;source;décimal;0 à 35.7;0.0;91
+connectivité;debit_median_mbps;Débit médian. Peut être vide;Mbit/s;source;décimal;0.2 à 14.2;2.0;69
+connectivité;indice_accessibilite_numerique;Indice d'accessibilité numérique;indice;source;décimal;0 à 80.5;0.0;98
+connectivité;annee_mesure;Année de mesure. Une seule par commune, différente selon les communes;année;source;entier;"2024 ; 2025 ; 2026";0.0;3

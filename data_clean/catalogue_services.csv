@@ -1,0 +1,13 @@
+﻿service_id;nom_service;domaine;type_service;delai_cible_jours;disponible_mobile;date_lancement;niveau_priorite
+SVC01;Demande d'acte de naissance;État civil;Démarche administrative;2;Oui;2021-06-26;Élevé
+SVC02;Demande de casier judiciaire;Justice;Document administratif;3;Oui;2024-07-05;Critique
+SVC03;Paiement de taxe locale;Finances;Paiement;1;Oui;2021-08-01;Standard
+SVC04;Demande de certificat de résidence;Administration territoriale;Document administratif;2;Non;2022-05-23;Critique
+SVC05;Prise de rendez-vous administratif;Administration générale;Rendez-vous;1;Oui;2023-04-20;Standard
+SVC06;Suivi de dossier administratif;Administration générale;Suivi;1;Non;2022-06-18;Critique
+SVC07;Demande d'autorisation commerciale;Commerce;Autorisation;5;Non;2025-02-05;Critique
+SVC08;Inscription à un service public;Administration générale;Inscription;2;Non;2021-10-14;Standard
+SVC09;Demande de document foncier;Foncier;Document administratif;7;Oui;2021-01-16;Critique
+SVC10;Réclamation citoyenne;Relation usager;Réclamation;4;Non;2023-01-26;Élevé
+SVC11;Demande d'attestation fiscale;Finances;Document administratif;3;Non;2021-03-03;Critique
+SVC12;Paiement de frais administratifs;Finances;Paiement;1;Non;2021-08-13;Élevé
